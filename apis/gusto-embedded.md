@@ -21,6 +21,23 @@ Gusto's payroll engine offered as an API for platforms.
 - Employee onboarding
 - Prebuilt UI flows
 
+## Quick answers
+
+**What is Gusto Embedded Payroll API best for?**  
+Platforms that want a well-known payroll engine behind their brand.
+
+**Does Gusto Embedded Payroll API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Gusto Embedded Payroll API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Gusto Embedded Payroll API?**  
+Other options in Embedded Payroll: Check and Zeal.
+
+**Where are the official Gusto Embedded Payroll API docs?**  
+https://docs.gusto.com/
+
 ## Alternatives to Gusto Embedded Payroll API
 
 Other options in the [Embedded Payroll](../categories/embedded-payroll.md) category:

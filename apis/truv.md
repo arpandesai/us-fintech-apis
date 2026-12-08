@@ -20,6 +20,23 @@ Consumer-permissioned income, employment and asset verification, plus deposit sw
 - Asset verification
 - Direct deposit switching
 
+## Quick answers
+
+**What is Truv API best for?**  
+Mortgage and consumer lenders.
+
+**Does Truv API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Truv API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Truv API?**  
+Other options in Payroll Connectivity: Argyle, Atomic, Finch, Pinwheel, Plaid Income and The Work Number.
+
+**Where are the official Truv API docs?**  
+https://docs.truv.com/
+
 ## Alternatives to Truv API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

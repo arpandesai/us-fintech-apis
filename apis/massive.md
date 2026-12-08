@@ -26,6 +26,26 @@ Real-time and historical market data for stocks, options, indices, forex and cry
 
 - Renamed from Polygon.io on October 30, 2025. api.polygon.io keeps working alongside api.massive.com.
 
+## Quick answers
+
+**What is Massive API best for?**  
+Developers building trading and analytics apps.
+
+**Is Massive API the same as Polygon.io?**  
+Yes. Massive was formerly Polygon.io.
+
+**Does Massive API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Massive API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Massive API?**  
+Other options in Market Data: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Nasdaq Data Link and 2 more.
+
+**Where are the official Massive API docs?**  
+https://massive.com/docs
+
 ## Alternatives to Massive API
 
 Other options in the [Market Data](../categories/market-data.md) category:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the directory data and generate README.md, categories/*.md, apis/*.md, dist/apis.json and llms.txt.
+"""Validate the directory data and generate README.md, categories/*.md, apis/*.md, dist/apis.json, llms.txt and llms-full.txt.
 
 Usage:
     python scripts/build.py           # validate, then write every generated file
@@ -188,22 +188,121 @@ def update_url(config, api) -> str:
     return f"{config['repo']}/issues/new?template=update-api.yml&title={title}"
 
 
+SANDBOX_ANSWERS = {
+    "self-serve": "Yes. You can set up sandbox access yourself from the provider's developer site.",
+    "free-tier": "Yes. There is a free tier you can sign up for to build and test.",
+    "on-request": "Yes, on request. You ask the provider for sandbox or test access.",
+}
+COVERAGE_ANSWERS = {
+    "US": "This directory lists it for the US. Check the provider's docs for other countries.",
+    "US, CA": "Yes. It also covers Canada.",
+    "US + global": "Yes. It works in the US and in other countries.",
+}
+
+
+def join_names(names: list[str], limit: int = 6) -> str:
+    shown = names[:limit]
+    rest = len(names) - len(shown)
+    if rest > 0:
+        return ", ".join(shown) + f" and {rest} more"
+    return shown[0] if len(shown) == 1 else ", ".join(shown[:-1]) + " and " + shown[-1]
+
+
+def quick_answers(category, api, siblings) -> list[tuple[str, str]]:
+    """Short question-and-answer pairs built from the data, phrased the way people ask AI assistants."""
+    title = page_title(api)
+    qa = [(f"What is {title} best for?", api["best_for"])]
+    if api.get("formerly"):
+        qa.append((f"Is {title} the same as {api['formerly']}?", f"Yes. {api['name']} was formerly {api['formerly']}."))
+    if api.get("owner") and api["owner"] != api["provider"]:
+        qa.append((f"Who owns {api['name']}?", f"{api['provider']} is part of {api['owner']}."))
+    qa.append((
+        f"Does {title} have a sandbox?",
+        SANDBOX_ANSWERS.get(api.get("sandbox"),
+                            "Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs."),
+    ))
+    qa.append((
+        f"Does {title} work outside the US?",
+        COVERAGE_ANSWERS.get(api.get("coverage"), "Check the official docs for supported countries."),
+    ))
+    others = [a["name"] for a in sort_apis(siblings) if a["id"] != api["id"]]
+    if others:
+        qa.append((f"What are the alternatives to {title}?",
+                   f"Other options in {category['name']}: {join_names(others)}."))
+    qa.append((f"Where are the official {title} docs?", api["docs"]))
+    return qa
+
+
+def render_llms_full(config, categories, apis_by_category, total) -> str:
+    """Every listing with every field in one file, for AI tools that read a site in a single pass."""
+    site = config["site_url"].rstrip("/") + "/"
+    reviewed = month_label(config["reviewed"])
+    out = [f"# {config['title']}: Full Listing", ""]
+    out.append(f"> {' '.join(config['tagline'].split())} {total} APIs across {len(categories)} categories, reviewed {reviewed}.")
+    out.append("")
+    out.append(f"Website: {site}  ")
+    out.append(f"Repository: {config['repo']}  ")
+    out.append(f"Data (JSON): {site}apis.json  ")
+    out.append("License: CC BY 4.0 for the data. Summaries describe what each API does, not how good it is. Nobody pays to be listed.")
+    out.append("")
+    for c in categories:
+        apis = sort_apis(apis_by_category[c["slug"]])
+        out += [f"## {c['name']}", "", c["description"], ""]
+        for a in apis:
+            out += [f"### {page_title(a)}", ""]
+            out.append(f"- Page: {site}apis/{a['id']}/")
+            out.append(f"- Provider: {provider_line(a).replace(chr(92) + '*', '*')}")
+            out.append(f"- Category: {c['name']}")
+            out.append(f"- Summary: {a['summary']}")
+            out.append(f"- Best for: {a['best_for']}")
+            out.append(f"- Sandbox: {sandbox_label(a)}")
+            out.append(f"- Coverage: {a.get('coverage', 'See docs')}")
+            out.append(f"- Official docs: {a['docs']}")
+            if a["website"] != a["docs"]:
+                out.append(f"- Website: {a['website']}")
+            if a.get("pricing"):
+                out.append(f"- Pricing: {a['pricing']}")
+            out.append(f"- Capabilities: {'; '.join(a['capabilities'])}")
+            if a.get("notes"):
+                out.append(f"- Integration notes: {' '.join(n.rstrip('.') + '.' for n in a['notes'])}")
+            others = [x["name"] for x in apis if x["id"] != a["id"]]
+            if others:
+                out.append(f"- Alternatives: {', '.join(others)}")
+            out.append("")
+    return "\n".join(out)
+
+
+def badge(label: str, message: str, color: str = "0b5d4b") -> str:
+    enc = lambda s: quote(s.replace("-", "--").replace("_", "__").replace(" ", "_"))
+    return f"https://img.shields.io/badge/{enc(label)}-{enc(message)}-{color}"
+
+
 def render_readme(config, categories, apis_by_category, total) -> str:
     reviewed = month_label(config["reviewed"])
     m = config["maintainer"]
 
-    out = [GENERATED_NOTE, "", f"# {config['title']}", "", config["tagline"].strip(), ""]
-    out.append(f"**{total} APIs** · **{len(categories)} categories** · Reviewed {reviewed}")
-    out.append("")
+    repo = config["repo"]
+    site = config.get("site_url")
+    badges = [
+        f"[![{total} APIs]({badge('APIs', str(total))})](#contents)",
+        f"[![{len(categories)} categories]({badge('categories', str(len(categories)))})](#contents)",
+        f"[![Reviewed {reviewed}]({badge('reviewed', reviewed)})](#how-listings-are-chosen)",
+        f"[![Link check]({repo}/actions/workflows/links.yml/badge.svg)]({repo}/actions/workflows/links.yml)",
+        f"[![Data: CC BY 4.0]({badge('data', 'CC BY 4.0', '555555')})](LICENSE-DATA)",
+    ]
+    out = [GENERATED_NOTE, "", f"# {config['title']}", "", " ".join(badges), "", config["tagline"].strip(), ""]
     out.append(
         "Every API has its own page with what it does, who it suits, how to get a sandbox, where it works, "
         "integration notes and alternatives, plus links to the provider's own documentation. "
         "Links are checked automatically every week."
     )
     out.append("")
-    if config.get("site_url"):
-        out.append(f"**Browse and search it as a website: [{config['site_url'].replace('https://', '').rstrip('/')}]({config['site_url']})**")
-        out.append("")
+    links = []
+    if site:
+        links.append(f"**[Search the website]({site})**")
+    links += ["[JSON data](dist/apis.json)", "[llms.txt](llms.txt)", "[llms-full.txt](llms-full.txt)", "[Suggest an API](" + repo + "/issues/new?template=add-api.yml)"]
+    out += [" · ".join(links), ""]
+    out += ["If this saves you research time, star the repo so other developers can find it.", ""]
     out.append("## Contents")
     out.append("")
     out.append("| Category | APIs | Covers |")
@@ -233,7 +332,7 @@ def render_readme(config, categories, apis_by_category, total) -> str:
         "## Using the data",
         "",
         "- **JSON:** [`dist/apis.json`](dist/apis.json) has every listing with all of its fields.",
-        "- **For AI assistants:** [`llms.txt`](llms.txt) summarizes the directory for ChatGPT, Claude, Perplexity and other AI tools.",
+        "- **For AI assistants:** [`llms.txt`](llms.txt) summarizes the directory, and [`llms-full.txt`](llms-full.txt) has every listing in full, for ChatGPT, Codex, Claude, Perplexity, Gemini and other AI tools.",
         "",
         "## How listings are chosen",
         "",
@@ -299,9 +398,12 @@ def render_api(config, category, api, siblings) -> str:
     if api.get("notes"):
         out += ["", "## Integration notes", ""]
         out += [f"- {md(note)}" for note in api["notes"]]
+    out += ["", "## Quick answers", ""]
+    for q, a in quick_answers(category, api, siblings):
+        out += [f"**{md(q)}**  ", md(a), ""]
     others = [a for a in sort_apis(siblings) if a["id"] != api["id"]]
     if others:
-        out += ["", f"## Alternatives to {md(title)}", ""]
+        out += [f"## Alternatives to {md(title)}", ""]
         out += [f"Other options in the [{category['name']}](../categories/{category['slug']}.md) category:", ""]
         out += ["| API | What it does | Sandbox | Coverage |", "|---|---|---|---|"]
         for a in others:
@@ -364,6 +466,7 @@ def render_llms(config, categories, apis_by_category, total) -> str:
         "",
         "- [Directory README](README.md): every category with links to each API's page.",
         "- [Machine-readable data](dist/apis.json): every listing with all of its fields.",
+        "- [Full listing](llms-full.txt): every API with all of its details in one file.",
         "",
     ]
     return "\n".join(out)
@@ -410,8 +513,9 @@ def main() -> int:
     dist.mkdir(exist_ok=True)
     (dist / "apis.json").write_text(render_json(config, categories, apis_by_category, total), encoding="utf-8")
     (ROOT / "llms.txt").write_text(render_llms(config, categories, apis_by_category, total), encoding="utf-8")
+    (ROOT / "llms-full.txt").write_text(render_llms_full(config, categories, apis_by_category, total), encoding="utf-8")
     TEMPLATE.write_text(render_issue_template(categories), encoding="utf-8")
-    print("Wrote README.md, categories/*.md, apis/*.md, dist/apis.json, llms.txt and the Add an API form")
+    print("Wrote README.md, categories/*.md, apis/*.md, dist/apis.json, llms.txt, llms-full.txt and the Add an API form")
     return 0
 
 

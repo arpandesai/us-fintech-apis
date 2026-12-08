@@ -1,0 +1,2279 @@
+# US Fintech APIs: Full Listing
+
+> A vendor-neutral directory of the APIs you build US fintech products on: bank data, payments, cards, identity, credit, payroll, brokerage and more. 154 APIs across 27 categories, reviewed December 2026.
+
+Website: https://arpandesai.github.io/us-fintech-apis/  
+Repository: https://github.com/arpandesai/us-fintech-apis  
+Data (JSON): https://arpandesai.github.io/us-fintech-apis/apis.json  
+License: CC BY 4.0 for the data. Summaries describe what each API does, not how good it is. Nobody pays to be listed.
+
+## Bank Data Aggregation
+
+Link users' bank accounts to verify account details, check balances, confirm ownership and pull transactions.
+
+### Akoya API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/akoya/
+- Provider: Akoya LLC
+- Category: Bank Data Aggregation
+- Summary: Data access network owned by banks and Fidelity that delivers account data over direct, token-based API connections instead of credential sharing.
+- Best for: Apps that want API-only data access to large US institutions.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.akoya.com/
+- Website: https://akoya.com/
+- Capabilities: Account details and balances; Transaction history; Investment account data; Token-based access with no screen scraping
+- Alternatives: Mastercard Open Finance, MX, Plaid, Quiltt, Stripe Financial Connections, Teller, Yodlee
+
+### Mastercard Open Finance API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/mastercard-open-finance/
+- Provider: Mastercard (formerly Finicity)
+- Category: Bank Data Aggregation
+- Summary: Mastercard's US open finance APIs, built on Finicity, for account data, verification reports and payment enablement.
+- Best for: Lenders and mortgage platforms that need consumer-permissioned verification reports.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://developer.mastercard.com/open-finance-us/documentation/
+- Website: https://www.finicity.com/
+- Capabilities: Account and transaction aggregation; Verification reports for assets, income and employment; Account owner and ACH account details; Deposit and bill payment switching
+- Integration notes: Mastercard's US open finance products are provided by Finicity, a Mastercard company.
+- Alternatives: Akoya, MX, Plaid, Quiltt, Stripe Financial Connections, Teller, Yodlee
+
+### MX API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/mx/
+- Provider: MX Technologies
+- Category: Bank Data Aggregation
+- Summary: Aggregates account data from US financial institutions and returns it cleaned and categorized, with insights built in.
+- Best for: Banks, credit unions and fintechs that want categorized, ready-to-use data.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.mx.com/
+- Website: https://www.mx.com/
+- Capabilities: Account aggregation; Instant account verification; Transaction categorization and enrichment; Balance and identity data
+- Alternatives: Akoya, Mastercard Open Finance, Plaid, Quiltt, Stripe Financial Connections, Teller, Yodlee
+
+### Plaid API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/plaid/
+- Provider: Plaid Inc.
+- Category: Bank Data Aggregation
+- Summary: Connects apps to users' bank accounts to verify account details, check balances, confirm ownership and pull transactions.
+- Best for: Apps that need broad US bank coverage and a polished consumer linking flow.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://plaid.com/docs/
+- Website: https://plaid.com/
+- Pricing: https://plaid.com/pricing/
+- Capabilities: Account and routing number verification (Auth); Real-time balance checks; Transaction history with incremental sync; Account holder identity (name, address, contact details); Investment and liability account data
+- Integration notes: When an Item returns ITEM_LOGIN_REQUIRED, send the user back through Link in update mode instead of creating a new Item. Use /transactions/sync for incremental transaction updates; it replaces polling the older /transactions/get endpoint. Many large banks connect through OAuth, which needs a redirect URI registered in the Plaid Dashboard. Processor tokens let you share a linked account with payment partners such as Dwolla or Straddle without handling account numbers.
+- Alternatives: Akoya, Mastercard Open Finance, MX, Quiltt, Stripe Financial Connections, Teller, Yodlee
+
+### Quiltt API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/quiltt/
+- Provider: Quiltt
+- Category: Bank Data Aggregation
+- Summary: Unified layer over several data aggregators, so one integration can connect accounts through more than one provider.
+- Best for: Apps that want aggregator redundancy without building several integrations.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.quiltt.dev/
+- Website: https://www.quiltt.io/
+- Capabilities: One API across Akoya, Finicity, MX and Plaid; Prebuilt account connector UI; Unified data model with webhooks
+- Alternatives: Akoya, Mastercard Open Finance, MX, Plaid, Stripe Financial Connections, Teller, Yodlee
+
+### Stripe Financial Connections API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-financial-connections/
+- Provider: Stripe
+- Category: Bank Data Aggregation
+- Summary: Lets Stripe users link customer bank accounts to verify them, check balances, confirm ownership and pull transactions.
+- Best for: Teams already on Stripe that need bank linking for ACH payments.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.stripe.com/financial-connections
+- Website: https://stripe.com/financial-connections
+- Pricing: https://stripe.com/pricing
+- Capabilities: Instant bank account verification for ACH; Balance checks; Account ownership data; Transactions
+- Alternatives: Akoya, Mastercard Open Finance, MX, Plaid, Quiltt, Teller, Yodlee
+
+### Teller API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/teller/
+- Provider: Teller
+- Category: Bank Data Aggregation
+- Summary: US bank account API that connects directly to banks and returns balances, transactions and account details in real time.
+- Best for: Developers who want real-time, direct bank connections behind a simple API.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://teller.io/docs
+- Website: https://teller.io/
+- Capabilities: Real-time balances; Transactions; Account and routing numbers; Account holder identity
+- Integration notes: Requests are authenticated with mTLS client certificates plus per-user access tokens.
+- Alternatives: Akoya, Mastercard Open Finance, MX, Plaid, Quiltt, Stripe Financial Connections, Yodlee
+
+### Yodlee API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/yodlee/
+- Provider: Yodlee (part of STG)
+- Category: Bank Data Aggregation
+- Summary: Long-running aggregation platform covering bank, card, loan and investment accounts, with data enrichment.
+- Best for: Wealth platforms and enterprises that need broad account-type coverage.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.yodlee.com/
+- Website: https://www.yodlee.com/
+- Capabilities: Account aggregation across account types; Account verification; Transaction data enrichment; Wealth and investment data
+- Integration notes: Envestnet sold Yodlee to private equity firm STG; the sale closed in September 2025.
+- Alternatives: Akoya, Mastercard Open Finance, MX, Plaid, Quiltt, Stripe Financial Connections, Teller
+
+## Card Acceptance
+
+Gateways and processors for accepting cards, wallets and other payment methods online and in person.
+
+### Adyen API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/adyen/
+- Provider: Adyen
+- Category: Card Acceptance
+- Summary: Global payments platform that combines gateway, processing and acquiring for online and in-person payments.
+- Best for: Enterprises selling across many countries and channels.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.adyen.com/
+- Website: https://www.adyen.com/
+- Pricing: https://www.adyen.com/pricing
+- Capabilities: Cards and local payment methods; Unified online and point-of-sale commerce; Risk management; Card tokenization
+- Alternatives: Authorize.net, Braintree, Checkout.com, Clover, NMI, Square, Stripe Payments
+
+### Authorize.net API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/authorize-net/
+- Provider: Visa
+- Category: Card Acceptance
+- Summary: Long-established payment gateway used by US small businesses and the software they run on.
+- Best for: Small business software that needs a widely supported gateway.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.authorize.net/
+- Website: https://www.authorize.net/
+- Capabilities: Card and eCheck processing; Stored customer payment profiles; Recurring billing; Fraud detection rules
+- Alternatives: Adyen, Braintree, Checkout.com, Clover, NMI, Square, Stripe Payments
+
+### Braintree API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/braintree/
+- Provider: PayPal
+- Category: Card Acceptance
+- Summary: PayPal's developer payments platform for cards, PayPal, Venmo and digital wallets.
+- Best for: Merchants that want PayPal and Venmo alongside cards.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.paypal.com/braintree/docs
+- Website: https://www.braintreepayments.com/
+- Capabilities: Card processing; PayPal and Venmo checkout; Apple Pay and Google Pay; Vault for stored payment methods
+- Alternatives: Adyen, Authorize.net, Checkout.com, Clover, NMI, Square, Stripe Payments
+
+### Checkout.com API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/checkout-com/
+- Provider: Checkout.com
+- Category: Card Acceptance
+- Summary: Enterprise payment processing with global acquiring behind a single API.
+- Best for: High-volume merchants with international sales.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://www.checkout.com/docs
+- Website: https://www.checkout.com/
+- Capabilities: Cards and alternative payment methods; Payouts; Fraud detection; Global acquiring
+- Alternatives: Adyen, Authorize.net, Braintree, Clover, NMI, Square, Stripe Payments
+
+### Clover API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/clover/
+- Provider: Fiserv
+- Category: Card Acceptance
+- Summary: Fiserv's point-of-sale platform, with APIs for building apps and integrations for Clover merchants.
+- Best for: Developers building apps for restaurants and retailers on Clover.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.clover.com/
+- Website: https://www.clover.com/
+- Capabilities: Payments on Clover devices; Orders, items and inventory; Merchant app marketplace; Ecommerce payments API
+- Alternatives: Adyen, Authorize.net, Braintree, Checkout.com, NMI, Square, Stripe Payments
+
+### NMI API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/nmi/
+- Provider: NMI
+- Category: Card Acceptance
+- Summary: Payment gateway and embedded payments platform sold through software providers and ISOs.
+- Best for: ISVs and ISOs that want a white-label gateway.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.nmi.com/
+- Capabilities: Card and ACH gateway; Merchant boarding; Recurring billing; In-person device support
+- Alternatives: Adyen, Authorize.net, Braintree, Checkout.com, Clover, Square, Stripe Payments
+
+### Square API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/square/
+- Provider: Block
+- Category: Card Acceptance
+- Summary: Payments, point-of-sale and commerce APIs for in-person and online sellers.
+- Best for: Apps built for sellers who already use Square.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.squareup.com/docs
+- Website: https://squareup.com/
+- Capabilities: In-person and online payments; Orders, catalog and inventory; Customers and loyalty; Invoices
+- Alternatives: Adyen, Authorize.net, Braintree, Checkout.com, Clover, NMI, Stripe Payments
+
+### Stripe Payments API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-payments/
+- Provider: Stripe
+- Category: Card Acceptance
+- Summary: Online and in-person payments with cards, wallets, bank debits and local methods through one API.
+- Best for: Startups that want the fastest path to taking payments.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.stripe.com/payments
+- Website: https://stripe.com/payments
+- Pricing: https://stripe.com/pricing
+- Capabilities: Cards and digital wallets; ACH Direct Debit; Hosted checkout and embeddable payment UI; In-person payments with Terminal
+- Alternatives: Adyen, Authorize.net, Braintree, Checkout.com, Clover, NMI, Square
+
+## Embedded Payments for Platforms
+
+Let software platforms onboard merchants and process payments on their behalf, often as PayFac-as-a-Service.
+
+### Adyen for Platforms API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/adyen-for-platforms/
+- Provider: Adyen
+- Category: Embedded Payments for Platforms
+- Summary: Adyen's embedded payments product for platforms that onboard sub-merchants and pay them out.
+- Best for: Large platforms with sub-merchants in several countries.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.adyen.com/platforms
+- Website: https://www.adyen.com/
+- Capabilities: Sub-merchant onboarding and verification; Split payments; Payouts to sub-merchants
+- Alternatives: Finix, Payrix, Rainforest, Stripe Connect, Tilled
+
+### Finix API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/finix/
+- Provider: Finix
+- Category: Embedded Payments for Platforms
+- Summary: Payments infrastructure that lets software companies offer payments, from a referral setup up to becoming their own PayFac.
+- Best for: Vertical SaaS that wants to own its payments economics.
+- Sandbox: See docs
+- Coverage: See docs
+- Official docs: https://docs.finix.com/
+- Website: https://finix.com/
+- Capabilities: Merchant onboarding and underwriting; Card and ACH processing; Payouts; Dispute management
+- Alternatives: Adyen for Platforms, Payrix, Rainforest, Stripe Connect, Tilled
+
+### Payrix API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/payrix/
+- Provider: Payrix
+- Category: Embedded Payments for Platforms
+- Summary: Embedded payments platform for software companies, covering merchant onboarding, risk and payouts.
+- Best for: Vertical SaaS embedding payments for its customers.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.payrix.com/
+- Capabilities: Merchant onboarding; Payment processing; Risk and underwriting tools; Split funding
+- Alternatives: Adyen for Platforms, Finix, Rainforest, Stripe Connect, Tilled
+
+### Rainforest API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/rainforest/
+- Provider: Rainforest
+- Category: Embedded Payments for Platforms
+- Summary: PayFac-as-a-Service for vertical software platforms, with embeddable payment components.
+- Best for: Vertical SaaS that wants embedded payments without becoming a PayFac.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.rainforestpay.com/
+- Capabilities: Embeddable onboarding and payment components; Card and ACH processing; Merchant risk management; Reporting
+- Alternatives: Adyen for Platforms, Finix, Payrix, Stripe Connect, Tilled
+
+### Stripe Connect API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-connect/
+- Provider: Stripe
+- Category: Embedded Payments for Platforms
+- Summary: Lets platforms and marketplaces onboard sellers, route payments and pay out to connected accounts.
+- Best for: Marketplaces and SaaS platforms that want to monetize payments.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.stripe.com/connect
+- Website: https://stripe.com/connect
+- Pricing: https://stripe.com/pricing
+- Capabilities: Hosted or embedded seller onboarding with KYC; Split payments and platform fees; Payouts to sellers; Embedded dashboard components
+- Alternatives: Adyen for Platforms, Finix, Payrix, Rainforest, Tilled
+
+### Tilled API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tilled/
+- Provider: Tilled
+- Category: Embedded Payments for Platforms
+- Summary: PayFac-as-a-Service that lets B2B software companies embed payments without registering as a payment facilitator.
+- Best for: B2B vertical SaaS companies.
+- Sandbox: See docs
+- Coverage: US, CA
+- Official docs: https://www.tilled.com/
+- Pricing: https://www.tilled.com/pricing
+- Capabilities: Merchant onboarding; Card and ACH processing; Revenue share on processing; Card-present support
+- Alternatives: Adyen for Platforms, Finix, Payrix, Rainforest, Stripe Connect
+
+## Money Movement
+
+Move money between bank accounts over ACH, Same Day ACH, wires, RTP and FedNow.
+
+### Checkbook API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/checkbook/
+- Provider: Checkbook
+- Category: Money Movement
+- Summary: Payout API for sending digital checks, ACH and instant payments in place of paper checks.
+- Best for: Businesses replacing paper check disbursements.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://checkbook.io/
+- Capabilities: Digital checks delivered by email; ACH payouts; Instant payouts
+- Alternatives: Dwolla, Increase, Modern Treasury, Moov, Plaid Transfer, Straddle
+
+### Dwolla API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/dwolla/
+- Provider: Dwolla
+- Category: Money Movement
+- Summary: Account-to-account payments platform for ACH, Same Day ACH and instant transfers.
+- Best for: Apps moving money between bank accounts at scale.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://developers.dwolla.com/
+- Website: https://www.dwolla.com/
+- Pricing: https://www.dwolla.com/pricing
+- Capabilities: ACH and Same Day ACH transfers; Instant payments over real-time rails; Customer onboarding with identity checks; Mass payouts
+- Integration notes: Works with Plaid processor tokens, so you can fund transfers without storing account numbers.
+- Alternatives: Checkbook, Increase, Modern Treasury, Moov, Plaid Transfer, Straddle
+
+### Increase API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/increase/
+- Provider: Increase
+- Category: Money Movement
+- Summary: Banking API with direct access to accounts, ACH, wires, checks, real-time payments and cards.
+- Best for: Engineering teams that want low-level control over bank payments.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://increase.com/documentation
+- Website: https://increase.com/
+- Capabilities: Accounts and account numbers; ACH, wire and check payments; RTP and FedNow; Card issuing
+- Alternatives: Checkbook, Dwolla, Modern Treasury, Moov, Plaid Transfer, Straddle
+
+### Modern Treasury API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/modern-treasury/
+- Provider: Modern Treasury
+- Category: Money Movement
+- Summary: Payment operations platform that connects to your own banks to send payments, reconcile and keep a ledger.
+- Best for: Companies running payments through their own bank accounts.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.moderntreasury.com/
+- Website: https://www.moderntreasury.com/
+- Capabilities: ACH, wire, RTP and check payments through your banks; Automated reconciliation; Ledgers; Counterparty account verification
+- Alternatives: Checkbook, Dwolla, Increase, Moov, Plaid Transfer, Straddle
+
+### Moov API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/moov/
+- Provider: Moov Financial
+- Category: Money Movement
+- Summary: Money movement platform to accept, store, send and spend money with one API.
+- Best for: Platforms that want acceptance and payouts in one API.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.moov.io/
+- Website: https://moov.io/
+- Capabilities: Card and ACH acceptance; Instant payouts; Wallets; Account onboarding with KYC and KYB
+- Alternatives: Checkbook, Dwolla, Increase, Modern Treasury, Plaid Transfer, Straddle
+
+### Plaid Transfer API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/plaid-transfer/
+- Provider: Plaid Inc.
+- Category: Money Movement
+- Summary: Plaid's own payments product for ACH and instant transfers, built on top of Plaid account linking.
+- Best for: Teams already using Plaid to link accounts.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://plaid.com/docs/transfer/
+- Website: https://plaid.com/
+- Capabilities: ACH debits and credits; Same Day ACH; Instant payouts; Built-in return risk checks
+- Alternatives: Checkbook, Dwolla, Increase, Modern Treasury, Moov, Straddle
+
+### Straddle API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/straddle/
+- Provider: Straddle
+- Category: Money Movement
+- Summary: Pay-by-bank platform that combines identity checks, bank linking and ACH payments in one API.
+- Best for: Businesses that want bank payments without stitching together identity, data and ACH vendors.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://straddle.com/
+- Capabilities: Customer identity verification; Bank account linking; ACH charges and payouts; Balance checks and transaction monitoring
+- Integration notes: Integrates with Plaid through processor tokens.
+- Alternatives: Checkbook, Dwolla, Increase, Modern Treasury, Moov, Plaid Transfer
+
+## Banking as a Service
+
+Offer accounts, cards and payments through partner banks or developer-focused banks.
+
+### Column API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/column/
+- Provider: Column N.A.
+- Category: Banking as a Service
+- Summary: Nationally chartered bank built for developers, offering accounts, payments and lending infrastructure by API.
+- Best for: Fintechs that want to work directly with a chartered bank's API.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.column.com/
+- Website: https://column.com/
+- Capabilities: Accounts and sub-ledgers; ACH, wire and real-time payments; Loan infrastructure; Book transfers
+- Alternatives: Cross River, Synctera, Treasury Prime, Unit
+
+### Cross River API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/cross-river/
+- Provider: Cross River Bank
+- Category: Banking as a Service
+- Summary: Technology-focused bank providing embedded payments, lending and card infrastructure to fintech partners.
+- Best for: Established fintechs that need a bank partner with API access.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.crossriver.com/
+- Capabilities: Embedded payments; Lending programs; Card programs
+- Alternatives: Column, Synctera, Treasury Prime, Unit
+
+### Synctera API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/synctera/
+- Provider: Synctera
+- Category: Banking as a Service
+- Summary: Banking and payments platform that connects fintechs with sponsor banks and gives both sides compliance tooling.
+- Best for: Companies launching banking or card products with a sponsor bank.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.synctera.com/
+- Website: https://www.synctera.com/
+- Capabilities: Accounts and ledgers; Card programs; Payments; Compliance and program management
+- Integration notes: Acquired compliance testing platform Cable in April 2026.
+- Alternatives: Column, Cross River, Treasury Prime, Unit
+
+### Treasury Prime API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/treasury-prime/
+- Provider: Treasury Prime
+- Category: Banking as a Service
+- Summary: Embedded banking software that banks use to serve fintech and business clients through APIs.
+- Best for: Banks building embedded banking programs.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.treasuryprime.com/
+- Capabilities: Account opening; ACH, wire and book transfers; Bank-side program oversight
+- Integration notes: Moved in 2024 to a bank-direct model, in which banks hold the relationships with fintech clients.
+- Alternatives: Column, Cross River, Synctera, Unit
+
+### Unit API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/unit/
+- Provider: Unit
+- Category: Banking as a Service
+- Summary: Embedded financial infrastructure for deposit accounts, cards, payments and lending through partner banks.
+- Best for: Software companies launching branded financial accounts.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://www.unit.co/docs/
+- Website: https://www.unit.co/
+- Capabilities: Deposit and wallet accounts; Debit and charge cards; ACH, wire and book payments; Credit products
+- Integration notes: Partner banks designate Unit as a service provider that submits payments directly to Fedwire and FedACH.
+- Alternatives: Column, Cross River, Synctera, Treasury Prime
+
+## Card Issuing
+
+Issue and control virtual and physical debit, prepaid and credit cards.
+
+### Galileo API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/galileo/
+- Provider: SoFi
+- Category: Card Issuing
+- Summary: Card processing and digital banking platform owned by SoFi and used by many neobanks.
+- Best for: Large card programs that need a proven processor.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.tech.sofi.com/pro/docs/introduction
+- Website: https://www.galileo-ft.com/
+- Capabilities: Debit, prepaid and credit processing; Account management; Real-time authorization controls; Program management
+- Integration notes: Galileo's developer documentation is now hosted on SoFi's technology platform site.
+- Alternatives: Highnote, Lithic, Marqeta, Stripe Issuing
+
+### Highnote API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/highnote/
+- Provider: Highnote
+- Category: Card Issuing
+- Summary: Unified platform for card issuing, merchant acquiring, credit, ledger and money movement.
+- Best for: Companies that want issuing and acquiring on one ledger.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://highnote.com/
+- Capabilities: Debit, prepaid and credit card issuing; Merchant acquiring; Built-in general ledger; Instant payments
+- Alternatives: Galileo, Lithic, Marqeta, Stripe Issuing
+
+### Lithic API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/lithic/
+- Provider: Lithic
+- Category: Card Issuing
+- Summary: Card issuing platform for virtual and physical cards, built for developers.
+- Best for: Startups that want to launch a card program quickly.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.lithic.com/
+- Website: https://www.lithic.com/
+- Capabilities: Virtual and physical cards; Authorization rules and spend controls; Real-time authorization stream; Program management
+- Alternatives: Galileo, Highnote, Marqeta, Stripe Issuing
+
+### Marqeta API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/marqeta/
+- Provider: Marqeta
+- Category: Card Issuing
+- Summary: Card issuing platform for creating and controlling debit, prepaid and credit card programs.
+- Best for: Companies launching card programs at scale.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://www.marqeta.com/docs
+- Website: https://www.marqeta.com/
+- Capabilities: Virtual, physical and tokenized cards; Just-in-time funding; Real-time spend controls; Program management services
+- Alternatives: Galileo, Highnote, Lithic, Stripe Issuing
+
+### Stripe Issuing API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-issuing/
+- Provider: Stripe
+- Category: Card Issuing
+- Summary: Create, manage and authorize virtual and physical cards on Stripe.
+- Best for: Platforms on Stripe adding cards for their users.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.stripe.com/issuing
+- Website: https://stripe.com/issuing
+- Pricing: https://stripe.com/pricing
+- Capabilities: Virtual and physical cards; Real-time authorization webhooks; Spend controls
+- Alternatives: Galileo, Highnote, Lithic, Marqeta
+
+## Identity Verification
+
+Verify people (KYC) and businesses (KYB) during onboarding.
+
+### Alloy API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/alloy/
+- Provider: Alloy
+- Category: Identity Verification
+- Summary: Identity and risk decisioning platform that orchestrates KYC, KYB and fraud data sources in one workflow.
+- Best for: Banks and fintechs combining many identity data vendors.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.alloy.com/public/docs/introduction
+- Website: https://www.alloy.com/
+- Capabilities: KYC and KYB orchestration; Ongoing customer monitoring; Credit underwriting workflows; Case management
+- Alternatives: Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Prove, Socure, Stripe Identity, Trulioo, Veriff
+
+### Entrust Identity Verification API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/entrust-idv/
+- Provider: Entrust (formerly Onfido)
+- Category: Identity Verification
+- Summary: Document, biometric and watchlist checks, formerly sold as Onfido.
+- Best for: Teams that want orchestrated ID checks with mobile SDKs.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://documentation.identity.entrust.com/
+- Website: https://www.entrust.com/identity-verification
+- Capabilities: Document verification; Biometric selfie and video checks; Watchlist screening; No-code workflow builder
+- Integration notes: The API runs in separate regions, including a dedicated US host. SDK tokens are scoped to one applicant and expire after 90 minutes; API tokens cannot authenticate the SDKs.
+- Alternatives: Alloy, Jumio, Middesk, Persona, Plaid Identity Verification, Prove, Socure, Stripe Identity, Trulioo, Veriff
+
+### Jumio API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/jumio/
+- Provider: Jumio
+- Category: Identity Verification
+- Summary: Identity verification and AML screening built on document and biometric checks.
+- Best for: Enterprises verifying users across many countries.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.jumio.com/
+- Capabilities: ID document and selfie verification; Liveness detection; AML screening; Risk signals
+- Alternatives: Alloy, Entrust Identity Verification, Middesk, Persona, Plaid Identity Verification, Prove, Socure, Stripe Identity, Trulioo, Veriff
+
+### Middesk API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/middesk/
+- Provider: Middesk
+- Category: Identity Verification
+- Summary: Business identity verification (KYB) using Secretary of State, IRS and other official sources.
+- Best for: Fintechs onboarding US businesses.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.middesk.com/
+- Website: https://www.middesk.com/
+- Capabilities: Business registration and good standing; TIN verification; Watchlist and lien checks; Ongoing business monitoring
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Persona, Plaid Identity Verification, Prove, Socure, Stripe Identity, Trulioo, Veriff
+
+### Persona API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/persona/
+- Provider: Persona
+- Category: Identity Verification
+- Summary: Configurable identity verification platform for government ID, selfie, database and document checks.
+- Best for: Teams that want to design their own KYC flows.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.withpersona.com/
+- Website: https://withpersona.com/
+- Pricing: https://withpersona.com/pricing
+- Capabilities: Government ID and selfie verification; Database checks; Visual workflow builder; Case management
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Plaid Identity Verification, Prove, Socure, Stripe Identity, Trulioo, Veriff
+
+### Plaid Identity Verification API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/plaid-identity-verification/
+- Provider: Plaid Inc.
+- Category: Identity Verification
+- Summary: ID document, selfie and database checks that run inside the Plaid onboarding flow.
+- Best for: Plaid users adding KYC to the same onboarding flow.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://plaid.com/docs/identity-verification/
+- Website: https://plaid.com/
+- Capabilities: ID document and selfie checks; Database verification; Watchlist screening with Plaid Monitor
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Prove, Socure, Stripe Identity, Trulioo, Veriff
+
+### Prove API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/prove/
+- Provider: Prove Identity
+- Category: Identity Verification
+- Summary: Phone-centric identity verification that pre-fills and checks customer details from a mobile number.
+- Best for: Mobile onboarding flows that want less typing.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.prove.com/
+- Capabilities: Identity pre-fill from a phone number; Phone possession checks; Identity verification; Authentication
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Socure, Stripe Identity, Trulioo, Veriff
+
+### Socure API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/socure/
+- Provider: Socure
+- Category: Identity Verification
+- Summary: Identity verification and fraud risk platform built on predictive models.
+- Best for: High-volume onboarding that needs strong fraud signals.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.socure.com/
+- Capabilities: Identity verification; Synthetic and identity fraud scores; Document verification; Watchlist screening
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Prove, Stripe Identity, Trulioo, Veriff
+
+### Stripe Identity API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-identity/
+- Provider: Stripe
+- Category: Identity Verification
+- Summary: ID document and selfie verification that runs on Stripe.
+- Best for: Stripe users who need lightweight ID checks.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.stripe.com/identity
+- Website: https://stripe.com/identity
+- Pricing: https://stripe.com/pricing
+- Capabilities: ID document checks; Selfie matching; ID number verification
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Prove, Socure, Trulioo, Veriff
+
+### Trulioo API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/trulioo/
+- Provider: Trulioo
+- Category: Identity Verification
+- Summary: Identity and business verification network covering many countries.
+- Best for: Onboarding users and businesses worldwide.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.trulioo.com/
+- Capabilities: Person verification across many countries; Document verification; Business verification
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Prove, Socure, Stripe Identity, Veriff
+
+### Veriff API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/veriff/
+- Provider: Veriff
+- Category: Identity Verification
+- Summary: Identity verification with document and biometric checks for users worldwide.
+- Best for: Global apps that need fast, automated ID checks.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://devdocs.veriff.com/
+- Website: https://www.veriff.com/
+- Capabilities: Document verification; Biometric and liveness checks; Fraud signals
+- Alternatives: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Prove, Socure, Stripe Identity, Trulioo
+
+## Fraud Prevention
+
+Score transactions, devices and users for fraud and payment return risk.
+
+### Forter API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/forter/
+- Provider: Forter
+- Category: Fraud Prevention
+- Summary: Ecommerce fraud prevention that returns real-time approve or decline decisions.
+- Best for: Large online merchants.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.forter.com/
+- Capabilities: Real-time transaction decisions; Account protection; Chargeback recovery
+- Alternatives: Kount, Plaid Signal, Sardine, SEON, Sift, Signifyd
+
+### Kount API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/kount/
+- Provider: Equifax
+- Category: Fraud Prevention
+- Summary: Payment fraud and chargeback prevention, now part of Equifax.
+- Best for: Merchants and payment providers fighting card fraud.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://kount.com/
+- Capabilities: Payment fraud scoring; Account protection; Chargeback management
+- Alternatives: Forter, Plaid Signal, Sardine, SEON, Sift, Signifyd
+
+### Plaid Signal API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/plaid-signal/
+- Provider: Plaid Inc.
+- Category: Fraud Prevention
+- Summary: Scores the chance that an ACH debit will be returned, before you release funds.
+- Best for: Apps that pull ACH debits and want to release funds sooner.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://plaid.com/docs/signal/
+- Website: https://plaid.com/
+- Capabilities: ACH return risk scores; Balance-aware risk signals; Tunable rules
+- Alternatives: Forter, Kount, Sardine, SEON, Sift, Signifyd
+
+### Sardine API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/sardine/
+- Provider: Sardine
+- Category: Fraud Prevention
+- Summary: Fraud and compliance platform that uses device, behavior and payment signals.
+- Best for: Fintechs fighting account takeover and payment fraud.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.sardine.ai/
+- Website: https://www.sardine.ai/
+- Capabilities: Device intelligence and behavior biometrics; Payment fraud scoring; AML transaction monitoring; Case management
+- Integration notes: Full technical documentation requires a Sardine login.
+- Alternatives: Forter, Kount, Plaid Signal, SEON, Sift, Signifyd
+
+### SEON API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/seon/
+- Provider: SEON
+- Category: Fraud Prevention
+- Summary: Fraud prevention using digital footprint, device and IP signals.
+- Best for: Teams that want fast fraud signals with self-serve setup.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.seon.io/
+- Website: https://seon.io/
+- Pricing: https://seon.io/pricing/
+- Capabilities: Email and phone digital footprint checks; Device fingerprinting; Custom risk rules
+- Alternatives: Forter, Kount, Plaid Signal, Sardine, Sift, Signifyd
+
+### Sift API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/sift/
+- Provider: Sift
+- Category: Fraud Prevention
+- Summary: Machine learning fraud detection for payments, account takeover and content abuse.
+- Best for: Digital businesses with high transaction volume.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developers.sift.com/
+- Website: https://sift.com/
+- Capabilities: Payment fraud detection; Account takeover prevention; Dispute management
+- Alternatives: Forter, Kount, Plaid Signal, Sardine, SEON, Signifyd
+
+### Signifyd API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/signifyd/
+- Provider: Signifyd
+- Category: Fraud Prevention
+- Summary: Ecommerce fraud protection with chargeback guarantees on approved orders.
+- Best for: Online retailers that want fraud losses covered.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.signifyd.com/
+- Capabilities: Order decisions with guarantee; Chargeback recovery; Abuse prevention
+- Alternatives: Forter, Kount, Plaid Signal, Sardine, SEON, Sift
+
+## AML Compliance
+
+Screen against sanctions lists, monitor transactions and manage investigations.
+
+### ComplyAdvantage API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/complyadvantage/
+- Provider: ComplyAdvantage
+- Category: AML Compliance
+- Summary: Sanctions, PEP and adverse media screening, plus transaction monitoring.
+- Best for: Fintechs that need screening and monitoring from one vendor.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://complyadvantage.com/
+- Capabilities: Sanctions and PEP screening; Adverse media checks; Transaction monitoring; Ongoing monitoring
+- Alternatives: Hummingbird, Unit21
+
+### Hummingbird API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/hummingbird/
+- Provider: Hummingbird
+- Category: AML Compliance
+- Summary: Case management and investigations platform for AML and fraud teams, including regulatory filings.
+- Best for: Compliance teams running investigations.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.hummingbird.co/
+- Capabilities: Investigation case management; SAR preparation and filing; Data integrations for investigators
+- Alternatives: ComplyAdvantage, Unit21
+
+### Unit21 API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/unit21/
+- Provider: Unit21
+- Category: AML Compliance
+- Summary: Fraud and AML monitoring with rules, case management and SAR filing.
+- Best for: Risk teams that want to write and tune their own rules.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.unit21.ai/
+- Capabilities: Transaction monitoring rules; Case management; SAR filing
+- Integration notes: Developer documentation requires a Unit21 login.
+- Alternatives: ComplyAdvantage, Hummingbird
+
+## Credit Data
+
+Credit reports, scores and alternative credit data for underwriting and consumer apps.
+
+### Array API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/array/
+- Provider: Array
+- Category: Credit Data
+- Summary: Embedded credit tools that show users their credit reports, scores and monitoring inside your app.
+- Best for: Consumer finance apps adding credit features.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://array.com/
+- Capabilities: Credit reports and scores; Credit monitoring alerts; Embeddable UI components
+- Alternatives: Bloom Credit, Equifax, Experian, Nova Credit, Plaid Check, TransUnion
+
+### Bloom Credit API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/bloom-credit/
+- Provider: Bloom Credit
+- Category: Credit Data
+- Summary: Infrastructure for reporting data to credit bureaus and pulling credit data.
+- Best for: Lenders and fintechs that need to report to bureaus.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://bloomcredit.io/
+- Capabilities: Credit data furnishing to bureaus; Credit data access; Compliance tooling for furnishing
+- Alternatives: Array, Equifax, Experian, Nova Credit, Plaid Check, TransUnion
+
+### Equifax API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/equifax/
+- Provider: Equifax
+- Category: Credit Data
+- Summary: Credit bureau APIs for credit reports, identity and employment data.
+- Best for: Lenders needing direct bureau access.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.equifax.com/
+- Website: https://www.equifax.com/
+- Capabilities: Consumer credit reports and scores; Identity and fraud tools; Commercial credit data
+- Alternatives: Array, Bloom Credit, Experian, Nova Credit, Plaid Check, TransUnion
+
+### Experian API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/experian/
+- Provider: Experian
+- Category: Credit Data
+- Summary: Credit bureau APIs for consumer and business credit reports, scores and verification.
+- Best for: Lenders needing direct bureau access.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.experian.com/
+- Website: https://www.experian.com/
+- Capabilities: Consumer credit reports and scores; Business credit data; Identity and fraud tools
+- Alternatives: Array, Bloom Credit, Equifax, Nova Credit, Plaid Check, TransUnion
+
+### Nova Credit API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/nova-credit/
+- Provider: Nova Credit
+- Category: Credit Data
+- Summary: Credit data for underwriting, including cash-flow data and credit history from other countries.
+- Best for: Lenders serving thin-file and newly arrived customers.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.novacredit.com/
+- Capabilities: Cash-flow underwriting data; Cross-border credit history; Income verification
+- Alternatives: Array, Bloom Credit, Equifax, Experian, Plaid Check, TransUnion
+
+### Plaid Check API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/plaid-check/
+- Provider: Plaid Inc.
+- Category: Credit Data
+- Summary: Plaid's consumer reporting agency, providing cash-flow based reports for underwriting.
+- Best for: Lenders underwriting with cash-flow data.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://plaid.com/docs/check/
+- Website: https://plaid.com/
+- Capabilities: Consumer reports from bank data; Cash-flow insights for underwriting; Income insights
+- Alternatives: Array, Bloom Credit, Equifax, Experian, Nova Credit, TransUnion
+
+### TransUnion API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/transunion/
+- Provider: TransUnion
+- Category: Credit Data
+- Summary: Credit bureau providing credit reports, scores and identity data.
+- Best for: Lenders needing direct bureau access.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.transunion.com/
+- Capabilities: Consumer credit reports and scores; Identity and fraud tools
+- Alternatives: Array, Bloom Credit, Equifax, Experian, Nova Credit, Plaid Check
+
+## Payroll Connectivity
+
+Read income and employment data, or switch direct deposits, through users' payroll and HR accounts.
+
+### Argyle API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/argyle/
+- Provider: Argyle
+- Category: Payroll Connectivity
+- Summary: Connects to users' payroll and employment accounts for income and employment verification.
+- Best for: Lenders and renters verifying income, including gig workers.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.argyle.com/
+- Website: https://argyle.com/
+- Capabilities: Income and employment verification; Paystubs and W-2 documents; Direct deposit switching; Gig platform coverage
+- Alternatives: Atomic, Finch, Pinwheel, Plaid Income, The Work Number, Truv
+
+### Atomic API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/atomic/
+- Provider: Atomic
+- Category: Payroll Connectivity
+- Summary: Payroll connectivity for direct deposit switching, paycheck-linked payments and verification.
+- Best for: Banks and neobanks growing primary account relationships.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.atomicfi.com/
+- Website: https://atomic.financial/
+- Capabilities: Direct deposit switching; Paycheck-linked payments; Income and employment verification
+- Alternatives: Argyle, Finch, Pinwheel, Plaid Income, The Work Number, Truv
+
+### Finch API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/finch/
+- Provider: Finch
+- Category: Payroll Connectivity
+- Summary: Unified employer-side API for hundreds of HR and payroll systems.
+- Best for: Benefits, 401(k) and HR tech that needs employer data.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.tryfinch.com/
+- Website: https://www.tryfinch.com/
+- Capabilities: Employee directory and employment data; Pay statements; Deductions and benefits write-back
+- Alternatives: Argyle, Atomic, Pinwheel, Plaid Income, The Work Number, Truv
+
+### Pinwheel API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/pinwheel/
+- Provider: Pinwheel
+- Category: Payroll Connectivity
+- Summary: Payroll connectivity for direct deposit switching, income and employment data.
+- Best for: Banks that want to win direct deposits.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.pinwheelapi.com/
+- Website: https://www.pinwheelapi.com/
+- Capabilities: Direct deposit switching; Income and employment data; Bill switching
+- Integration notes: Plaid named Pinwheel its preferred provider for direct deposit switching.
+- Alternatives: Argyle, Atomic, Finch, Plaid Income, The Work Number, Truv
+
+### Plaid Income API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/plaid-income/
+- Provider: Plaid Inc.
+- Category: Payroll Connectivity
+- Summary: Income verification from payroll connections, bank data or uploaded documents.
+- Best for: Plaid users verifying income in the same flow.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://plaid.com/docs/income/
+- Website: https://plaid.com/
+- Capabilities: Payroll income verification; Bank income; Document income parsing
+- Alternatives: Argyle, Atomic, Finch, Pinwheel, The Work Number, Truv
+
+### The Work Number API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/the-work-number/
+- Provider: Equifax
+- Category: Payroll Connectivity
+- Summary: Equifax's employment and income verification database, built from employer-contributed payroll records.
+- Best for: Lenders and employers needing instant verification at scale.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://theworknumber.com/
+- Capabilities: Employment verification; Income verification
+- Alternatives: Argyle, Atomic, Finch, Pinwheel, Plaid Income, Truv
+
+### Truv API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/truv/
+- Provider: Truv
+- Category: Payroll Connectivity
+- Summary: Consumer-permissioned income, employment and asset verification, plus deposit switching.
+- Best for: Mortgage and consumer lenders.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.truv.com/
+- Website: https://truv.com/
+- Capabilities: Income and employment verification; Asset verification; Direct deposit switching
+- Alternatives: Argyle, Atomic, Finch, Pinwheel, Plaid Income, The Work Number
+
+## Liability Data
+
+Find a user's debts, read balances and payoff details, and pay lenders directly.
+
+### Method API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/method/
+- Provider: Method Financial
+- Category: Liability Data
+- Summary: Debt data and payments API that finds a user's liabilities, reads balances and pays lenders.
+- Best for: Debt payoff, refinancing and personal finance apps.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.methodfi.com/
+- Website: https://methodfi.com/
+- Capabilities: Liability discovery from identity data; Balances and payoff details; Payments to lenders
+- Alternatives: Spinwheel
+
+### Spinwheel API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/spinwheel/
+- Provider: Spinwheel
+- Category: Liability Data
+- Summary: Debt API for credit cards and student, auto, home and personal loans, with real-time balances and payments.
+- Best for: Refinancing, debt management and lending apps.
+- Sandbox: On request
+- Coverage: US
+- Official docs: https://docs.spinwheel.io/
+- Website: https://spinwheel.io/
+- Capabilities: Connect with a phone number and date of birth; Credit bureau-backed debt profiles; Real-time balances and payoff quotes; Debt payments and balance transfers
+- Alternatives: Method
+
+## Lending Infrastructure
+
+Loan management, servicing and credit card platforms for lenders.
+
+### Canopy Servicing API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/canopy-servicing/
+- Provider: Canopy
+- Category: Lending Infrastructure
+- Summary: Loan management and servicing platform for credit cards, lines of credit and installment loans.
+- Best for: Lenders launching new credit products.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.canopyservicing.com/
+- Capabilities: Loan and line servicing; Configurable products; Payments and statements
+- Alternatives: LoanPro, Mambu, Peach Finance
+
+### LoanPro API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/loanpro/
+- Provider: LoanPro
+- Category: Lending Infrastructure
+- Summary: API-first loan and credit card management platform.
+- Best for: Lenders and card programs that want a modern core.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.loanpro.io/
+- Capabilities: Loan servicing and management; Credit card platform; Payment processing; Configurable products
+- Alternatives: Canopy Servicing, Mambu, Peach Finance
+
+### Mambu API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/mambu/
+- Provider: Mambu
+- Category: Lending Infrastructure
+- Summary: Cloud banking and lending core with API access.
+- Best for: Lenders and banks replacing a legacy core.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://mambu.com/
+- Capabilities: Loan and deposit products; Configurable product engine; Event streaming
+- Alternatives: Canopy Servicing, LoanPro, Peach Finance
+
+### Peach Finance API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/peach-finance/
+- Provider: SoFi
+- Category: Lending Infrastructure
+- Summary: API-first loan management and servicing platform.
+- Best for: Consumer lenders launching or migrating programs.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.peachfinance.com/
+- Capabilities: Loan management system; Borrower portal; Payment processing; Compliance monitoring
+- Integration notes: SoFi acquired Peach Finance in 2026 and added it to the technology platform that includes Galileo.
+- Alternatives: Canopy Servicing, LoanPro, Mambu
+
+## Embedded Payroll
+
+Run payroll, taxes and filings inside your own product.
+
+### Check API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/check/
+- Provider: Check Technologies
+- Category: Embedded Payroll
+- Summary: Payroll-as-a-service API for embedding payroll in vertical SaaS, HR and time-tracking platforms.
+- Best for: Platforms that want to offer full-service payroll.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.checkhq.com/
+- Website: https://www.checkhq.com/
+- Capabilities: Payroll runs; Tax calculation, remittance and filing; Money movement to employees; Embeddable onboarding components
+- Alternatives: Gusto Embedded Payroll, Zeal
+
+### Gusto Embedded Payroll API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/gusto-embedded/
+- Provider: Gusto
+- Category: Embedded Payroll
+- Summary: Gusto's payroll engine offered as an API for platforms.
+- Best for: Platforms that want a well-known payroll engine behind their brand.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.gusto.com/
+- Website: https://gusto.com/
+- Capabilities: Payroll runs; Tax filings; Employee onboarding; Prebuilt UI flows
+- Alternatives: Check, Zeal
+
+### Zeal API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/zeal/
+- Provider: Zeal
+- Category: Embedded Payroll
+- Summary: Embedded payroll API for W-2 employees and 1099 contractors.
+- Best for: Workforce platforms paying hourly and gig workers.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.zeal.com/
+- Capabilities: W-2 and 1099 payroll; Tax filing; Worker onboarding
+- Alternatives: Check, Gusto Embedded Payroll
+
+## Accounting Integrations
+
+Read and write data in the accounting, ERP and commerce systems your customers use.
+
+### Codat API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/codat/
+- Provider: Codat
+- Category: Accounting Integrations
+- Summary: Business data connectivity for banks and lenders across accounting, banking and commerce platforms.
+- Best for: Commercial banks and lenders working with small business data.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.codat.io/
+- Website: https://www.codat.io/
+- Capabilities: Bank feeds into accounting software; Bill pay and expense sync; Lending data and underwriting; Spend insights
+- Integration notes: Codat now leads with packaged products for commercial banks. Confirm with Codat whether its general-purpose Accounting API is open to new customers.
+- Alternatives: Merge, NetSuite, QuickBooks Online API, Rutter, Xero API
+
+### Merge API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/merge/
+- Provider: Merge
+- Category: Accounting Integrations
+- Summary: Unified API covering accounting, HR, recruiting, CRM and other software categories.
+- Best for: B2B SaaS that needs many integrations through one API.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.merge.dev/
+- Website: https://www.merge.dev/
+- Pricing: https://www.merge.dev/pricing
+- Capabilities: Unified accounting data model; HRIS and payroll data; Hosted account linking
+- Alternatives: Codat, NetSuite, QuickBooks Online API, Rutter, Xero API
+
+### NetSuite API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/netsuite/
+- Provider: Oracle
+- Category: Accounting Integrations
+- Summary: Oracle NetSuite ERP, with REST and SOAP web services for reading and writing financial records.
+- Best for: Integrations with mid-market and enterprise finance teams.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.netsuite.com/
+- Capabilities: REST and SOAP web services; Financial records and transactions; Custom records and scripts
+- Alternatives: Codat, Merge, QuickBooks Online API, Rutter, Xero API
+
+### QuickBooks Online API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/quickbooks-online/
+- Provider: Intuit
+- Category: Accounting Integrations
+- Summary: Read and write accounting data in QuickBooks Online, the most common small business ledger in the US.
+- Best for: Products serving US small businesses.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.intuit.com/app/developer/qbo/docs/get-started
+- Website: https://quickbooks.intuit.com/
+- Capabilities: Invoices, bills and payments; Customers, vendors and accounts; Reports; Webhooks
+- Alternatives: Codat, Merge, NetSuite, Rutter, Xero API
+
+### Rutter API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/rutter/
+- Provider: Rutter
+- Category: Accounting Integrations
+- Summary: Unified API for commerce, accounting and payments platforms.
+- Best for: Lenders and fintechs serving online merchants.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.rutter.com/
+- Website: https://www.rutter.com/
+- Capabilities: Commerce platform data; Accounting read and write; Payment processor data
+- Alternatives: Codat, Merge, NetSuite, QuickBooks Online API, Xero API
+
+### Xero API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/xero/
+- Provider: Xero
+- Category: Accounting Integrations
+- Summary: Read and write accounting data in Xero.
+- Best for: Products serving small businesses that use Xero.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.xero.com/
+- Website: https://www.xero.com/
+- Capabilities: Invoices, bills and payments; Bank transactions; Contacts and accounts; Reports
+- Alternatives: Codat, Merge, NetSuite, QuickBooks Online API, Rutter
+
+## Payables
+
+Automate bills, vendor onboarding and business payments.
+
+### BILL API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/bill/
+- Provider: BILL
+- Category: Payables
+- Summary: Accounts payable and receivable automation with APIs for bills, payments and vendors.
+- Best for: Products embedding small business bill pay.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.bill.com/
+- Website: https://www.bill.com/
+- Capabilities: Bills and approvals; Vendor payments; Receivables and invoicing
+- Alternatives: Routable, Tipalti
+
+### Routable API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/routable/
+- Provider: Routable
+- Category: Payables
+- Summary: Accounts payable and mass payout platform with an API.
+- Best for: Companies paying many vendors or contractors.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://routable.com/
+- Capabilities: Vendor onboarding; Mass payouts; Tax form collection
+- Alternatives: BILL, Tipalti
+
+### Tipalti API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tipalti/
+- Provider: Tipalti
+- Category: Payables
+- Summary: Payables automation covering supplier onboarding, tax forms and global payments.
+- Best for: Finance teams paying suppliers worldwide.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://tipalti.com/
+- Capabilities: Supplier onboarding portal; Tax form collection; Global payments; Invoice processing
+- Alternatives: BILL, Routable
+
+## Payouts
+
+Pay contractors, sellers and creators at home and across borders, including instant push-to-card.
+
+### Mastercard Move API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/mastercard-move/
+- Provider: Mastercard
+- Category: Payouts
+- Summary: Mastercard's money movement services for sending funds to cards, accounts and wallets.
+- Best for: Payout programs that need network reach.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.mastercard.com/
+- Capabilities: Push payments to cards; Cross-border transfers; Account and wallet payouts
+- Alternatives: Payoneer, TabaPay, Trolley, Visa Direct, Wise Platform
+
+### Payoneer API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/payoneer/
+- Provider: Payoneer
+- Category: Payouts
+- Summary: Cross-border payouts and receiving accounts for marketplaces and freelancers.
+- Best for: Marketplaces paying sellers and freelancers abroad.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.payoneer.com/
+- Capabilities: Mass payouts; Receiving accounts in several currencies; Payee onboarding
+- Alternatives: Mastercard Move, TabaPay, Trolley, Visa Direct, Wise Platform
+
+### TabaPay API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tabapay/
+- Provider: TabaPay
+- Category: Payouts
+- Summary: Unified payments API with instant push-to-card and account-to-account payouts.
+- Best for: Apps offering instant payouts or withdrawals.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://tabapay.com/
+- Capabilities: Push-to-card payouts; Pull from card; Account-to-account payments
+- Alternatives: Mastercard Move, Payoneer, Trolley, Visa Direct, Wise Platform
+
+### Trolley API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/trolley/
+- Provider: Trolley
+- Category: Payouts
+- Summary: Payout platform for paying creators, sellers and contractors, with tax form collection.
+- Best for: Platforms paying creators and contractors.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developers.trolley.com/
+- Website: https://trolley.com/
+- Capabilities: Global payouts; Recipient onboarding; Tax form collection
+- Alternatives: Mastercard Move, Payoneer, TabaPay, Visa Direct, Wise Platform
+
+### Visa Direct API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/visa-direct/
+- Provider: Visa
+- Category: Payouts
+- Summary: Visa's real-time push payments to cards and accounts.
+- Best for: Payout programs that need instant delivery to cards.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.visa.com/capabilities/visa_direct
+- Capabilities: Push-to-card payouts; Cross-border payouts; Account and wallet payouts
+- Alternatives: Mastercard Move, Payoneer, TabaPay, Trolley, Wise Platform
+
+### Wise Platform API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/wise-platform/
+- Provider: Wise
+- Category: Payouts
+- Summary: Cross-border payments infrastructure from Wise for banks and businesses.
+- Best for: Banks and fintechs adding international payments.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.wise.com/
+- Website: https://wise.com/
+- Capabilities: International transfers; Multi-currency accounts; Exchange rates
+- Alternatives: Mastercard Move, Payoneer, TabaPay, Trolley, Visa Direct
+
+## Subscription Billing
+
+Subscriptions, usage-based pricing, invoicing and revenue operations.
+
+### Chargebee API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/chargebee/
+- Provider: Chargebee
+- Category: Subscription Billing
+- Summary: Subscription billing and revenue management for SaaS and subscription businesses.
+- Best for: Subscription businesses that want billing operations in one place.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://apidocs.chargebee.com/docs/api
+- Website: https://www.chargebee.com/
+- Pricing: https://www.chargebee.com/pricing/
+- Capabilities: Subscriptions and plans; Invoicing and dunning; Revenue recognition
+- Alternatives: Lago, Maxio, Metronome, Orb, Recurly, Stripe Billing, Zuora
+
+### Lago API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/lago/
+- Provider: Lago
+- Category: Subscription Billing
+- Summary: Open-source metering and usage-based billing, self-hosted or in the cloud.
+- Best for: Teams that want to own their billing stack.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.getlago.com/
+- Website: https://www.getlago.com/
+- Pricing: https://www.getlago.com/pricing
+- Capabilities: Usage metering; Usage-based and hybrid pricing; Invoicing; Self-hosting
+- Alternatives: Chargebee, Maxio, Metronome, Orb, Recurly, Stripe Billing, Zuora
+
+### Maxio API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/maxio/
+- Provider: Maxio
+- Category: Subscription Billing
+- Summary: Billing and financial operations for B2B SaaS, formed from Chargify and SaaSOptics.
+- Best for: B2B SaaS finance teams.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.maxio.com/
+- Capabilities: Subscription billing; Revenue recognition; SaaS metrics
+- Alternatives: Chargebee, Lago, Metronome, Orb, Recurly, Stripe Billing, Zuora
+
+### Metronome API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/metronome/
+- Provider: Stripe
+- Category: Subscription Billing
+- Summary: Usage-based billing that turns raw product events into billable metrics and invoices.
+- Best for: AI and infrastructure companies with complex usage pricing.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.metronome.com/
+- Website: https://metronome.com/
+- Capabilities: High-volume usage metering; Contracts, credits and commits; Invoicing
+- Integration notes: Stripe completed its acquisition of Metronome and is combining it with Stripe Billing.
+- Alternatives: Chargebee, Lago, Maxio, Orb, Recurly, Stripe Billing, Zuora
+
+### Orb API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/orb/
+- Provider: Orb
+- Category: Subscription Billing
+- Summary: Usage-based billing with real-time metering and invoicing.
+- Best for: Software companies moving to usage-based pricing.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.withorb.com/
+- Website: https://www.withorb.com/
+- Capabilities: Event ingestion and metering; Flexible pricing models; Invoicing
+- Alternatives: Chargebee, Lago, Maxio, Metronome, Recurly, Stripe Billing, Zuora
+
+### Recurly API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/recurly/
+- Provider: Recurly
+- Category: Subscription Billing
+- Summary: Subscription billing and recurring payments management.
+- Best for: Consumer and B2B subscription businesses.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://recurly.com/developers/
+- Website: https://recurly.com/
+- Pricing: https://recurly.com/pricing/
+- Capabilities: Subscriptions and plans; Dunning and churn recovery; Revenue recognition
+- Alternatives: Chargebee, Lago, Maxio, Metronome, Orb, Stripe Billing, Zuora
+
+### Stripe Billing API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-billing/
+- Provider: Stripe
+- Category: Subscription Billing
+- Summary: Subscriptions, invoicing and usage-based billing on Stripe.
+- Best for: Companies already processing payments on Stripe.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.stripe.com/billing
+- Website: https://stripe.com/billing
+- Pricing: https://stripe.com/pricing
+- Capabilities: Subscriptions and invoicing; Usage-based billing; Customer portal; Revenue recovery
+- Alternatives: Chargebee, Lago, Maxio, Metronome, Orb, Recurly, Zuora
+
+### Zuora API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/zuora/
+- Provider: Zuora
+- Category: Subscription Billing
+- Summary: Enterprise subscription management and billing.
+- Best for: Large enterprises with complex subscription models.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developer.zuora.com/
+- Website: https://www.zuora.com/
+- Capabilities: Subscription management; Billing and invoicing; Revenue recognition
+- Alternatives: Chargebee, Lago, Maxio, Metronome, Orb, Recurly, Stripe Billing
+
+## Sales Tax
+
+Calculate, collect and file sales tax and VAT.
+
+### Anrok API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/anrok/
+- Provider: Anrok
+- Category: Sales Tax
+- Summary: Sales tax and VAT for software companies.
+- Best for: SaaS companies selling across states and countries.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.anrok.com/
+- Capabilities: Tax calculation for SaaS; Nexus monitoring; Filing
+- Alternatives: Avalara, Stripe Tax, TaxJar, Vertex
+
+### Avalara API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/avalara/
+- Provider: Avalara
+- Category: Sales Tax
+- Summary: Sales tax calculation, filing and exemption certificate management.
+- Best for: Businesses with complex sales tax obligations.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developer.avalara.com/
+- Website: https://www.avalara.com/
+- Capabilities: Real-time tax calculation; Returns filing; Exemption certificate management
+- Alternatives: Anrok, Stripe Tax, TaxJar, Vertex
+
+### Stripe Tax API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/stripe-tax/
+- Provider: Stripe
+- Category: Sales Tax
+- Summary: Sales tax, VAT and GST calculation and collection on Stripe.
+- Best for: Businesses already on Stripe.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.stripe.com/tax
+- Website: https://stripe.com/tax
+- Pricing: https://stripe.com/pricing
+- Capabilities: Tax calculation at checkout; Registration monitoring; Reporting for filing
+- Alternatives: Anrok, Avalara, TaxJar, Vertex
+
+### TaxJar API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/taxjar/
+- Provider: Stripe
+- Category: Sales Tax
+- Summary: Sales tax calculation, reporting and filing for US ecommerce.
+- Best for: US online sellers.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developers.taxjar.com/api/reference/
+- Website: https://www.taxjar.com/
+- Pricing: https://www.taxjar.com/pricing
+- Capabilities: Sales tax calculation; Nexus insights; Automated filing
+- Alternatives: Anrok, Avalara, Stripe Tax, Vertex
+
+### Vertex API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/vertex/
+- Provider: Vertex
+- Category: Sales Tax
+- Summary: Enterprise indirect tax calculation and compliance.
+- Best for: Large enterprises.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.vertexinc.com/
+- Capabilities: Indirect tax calculation; Returns and compliance; ERP connectors
+- Alternatives: Anrok, Avalara, Stripe Tax, TaxJar
+
+## Brokerage Infrastructure
+
+Launch your own investing product by opening brokerage accounts for your users and trading stocks, ETFs and options under your brand.
+
+### Alpaca API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/alpaca/
+- Provider: Alpaca
+- Category: Brokerage Infrastructure
+- Summary: Trading API for US stocks, ETFs, options and crypto, plus a Broker API for building investing apps.
+- Best for: Investing apps and algorithmic traders.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.alpaca.markets/
+- Website: https://alpaca.markets/
+- Capabilities: Trading API for algorithmic trading; Broker API for opening customer accounts; Paper trading; Market data
+- Alternatives: Apex Fintech Solutions, DriveWealth
+
+### Apex Fintech Solutions API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/apex-fintech/
+- Provider: Apex Fintech Solutions
+- Category: Brokerage Infrastructure
+- Summary: Clearing, custody and investing infrastructure; Apex Ascend is its cloud-native API platform.
+- Best for: Brokerages and wealth platforms at scale.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://apexfintechsolutions.com/
+- Capabilities: Account opening; Trading, clearing and custody; Retirement and alternative investments
+- Alternatives: Alpaca, DriveWealth
+
+### DriveWealth API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/drivewealth/
+- Provider: DriveWealth
+- Category: Brokerage Infrastructure
+- Summary: Brokerage-as-a-Service API for fractional US equities, options and other assets, used by apps worldwide.
+- Best for: Apps outside the US offering US stock investing.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developer.drivewealth.com/
+- Website: https://www.drivewealth.com/
+- Capabilities: Account opening; Fractional equities trading; Options trading; Fixed income access
+- Integration notes: Added options trading to its API in February 2026.
+- Alternatives: Alpaca, Apex Fintech Solutions
+
+## Broker Trading APIs
+
+Trade and read accounts at a specific broker, for its own customers or the apps they authorize, plus unified access across brokers.
+
+### Charles Schwab Trader API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/schwab-trader-api/
+- Provider: Charles Schwab
+- Category: Broker Trading APIs
+- Summary: Schwab's APIs for trading and market data on Schwab accounts, which replaced the TD Ameritrade API.
+- Best for: Tools built for Schwab account holders.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.schwab.com/
+- Capabilities: Order placement; Accounts, balances and positions; Quotes, price history and option chains; Individual and commercial (third-party app) access
+- Integration notes: Third-party apps apply for commercial Trader API access on the Schwab developer portal.
+- Alternatives: E*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, TradeStation API, Tradier, Webull OpenAPI
+
+### E*TRADE API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/etrade/
+- Provider: E*TRADE from Morgan Stanley (part of Morgan Stanley)
+- Category: Broker Trading APIs
+- Summary: REST API for E*TRADE customers and the apps they authorize to read accounts, get market data and place orders.
+- Best for: Tools built for E*TRADE account holders.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://developer.etrade.com/getting-started
+- Website: https://us.etrade.com/
+- Capabilities: Account balances, positions and transactions; Quotes and option chains; Order preview, placement and cancellation; Sandbox environment
+- Integration notes: Authorization uses OAuth 1.0a, not OAuth 2.0.
+- Alternatives: Charles Schwab Trader API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, TradeStation API, Tradier, Webull OpenAPI
+
+### Interactive Brokers API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/interactive-brokers/
+- Provider: Interactive Brokers
+- Category: Broker Trading APIs
+- Summary: Web API (REST and WebSocket), TWS socket API and FIX for trading and managing IBKR accounts across 175 markets in 40 countries.
+- Best for: Algorithmic traders, advisors and fintechs that need global, multi-asset access.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.interactivebrokers.com/campus/ibkr-api-page/getting-started/
+- Website: https://www.interactivebrokers.com/en/trading/ib-api.php
+- Capabilities: Web API: REST with OAuth 2.0, plus WebSocket streaming; Account Management API for advisors and introducing brokers; TWS API libraries for Python, Java, C++ and C#; FIX connectivity for institutional order flow; Flex Web Service for automated statements and reports; Stocks, options, futures, currencies, bonds and funds
+- Integration notes: The TWS API connects through a running Trader Workstation or IB Gateway session. The Web API also covers account opening, funding and reporting for advisors and brokers, not just trading. Through SnapTrade, IBKR connections are read-only. A free paper trading account lets you test orders against simulated fills before going live.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, TradeStation API, Tradier, Webull OpenAPI
+
+### Public API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/public-api/
+- Provider: Public.com
+- Category: Broker Trading APIs
+- Summary: Trading API for Public.com accounts covering stocks, ETFs, options with multi-leg orders, and crypto.
+- Best for: Traders automating strategies, and partners embedding Public.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://public.com/api/docs
+- Website: https://public.com/api
+- Capabilities: Stock, ETF and options orders, including multi-leg; Crypto trading; Real-time quotes, balances and portfolio data; Python SDK, command-line tool and MCP server
+- Integration notes: Public says the API is free to use, with no per-call fees. The Individual API is for personal, non-commercial use; businesses integrate through Public's partner program.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, TradeStation API, Tradier, Webull OpenAPI
+
+### Robinhood Crypto Trading API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/robinhood-crypto/
+- Provider: Robinhood
+- Category: Broker Trading APIs
+- Summary: Official API for US Robinhood Crypto customers to read market data and account details and place crypto orders.
+- Best for: Automating crypto trading on a Robinhood account.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.robinhood.com/crypto/trading/
+- Website: https://robinhood.com/us/en/support/articles/crypto-api/
+- Capabilities: Best bid, ask and estimated execution prices; Holdings and buying power; Place and cancel crypto orders; Fee-tier order placement on v2
+- Integration notes: Covers crypto only; stock and options trading are not part of this API. Requests are signed with an Ed25519 key that you register in your Robinhood account.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Public API, SnapTrade, tastytrade Open API, TradeStation API, Tradier, Webull OpenAPI
+
+### SnapTrade API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/snaptrade/
+- Provider: SnapTrade
+- Category: Broker Trading APIs
+- Summary: Unified brokerage API that lets users connect accounts at many retail brokers for holdings data and, where supported, trading.
+- Best for: Portfolio and investing apps that need many brokers through one integration.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.snaptrade.com/
+- Website: https://snaptrade.com/
+- Capabilities: Holdings, balances and transactions across brokers; Trading at brokers that allow it; Hosted connection portal that handles broker sign-in; Normalized data model across brokers
+- Integration notes: Trading support varies by broker; for example, Schwab and E*TRADE allow trading while Interactive Brokers is read-only. For Schwab, you apply for your own Schwab API credentials and share them with SnapTrade.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, tastytrade Open API, TradeStation API, Tradier, Webull OpenAPI
+
+### tastytrade Open API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tastytrade/
+- Provider: tastytrade
+- Category: Broker Trading APIs
+- Summary: REST API for trading stocks, options and futures on tastytrade accounts, with streaming market and account data.
+- Best for: Options-focused trading tools.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://developer.tastytrade.com/docs/
+- Website: https://tastytrade.com/api/
+- Capabilities: Orders, including multi-leg options; Accounts, balances and positions; Streaming market data through DXLink; Streaming account updates; Sandbox environment
+- Integration notes: Apps authenticate with an OAuth client registered with tastytrade. The sandbox resets every 24 hours and serves 15-minute delayed quotes.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, TradeStation API, Tradier, Webull OpenAPI
+
+### TradeStation API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tradestation/
+- Provider: TradeStation
+- Category: Broker Trading APIs
+- Summary: REST API for trading equities, options and futures on TradeStation, with HTTP streaming for quotes, orders and positions.
+- Best for: Trading platforms and algorithmic traders.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://api.tradestation.com/docs/
+- Website: https://developer.tradestation.com/
+- Capabilities: Equities, options and futures with one API key; Streaming quotes, orders and positions; Simulated trading environment; FIX connectivity for institutions
+- Integration notes: Fintechs request access through TradeStation's developer business team; individual clients can use the API for their own trading. API v3 is current; v2 endpoints are still available.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, Tradier, Webull OpenAPI
+
+### Tradier API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tradier/
+- Provider: Tradier
+- Category: Broker Trading APIs
+- Summary: Brokerage API for equities and options trading.
+- Best for: Trading platforms and options tools.
+- Sandbox: Self-serve
+- Coverage: US
+- Official docs: https://docs.tradier.com/
+- Website: https://tradier.com/
+- Capabilities: Equities and options trading; Market data; Account management
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, TradeStation API, Webull OpenAPI
+
+### Webull OpenAPI
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/webull-openapi/
+- Provider: Webull
+- Category: Broker Trading APIs
+- Summary: Trading, market data and broker APIs from Webull covering stocks, options, futures, crypto and event contracts.
+- Best for: Quant traders and platforms building on Webull.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developer.webull.com/apis/docs
+- Website: https://www.webull.com/open-api
+- Capabilities: Trading API across stocks, options, futures, crypto and event contracts; Market Data API over HTTP, with MQTT streaming; Broker API for onboarding, accounts and funding; Official Python and Java SDKs
+- Integration notes: Individuals apply for API access from the OpenAPI Management section after opening a Webull US account.
+- Alternatives: Charles Schwab Trader API, E*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API, TradeStation API, Tradier
+
+## Market Data
+
+Real-time and historical prices, fundamentals and reference data.
+
+### Alpha Vantage API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/alpha-vantage/
+- Provider: Alpha Vantage
+- Category: Market Data
+- Summary: Stock, forex, crypto and economic data APIs with a free tier.
+- Best for: Prototypes and small projects.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://www.alphavantage.co/documentation/
+- Website: https://www.alphavantage.co/
+- Pricing: https://www.alphavantage.co/premium/
+- Capabilities: Historical and intraday prices; Fundamentals; Technical indicators
+- Alternatives: Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive, Nasdaq Data Link, Tiingo, Twelve Data
+
+### Databento API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/databento/
+- Provider: Databento
+- Category: Market Data
+- Summary: Market data for equities, options and futures, sourced directly from exchanges.
+- Best for: Quant teams that need exchange-grade data.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://databento.com/docs
+- Website: https://databento.com/
+- Pricing: https://databento.com/pricing
+- Capabilities: Real-time and historical tick data; Order book data; Usage-based pricing
+- Alternatives: Alpha Vantage, Financial Modeling Prep, Finnhub, Intrinio, Massive, Nasdaq Data Link, Tiingo, Twelve Data
+
+### Financial Modeling Prep API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/financial-modeling-prep/
+- Provider: Financial Modeling Prep
+- Category: Market Data
+- Summary: Fundamentals, financial statements and price data APIs.
+- Best for: Research and analytics apps.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://site.financialmodelingprep.com/developer/docs
+- Website: https://site.financialmodelingprep.com/
+- Capabilities: Financial statements; Prices and quotes; Company profiles
+- Alternatives: Alpha Vantage, Databento, Finnhub, Intrinio, Massive, Nasdaq Data Link, Tiingo, Twelve Data
+
+### Finnhub API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/finnhub/
+- Provider: Finnhub
+- Category: Market Data
+- Summary: Real-time and fundamental market data with a free tier.
+- Best for: Apps that need broad data coverage on a budget.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://finnhub.io/docs/api
+- Website: https://finnhub.io/
+- Pricing: https://finnhub.io/pricing
+- Capabilities: Real-time quotes; Fundamentals; News and alternative data
+- Alternatives: Alpha Vantage, Databento, Financial Modeling Prep, Intrinio, Massive, Nasdaq Data Link, Tiingo, Twelve Data
+
+### Intrinio API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/intrinio/
+- Provider: Intrinio
+- Category: Market Data
+- Summary: Financial data feeds for stocks, options, ETFs and fundamentals.
+- Best for: Fintech apps that need licensed data feeds.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.intrinio.com/
+- Website: https://intrinio.com/
+- Capabilities: Real-time and delayed prices; Options data; Fundamentals
+- Alternatives: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Massive, Nasdaq Data Link, Tiingo, Twelve Data
+
+### Massive API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/massive/
+- Provider: Massive.com (formerly Polygon.io)
+- Category: Market Data
+- Summary: Real-time and historical market data for stocks, options, indices, forex and crypto.
+- Best for: Developers building trading and analytics apps.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://massive.com/docs
+- Website: https://massive.com/
+- Pricing: https://massive.com/pricing
+- Capabilities: REST and WebSocket APIs; Trades, quotes and aggregates; Options data; Reference data
+- Integration notes: Renamed from Polygon.io on October 30, 2025. api.polygon.io keeps working alongside api.massive.com.
+- Alternatives: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Nasdaq Data Link, Tiingo, Twelve Data
+
+### Nasdaq Data Link API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/nasdaq-data-link/
+- Provider: Nasdaq
+- Category: Market Data
+- Summary: Financial, economic and alternative datasets from Nasdaq and partners.
+- Best for: Research and quant teams.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://docs.data.nasdaq.com/
+- Website: https://data.nasdaq.com/
+- Capabilities: Time series datasets; Table datasets; Free and premium data
+- Alternatives: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive, Tiingo, Twelve Data
+
+### Tiingo API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/tiingo/
+- Provider: Tiingo
+- Category: Market Data
+- Summary: End-of-day, intraday and fundamental data with a free tier.
+- Best for: Individual developers and small teams.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://www.tiingo.com/documentation/general/overview
+- Website: https://www.tiingo.com/
+- Capabilities: End-of-day and intraday prices; Fundamentals; News feed
+- Alternatives: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive, Nasdaq Data Link, Twelve Data
+
+### Twelve Data API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/twelve-data/
+- Provider: Twelve Data
+- Category: Market Data
+- Summary: Stock, forex and crypto data over REST and WebSocket, with a free tier.
+- Best for: Apps that need multi-asset data quickly.
+- Sandbox: Free tier
+- Coverage: US + global
+- Official docs: https://twelvedata.com/docs
+- Website: https://twelvedata.com/
+- Pricing: https://twelvedata.com/pricing
+- Capabilities: Real-time and historical prices; Technical indicators; WebSocket streaming
+- Alternatives: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive, Nasdaq Data Link, Tiingo
+
+## Digital Assets
+
+Crypto trading, custody, wallets and stablecoin payments.
+
+### Anchorage Digital API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/anchorage-digital/
+- Provider: Anchorage Digital
+- Category: Digital Assets
+- Summary: Federally chartered crypto bank offering custody, trading and stablecoin infrastructure.
+- Best for: Institutions that need a regulated custodian.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://www.anchorage.com/
+- Capabilities: Institutional custody; Trading; Stablecoin services
+- Alternatives: BitGo, Bridge, Circle, Coinbase Developer Platform, Fireblocks, Paxos, Zero Hash
+
+### BitGo API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/bitgo/
+- Provider: BitGo
+- Category: Digital Assets
+- Summary: Custody and wallet infrastructure for digital assets.
+- Best for: Exchanges and platforms holding customer crypto.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developers.bitgo.com/
+- Website: https://www.bitgo.com/
+- Capabilities: Multi-signature wallets; Qualified custody; Trading and settlement
+- Alternatives: Anchorage Digital, Bridge, Circle, Coinbase Developer Platform, Fireblocks, Paxos, Zero Hash
+
+### Bridge API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/bridge/
+- Provider: Stripe
+- Category: Digital Assets
+- Summary: Stablecoin orchestration and issuance APIs, owned by Stripe.
+- Best for: Companies moving money with stablecoins.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://apidocs.bridge.xyz/
+- Website: https://www.bridge.xyz/
+- Capabilities: Stablecoin to fiat conversion; Stablecoin issuance; Wallets and virtual accounts
+- Alternatives: Anchorage Digital, BitGo, Circle, Coinbase Developer Platform, Fireblocks, Paxos, Zero Hash
+
+### Circle API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/circle/
+- Provider: Circle
+- Category: Digital Assets
+- Summary: USDC issuer with APIs for stablecoin payments, wallets and cross-chain transfers.
+- Best for: Apps building on USDC.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://developers.circle.com/
+- Website: https://www.circle.com/
+- Capabilities: USDC minting and redemption; Programmable wallets; Cross-chain transfers
+- Alternatives: Anchorage Digital, BitGo, Bridge, Coinbase Developer Platform, Fireblocks, Paxos, Zero Hash
+
+### Coinbase Developer Platform API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/coinbase-developer-platform/
+- Provider: Coinbase
+- Category: Digital Assets
+- Summary: Wallet, onchain payments, trading and onramp APIs from Coinbase.
+- Best for: Apps adding crypto features quickly.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.cdp.coinbase.com/
+- Website: https://www.coinbase.com/developer-platform
+- Capabilities: Embedded wallets; Onramp and offramp; Onchain payments; Trading
+- Alternatives: Anchorage Digital, BitGo, Bridge, Circle, Fireblocks, Paxos, Zero Hash
+
+### Fireblocks API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/fireblocks/
+- Provider: Fireblocks
+- Category: Digital Assets
+- Summary: Platform for digital asset custody, transfers and tokenization.
+- Best for: Financial institutions handling digital assets.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developers.fireblocks.com/
+- Website: https://www.fireblocks.com/
+- Capabilities: MPC wallets; Asset transfers; Tokenization
+- Alternatives: Anchorage Digital, BitGo, Bridge, Circle, Coinbase Developer Platform, Paxos, Zero Hash
+
+### Paxos API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/paxos/
+- Provider: Paxos
+- Category: Digital Assets
+- Summary: Regulated blockchain infrastructure for stablecoins, crypto brokerage and tokenization.
+- Best for: Fintechs and banks offering crypto to customers.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.paxos.com/
+- Website: https://www.paxos.com/
+- Capabilities: Crypto brokerage; Stablecoin issuance; Tokenization
+- Alternatives: Anchorage Digital, BitGo, Bridge, Circle, Coinbase Developer Platform, Fireblocks, Zero Hash
+
+### Zero Hash API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/zero-hash/
+- Provider: Zero Hash
+- Category: Digital Assets
+- Summary: Embedded crypto, stablecoin and tokenization infrastructure for fintechs and banks.
+- Best for: Fintechs adding crypto under someone else's licenses.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.zerohash.com/
+- Website: https://zerohash.com/
+- Capabilities: Crypto buying and selling; Stablecoin payments; Custody and settlement
+- Integration notes: Stayed independent after acquisition talks with Mastercard ended in January 2026.
+- Alternatives: Anchorage Digital, BitGo, Bridge, Circle, Coinbase Developer Platform, Fireblocks, Paxos
+
+## Business Finance Platforms
+
+APIs that business banking and spend management platforms offer their own customers.
+
+### Brex API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/brex/
+- Provider: Brex
+- Category: Business Finance Platforms
+- Summary: APIs for Brex customers covering cards, expenses, payments and accounting data.
+- Best for: Companies on Brex automating finance workflows.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developer.brex.com/
+- Website: https://www.brex.com/
+- Capabilities: Cards and spend limits; Expenses and receipts; Payments
+- Alternatives: Mercury API, Ramp API
+
+### Mercury API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/mercury/
+- Provider: Mercury
+- Category: Business Finance Platforms
+- Summary: API access to Mercury business bank accounts for payments, transactions and statements.
+- Best for: Startups on Mercury automating banking tasks.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.mercury.com/
+- Website: https://mercury.com/
+- Capabilities: Send payments; Read transactions and balances; Manage recipients
+- Alternatives: Brex API, Ramp API
+
+### Ramp API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/ramp/
+- Provider: Ramp
+- Category: Business Finance Platforms
+- Summary: APIs for Ramp corporate cards, expenses, bills and accounting sync.
+- Best for: Companies on Ramp building custom finance automation.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://docs.ramp.com/
+- Website: https://ramp.com/
+- Capabilities: Cards and spend limits; Transactions and receipts; Bills; Accounting sync
+- Alternatives: Brex API, Mercury API
+
+## Transaction Enrichment
+
+Clean, categorize and identify merchants in raw transaction data.
+
+### Heron Data API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/heron-data/
+- Provider: Heron Data
+- Category: Transaction Enrichment
+- Summary: Transaction and document data processing for small business lenders.
+- Best for: Small business lenders and brokers.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.herondata.io/
+- Capabilities: Bank statement parsing; Transaction categorization; Underwriting metrics
+- Alternatives: Ntropy, Spade
+
+### Ntropy API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/ntropy/
+- Provider: Ntropy
+- Category: Transaction Enrichment
+- Summary: LLM-powered transaction categorization and enrichment, plus bank statement parsing.
+- Best for: Fintechs cleaning consumer or business transactions.
+- Sandbox: Self-serve
+- Coverage: US + global
+- Official docs: https://docs.ntropy.com/
+- Website: https://www.ntropy.com/
+- Capabilities: Merchant identification; Categorization; Recurring payment detection; Bank statement extraction
+- Alternatives: Heron Data, Spade
+
+### Spade API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/spade/
+- Provider: Spade
+- Category: Transaction Enrichment
+- Summary: Merchant and transaction enrichment for card issuers and fintechs.
+- Best for: Card issuers enriching authorizations in real time.
+- Sandbox: See docs
+- Coverage: US
+- Official docs: https://spade.com/
+- Capabilities: Merchant identification; Categorization; Location data
+- Alternatives: Heron Data, Ntropy
+
+## Payment Orchestration
+
+Route payments across multiple processors through one integration.
+
+### Gr4vy API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/gr4vy/
+- Provider: Gr4vy
+- Category: Payment Orchestration
+- Summary: Cloud payment orchestration with routing, vaulting and checkout.
+- Best for: Merchants using several processors.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.gr4vy.com/
+- Website: https://gr4vy.com/
+- Capabilities: Processor routing; Card vault; Hosted checkout
+- Alternatives: Primer, Spreedly
+
+### Primer API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/primer/
+- Provider: Primer
+- Category: Payment Orchestration
+- Summary: Payment orchestration with workflows for routing, retries and fraud checks.
+- Best for: Merchants optimizing authorization rates.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://primer.io/docs
+- Website: https://primer.io/
+- Capabilities: Processor routing and retries; Workflow builder; Universal checkout
+- Alternatives: Gr4vy, Spreedly
+
+### Spreedly API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/spreedly/
+- Provider: Spreedly
+- Category: Payment Orchestration
+- Summary: Payments orchestration with a card vault and connections to many gateways.
+- Best for: Businesses that want processor independence.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.spreedly.com/
+- Website: https://www.spreedly.com/
+- Capabilities: Card vault; Connections to many gateways; Network tokenization
+- Alternatives: Gr4vy, Primer
+
+## Tokenization
+
+Vault sensitive card and personal data so it never touches your servers.
+
+### Basis Theory API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/basis-theory/
+- Provider: Basis Theory
+- Category: Tokenization
+- Summary: Tokenization platform for storing and using card and personal data without holding it yourself.
+- Best for: Teams reducing PCI scope.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://developers.basistheory.com/
+- Website: https://basistheory.com/
+- Capabilities: Card and data vault; Secure UI elements; Proxy to third-party APIs
+- Alternatives: Evervault, Skyflow, Very Good Security (VGS)
+
+### Evervault API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/evervault/
+- Provider: Evervault
+- Category: Tokenization
+- Summary: Encryption and tokenization for card and sensitive data.
+- Best for: Developers handling card data in custom flows.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.evervault.com/
+- Website: https://evervault.com/
+- Capabilities: Field-level encryption; Card vault; Secure compute
+- Alternatives: Basis Theory, Skyflow, Very Good Security (VGS)
+
+### Skyflow API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/skyflow/
+- Provider: Skyflow
+- Category: Tokenization
+- Summary: Data privacy vault for PII, card and health data.
+- Best for: Companies with strict privacy and residency needs.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://docs.skyflow.com/
+- Website: https://www.skyflow.com/
+- Capabilities: PII and card vault; Data residency; Tokenization and redaction
+- Alternatives: Basis Theory, Evervault, Very Good Security (VGS)
+
+### Very Good Security (VGS) API
+
+- Page: https://arpandesai.github.io/us-fintech-apis/apis/very-good-security/
+- Provider: Very Good Security
+- Category: Tokenization
+- Summary: Data vault that tokenizes card and personal data so it never touches your systems.
+- Best for: Fintechs that want to stay out of PCI scope.
+- Sandbox: See docs
+- Coverage: US + global
+- Official docs: https://www.verygoodsecurity.com/
+- Capabilities: Card and data tokenization; Inbound and outbound proxies; Card management
+- Alternatives: Basis Theory, Evervault, Skyflow

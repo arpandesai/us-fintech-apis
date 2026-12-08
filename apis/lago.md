@@ -22,6 +22,23 @@ Open-source metering and usage-based billing, self-hosted or in the cloud.
 - Invoicing
 - Self-hosting
 
+## Quick answers
+
+**What is Lago API best for?**  
+Teams that want to own their billing stack.
+
+**Does Lago API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Lago API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Lago API?**  
+Other options in Subscription Billing: Chargebee, Maxio, Metronome, Orb, Recurly, Stripe Billing and 1 more.
+
+**Where are the official Lago API docs?**  
+https://docs.getlago.com/
+
 ## Alternatives to Lago API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

@@ -19,6 +19,23 @@ Credit data for underwriting, including cash-flow data and credit history from o
 - Cross-border credit history
 - Income verification
 
+## Quick answers
+
+**What is Nova Credit API best for?**  
+Lenders serving thin-file and newly arrived customers.
+
+**Does Nova Credit API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Nova Credit API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Nova Credit API?**  
+Other options in Credit Data: Array, Bloom Credit, Equifax, Experian, Plaid Check and TransUnion.
+
+**Where are the official Nova Credit API docs?**  
+https://www.novacredit.com/
+
 ## Alternatives to Nova Credit API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

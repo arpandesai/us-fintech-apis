@@ -19,6 +19,23 @@ Technology-focused bank providing embedded payments, lending and card infrastruc
 - Lending programs
 - Card programs
 
+## Quick answers
+
+**What is Cross River API best for?**  
+Established fintechs that need a bank partner with API access.
+
+**Does Cross River API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Cross River API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Cross River API?**  
+Other options in Banking as a Service: Column, Synctera, Treasury Prime and Unit.
+
+**Where are the official Cross River API docs?**  
+https://www.crossriver.com/
+
 ## Alternatives to Cross River API
 
 Other options in the [Banking as a Service](../categories/banking-as-a-service.md) category:

@@ -19,6 +19,23 @@ Case management and investigations platform for AML and fraud teams, including r
 - SAR preparation and filing
 - Data integrations for investigators
 
+## Quick answers
+
+**What is Hummingbird API best for?**  
+Compliance teams running investigations.
+
+**Does Hummingbird API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Hummingbird API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Hummingbird API?**  
+Other options in AML Compliance: ComplyAdvantage and Unit21.
+
+**Where are the official Hummingbird API docs?**  
+https://www.hummingbird.co/
+
 ## Alternatives to Hummingbird API
 
 Other options in the [AML Compliance](../categories/aml-compliance.md) category:

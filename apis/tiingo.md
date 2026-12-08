@@ -20,6 +20,23 @@ End-of-day, intraday and fundamental data with a free tier.
 - Fundamentals
 - News feed
 
+## Quick answers
+
+**What is Tiingo API best for?**  
+Individual developers and small teams.
+
+**Does Tiingo API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Tiingo API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Tiingo API?**  
+Other options in Market Data: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive and 2 more.
+
+**Where are the official Tiingo API docs?**  
+https://www.tiingo.com/documentation/general/overview
+
 ## Alternatives to Tiingo API
 
 Other options in the [Market Data](../categories/market-data.md) category:

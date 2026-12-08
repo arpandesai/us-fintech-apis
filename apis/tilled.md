@@ -21,6 +21,23 @@ PayFac-as-a-Service that lets B2B software companies embed payments without regi
 - Revenue share on processing
 - Card-present support
 
+## Quick answers
+
+**What is Tilled API best for?**  
+B2B vertical SaaS companies.
+
+**Does Tilled API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Tilled API work outside the US?**  
+Yes. It also covers Canada.
+
+**What are the alternatives to Tilled API?**  
+Other options in Embedded Payments for Platforms: Adyen for Platforms, Finix, Payrix, Rainforest and Stripe Connect.
+
+**Where are the official Tilled API docs?**  
+https://www.tilled.com/
+
 ## Alternatives to Tilled API
 
 Other options in the [Embedded Payments for Platforms](../categories/embedded-payments.md) category:

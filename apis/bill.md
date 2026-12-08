@@ -20,6 +20,23 @@ Accounts payable and receivable automation with APIs for bills, payments and ven
 - Vendor payments
 - Receivables and invoicing
 
+## Quick answers
+
+**What is BILL API best for?**  
+Products embedding small business bill pay.
+
+**Does BILL API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does BILL API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to BILL API?**  
+Other options in Payables: Routable and Tipalti.
+
+**Where are the official BILL API docs?**  
+https://developer.bill.com/
+
 ## Alternatives to BILL API
 
 Other options in the [Payables](../categories/payables.md) category:

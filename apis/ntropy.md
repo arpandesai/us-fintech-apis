@@ -21,6 +21,23 @@ LLM-powered transaction categorization and enrichment, plus bank statement parsi
 - Recurring payment detection
 - Bank statement extraction
 
+## Quick answers
+
+**What is Ntropy API best for?**  
+Fintechs cleaning consumer or business transactions.
+
+**Does Ntropy API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Ntropy API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Ntropy API?**  
+Other options in Transaction Enrichment: Heron Data and Spade.
+
+**Where are the official Ntropy API docs?**  
+https://docs.ntropy.com/
+
 ## Alternatives to Ntropy API
 
 Other options in the [Transaction Enrichment](../categories/transaction-enrichment.md) category:

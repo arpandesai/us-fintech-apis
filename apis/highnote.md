@@ -20,6 +20,23 @@ Unified platform for card issuing, merchant acquiring, credit, ledger and money 
 - Built-in general ledger
 - Instant payments
 
+## Quick answers
+
+**What is Highnote API best for?**  
+Companies that want issuing and acquiring on one ledger.
+
+**Does Highnote API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Highnote API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Highnote API?**  
+Other options in Card Issuing: Galileo, Lithic, Marqeta and Stripe Issuing.
+
+**Where are the official Highnote API docs?**  
+https://highnote.com/
+
 ## Alternatives to Highnote API
 
 Other options in the [Card Issuing](../categories/card-issuing.md) category:

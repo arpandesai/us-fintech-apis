@@ -25,6 +25,23 @@ Card processing and digital banking platform owned by SoFi and used by many neob
 
 - Galileo's developer documentation is now hosted on SoFi's technology platform site.
 
+## Quick answers
+
+**What is Galileo API best for?**  
+Large card programs that need a proven processor.
+
+**Does Galileo API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Galileo API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Galileo API?**  
+Other options in Card Issuing: Highnote, Lithic, Marqeta and Stripe Issuing.
+
+**Where are the official Galileo API docs?**  
+https://docs.tech.sofi.com/pro/docs/introduction
+
 ## Alternatives to Galileo API
 
 Other options in the [Card Issuing](../categories/card-issuing.md) category:

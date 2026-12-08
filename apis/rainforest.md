@@ -20,6 +20,23 @@ PayFac-as-a-Service for vertical software platforms, with embeddable payment com
 - Merchant risk management
 - Reporting
 
+## Quick answers
+
+**What is Rainforest API best for?**  
+Vertical SaaS that wants embedded payments without becoming a PayFac.
+
+**Does Rainforest API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Rainforest API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Rainforest API?**  
+Other options in Embedded Payments for Platforms: Adyen for Platforms, Finix, Payrix, Stripe Connect and Tilled.
+
+**Where are the official Rainforest API docs?**  
+https://www.rainforestpay.com/
+
 ## Alternatives to Rainforest API
 
 Other options in the [Embedded Payments for Platforms](../categories/embedded-payments.md) category:

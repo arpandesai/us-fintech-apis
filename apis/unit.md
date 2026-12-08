@@ -25,6 +25,23 @@ Embedded financial infrastructure for deposit accounts, cards, payments and lend
 
 - Partner banks designate Unit as a service provider that submits payments directly to Fedwire and FedACH.
 
+## Quick answers
+
+**What is Unit API best for?**  
+Software companies launching branded financial accounts.
+
+**Does Unit API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Unit API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Unit API?**  
+Other options in Banking as a Service: Column, Cross River, Synctera and Treasury Prime.
+
+**Where are the official Unit API docs?**  
+https://www.unit.co/docs/
+
 ## Alternatives to Unit API
 
 Other options in the [Banking as a Service](../categories/banking-as-a-service.md) category:

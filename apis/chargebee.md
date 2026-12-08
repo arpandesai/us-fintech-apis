@@ -21,6 +21,23 @@ Subscription billing and revenue management for SaaS and subscription businesses
 - Invoicing and dunning
 - Revenue recognition
 
+## Quick answers
+
+**What is Chargebee API best for?**  
+Subscription businesses that want billing operations in one place.
+
+**Does Chargebee API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Chargebee API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Chargebee API?**  
+Other options in Subscription Billing: Lago, Maxio, Metronome, Orb, Recurly, Stripe Billing and 1 more.
+
+**Where are the official Chargebee API docs?**  
+https://apidocs.chargebee.com/docs/api
+
 ## Alternatives to Chargebee API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

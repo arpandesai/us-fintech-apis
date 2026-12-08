@@ -20,6 +20,23 @@ Payments orchestration with a card vault and connections to many gateways.
 - Connections to many gateways
 - Network tokenization
 
+## Quick answers
+
+**What is Spreedly API best for?**  
+Businesses that want processor independence.
+
+**Does Spreedly API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Spreedly API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Spreedly API?**  
+Other options in Payment Orchestration: Gr4vy and Primer.
+
+**Where are the official Spreedly API docs?**  
+https://docs.spreedly.com/
+
 ## Alternatives to Spreedly API
 
 Other options in the [Payment Orchestration](../categories/payment-orchestration.md) category:

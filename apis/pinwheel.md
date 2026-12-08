@@ -24,6 +24,23 @@ Payroll connectivity for direct deposit switching, income and employment data.
 
 - Plaid named Pinwheel its preferred provider for direct deposit switching.
 
+## Quick answers
+
+**What is Pinwheel API best for?**  
+Banks that want to win direct deposits.
+
+**Does Pinwheel API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Pinwheel API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Pinwheel API?**  
+Other options in Payroll Connectivity: Argyle, Atomic, Finch, Plaid Income, The Work Number and Truv.
+
+**Where are the official Pinwheel API docs?**  
+https://docs.pinwheelapi.com/
+
 ## Alternatives to Pinwheel API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

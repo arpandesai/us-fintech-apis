@@ -25,6 +25,23 @@ Brokerage-as-a-Service API for fractional US equities, options and other assets,
 
 - Added options trading to its API in February 2026.
 
+## Quick answers
+
+**What is DriveWealth API best for?**  
+Apps outside the US offering US stock investing.
+
+**Does DriveWealth API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does DriveWealth API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to DriveWealth API?**  
+Other options in Brokerage Infrastructure: Alpaca and Apex Fintech Solutions.
+
+**Where are the official DriveWealth API docs?**  
+https://developer.drivewealth.com/
+
 ## Alternatives to DriveWealth API
 
 Other options in the [Brokerage Infrastructure](../categories/brokerage.md) category:

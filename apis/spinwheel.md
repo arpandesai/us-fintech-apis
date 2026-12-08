@@ -21,6 +21,23 @@ Debt API for credit cards and student, auto, home and personal loans, with real-
 - Real-time balances and payoff quotes
 - Debt payments and balance transfers
 
+## Quick answers
+
+**What is Spinwheel API best for?**  
+Refinancing, debt management and lending apps.
+
+**Does Spinwheel API have a sandbox?**  
+Yes, on request. You ask the provider for sandbox or test access.
+
+**Does Spinwheel API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Spinwheel API?**  
+Other options in Liability Data: Method.
+
+**Where are the official Spinwheel API docs?**  
+https://docs.spinwheel.io/
+
 ## Alternatives to Spinwheel API
 
 Other options in the [Liability Data](../categories/liability-data.md) category:

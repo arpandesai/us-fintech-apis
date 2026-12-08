@@ -21,6 +21,23 @@ Identity and risk decisioning platform that orchestrates KYC, KYB and fraud data
 - Credit underwriting workflows
 - Case management
 
+## Quick answers
+
+**What is Alloy API best for?**  
+Banks and fintechs combining many identity data vendors.
+
+**Does Alloy API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Alloy API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Alloy API?**  
+Other options in Identity Verification: Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification, Prove and 4 more.
+
+**Where are the official Alloy API docs?**  
+https://developer.alloy.com/public/docs/introduction
+
 ## Alternatives to Alloy API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

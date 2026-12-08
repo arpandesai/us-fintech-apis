@@ -20,6 +20,23 @@ Brokerage API for equities and options trading.
 - Market data
 - Account management
 
+## Quick answers
+
+**What is Tradier API best for?**  
+Trading platforms and options tools.
+
+**Does Tradier API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Tradier API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Tradier API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade and 3 more.
+
+**Where are the official Tradier API docs?**  
+https://docs.tradier.com/
+
 ## Alternatives to Tradier API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

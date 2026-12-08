@@ -21,6 +21,23 @@ Business identity verification (KYB) using Secretary of State, IRS and other off
 - Watchlist and lien checks
 - Ongoing business monitoring
 
+## Quick answers
+
+**What is Middesk API best for?**  
+Fintechs onboarding US businesses.
+
+**Does Middesk API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Middesk API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Middesk API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Persona, Plaid Identity Verification, Prove and 4 more.
+
+**Where are the official Middesk API docs?**  
+https://docs.middesk.com/
+
 ## Alternatives to Middesk API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

@@ -20,6 +20,23 @@ API-first loan and credit card management platform.
 - Payment processing
 - Configurable products
 
+## Quick answers
+
+**What is LoanPro API best for?**  
+Lenders and card programs that want a modern core.
+
+**Does LoanPro API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does LoanPro API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to LoanPro API?**  
+Other options in Lending Infrastructure: Canopy Servicing, Mambu and Peach Finance.
+
+**Where are the official LoanPro API docs?**  
+https://www.loanpro.io/
+
 ## Alternatives to LoanPro API
 
 Other options in the [Lending Infrastructure](../categories/lending-infrastructure.md) category:

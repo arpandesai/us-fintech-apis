@@ -20,6 +20,23 @@ Usage-based billing with real-time metering and invoicing.
 - Flexible pricing models
 - Invoicing
 
+## Quick answers
+
+**What is Orb API best for?**  
+Software companies moving to usage-based pricing.
+
+**Does Orb API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Orb API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Orb API?**  
+Other options in Subscription Billing: Chargebee, Lago, Maxio, Metronome, Recurly, Stripe Billing and 1 more.
+
+**Where are the official Orb API docs?**  
+https://docs.withorb.com/
+
 ## Alternatives to Orb API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

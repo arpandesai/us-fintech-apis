@@ -24,6 +24,23 @@ Embedded crypto, stablecoin and tokenization infrastructure for fintechs and ban
 
 - Stayed independent after acquisition talks with Mastercard ended in January 2026.
 
+## Quick answers
+
+**What is Zero Hash API best for?**  
+Fintechs adding crypto under someone else's licenses.
+
+**Does Zero Hash API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Zero Hash API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Zero Hash API?**  
+Other options in Digital Assets: Anchorage Digital, BitGo, Bridge, Circle, Coinbase Developer Platform, Fireblocks and 1 more.
+
+**Where are the official Zero Hash API docs?**  
+https://docs.zerohash.com/
+
 ## Alternatives to Zero Hash API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

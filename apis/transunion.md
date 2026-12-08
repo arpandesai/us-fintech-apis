@@ -18,6 +18,23 @@ Credit bureau providing credit reports, scores and identity data.
 - Consumer credit reports and scores
 - Identity and fraud tools
 
+## Quick answers
+
+**What is TransUnion API best for?**  
+Lenders needing direct bureau access.
+
+**Does TransUnion API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does TransUnion API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to TransUnion API?**  
+Other options in Credit Data: Array, Bloom Credit, Equifax, Experian, Nova Credit and Plaid Check.
+
+**Where are the official TransUnion API docs?**  
+https://www.transunion.com/
+
 ## Alternatives to TransUnion API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

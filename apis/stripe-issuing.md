@@ -21,6 +21,23 @@ Create, manage and authorize virtual and physical cards on Stripe.
 - Real-time authorization webhooks
 - Spend controls
 
+## Quick answers
+
+**What is Stripe Issuing API best for?**  
+Platforms on Stripe adding cards for their users.
+
+**Does Stripe Issuing API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Issuing API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Stripe Issuing API?**  
+Other options in Card Issuing: Galileo, Highnote, Lithic and Marqeta.
+
+**Where are the official Stripe Issuing API docs?**  
+https://docs.stripe.com/issuing
+
 ## Alternatives to Stripe Issuing API
 
 Other options in the [Card Issuing](../categories/card-issuing.md) category:

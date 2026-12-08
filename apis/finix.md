@@ -21,6 +21,23 @@ Payments infrastructure that lets software companies offer payments, from a refe
 - Payouts
 - Dispute management
 
+## Quick answers
+
+**What is Finix API best for?**  
+Vertical SaaS that wants to own its payments economics.
+
+**Does Finix API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Finix API work outside the US?**  
+Check the official docs for supported countries.
+
+**What are the alternatives to Finix API?**  
+Other options in Embedded Payments for Platforms: Adyen for Platforms, Payrix, Rainforest, Stripe Connect and Tilled.
+
+**Where are the official Finix API docs?**  
+https://docs.finix.com/
+
 ## Alternatives to Finix API
 
 Other options in the [Embedded Payments for Platforms](../categories/embedded-payments.md) category:

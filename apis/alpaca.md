@@ -21,6 +21,23 @@ Trading API for US stocks, ETFs, options and crypto, plus a Broker API for build
 - Paper trading
 - Market data
 
+## Quick answers
+
+**What is Alpaca API best for?**  
+Investing apps and algorithmic traders.
+
+**Does Alpaca API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Alpaca API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Alpaca API?**  
+Other options in Brokerage Infrastructure: Apex Fintech Solutions and DriveWealth.
+
+**Where are the official Alpaca API docs?**  
+https://docs.alpaca.markets/
+
 ## Alternatives to Alpaca API
 
 Other options in the [Brokerage Infrastructure](../categories/brokerage.md) category:

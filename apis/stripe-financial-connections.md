@@ -22,6 +22,23 @@ Lets Stripe users link customer bank accounts to verify them, check balances, co
 - Account ownership data
 - Transactions
 
+## Quick answers
+
+**What is Stripe Financial Connections API best for?**  
+Teams already on Stripe that need bank linking for ACH payments.
+
+**Does Stripe Financial Connections API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Financial Connections API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Stripe Financial Connections API?**  
+Other options in Bank Data Aggregation: Akoya, Mastercard Open Finance, MX, Plaid, Quiltt, Teller and 1 more.
+
+**Where are the official Stripe Financial Connections API docs?**  
+https://docs.stripe.com/financial-connections
+
 ## Alternatives to Stripe Financial Connections API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

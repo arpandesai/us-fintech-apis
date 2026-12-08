@@ -21,6 +21,23 @@ Enterprise payment processing with global acquiring behind a single API.
 - Fraud detection
 - Global acquiring
 
+## Quick answers
+
+**What is Checkout.com API best for?**  
+High-volume merchants with international sales.
+
+**Does Checkout.com API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Checkout.com API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Checkout.com API?**  
+Other options in Card Acceptance: Adyen, Authorize.net, Braintree, Clover, NMI, Square and 1 more.
+
+**Where are the official Checkout.com API docs?**  
+https://www.checkout.com/docs
+
 ## Alternatives to Checkout.com API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

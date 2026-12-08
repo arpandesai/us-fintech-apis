@@ -19,6 +19,23 @@ Ecommerce fraud prevention that returns real-time approve or decline decisions.
 - Account protection
 - Chargeback recovery
 
+## Quick answers
+
+**What is Forter API best for?**  
+Large online merchants.
+
+**Does Forter API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Forter API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Forter API?**  
+Other options in Fraud Prevention: Kount, Plaid Signal, Sardine, SEON, Sift and Signifyd.
+
+**Where are the official Forter API docs?**  
+https://www.forter.com/
+
 ## Alternatives to Forter API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

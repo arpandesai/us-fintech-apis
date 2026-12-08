@@ -20,6 +20,23 @@ Unified employer-side API for hundreds of HR and payroll systems.
 - Pay statements
 - Deductions and benefits write-back
 
+## Quick answers
+
+**What is Finch API best for?**  
+Benefits, 401(k) and HR tech that needs employer data.
+
+**Does Finch API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Finch API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Finch API?**  
+Other options in Payroll Connectivity: Argyle, Atomic, Pinwheel, Plaid Income, The Work Number and Truv.
+
+**Where are the official Finch API docs?**  
+https://developer.tryfinch.com/
+
 ## Alternatives to Finch API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

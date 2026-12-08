@@ -25,6 +25,23 @@ Business data connectivity for banks and lenders across accounting, banking and 
 
 - Codat now leads with packaged products for commercial banks. Confirm with Codat whether its general-purpose Accounting API is open to new customers.
 
+## Quick answers
+
+**What is Codat API best for?**  
+Commercial banks and lenders working with small business data.
+
+**Does Codat API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Codat API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Codat API?**  
+Other options in Accounting Integrations: Merge, NetSuite, QuickBooks Online API, Rutter and Xero API.
+
+**Where are the official Codat API docs?**  
+https://docs.codat.io/
+
 ## Alternatives to Codat API
 
 Other options in the [Accounting Integrations](../categories/accounting-integrations.md) category:

@@ -20,6 +20,23 @@ Machine learning fraud detection for payments, account takeover and content abus
 - Account takeover prevention
 - Dispute management
 
+## Quick answers
+
+**What is Sift API best for?**  
+Digital businesses with high transaction volume.
+
+**Does Sift API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Sift API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Sift API?**  
+Other options in Fraud Prevention: Forter, Kount, Plaid Signal, Sardine, SEON and Signifyd.
+
+**Where are the official Sift API docs?**  
+https://developers.sift.com/
+
 ## Alternatives to Sift API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

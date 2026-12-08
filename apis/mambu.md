@@ -19,6 +19,23 @@ Cloud banking and lending core with API access.
 - Configurable product engine
 - Event streaming
 
+## Quick answers
+
+**What is Mambu API best for?**  
+Lenders and banks replacing a legacy core.
+
+**Does Mambu API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Mambu API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Mambu API?**  
+Other options in Lending Infrastructure: Canopy Servicing, LoanPro and Peach Finance.
+
+**Where are the official Mambu API docs?**  
+https://mambu.com/
+
 ## Alternatives to Mambu API
 
 Other options in the [Lending Infrastructure](../categories/lending-infrastructure.md) category:

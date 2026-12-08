@@ -20,6 +20,23 @@ Payment gateway and embedded payments platform sold through software providers a
 - Recurring billing
 - In-person device support
 
+## Quick answers
+
+**What is NMI API best for?**  
+ISVs and ISOs that want a white-label gateway.
+
+**Does NMI API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does NMI API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to NMI API?**  
+Other options in Card Acceptance: Adyen, Authorize.net, Braintree, Checkout.com, Clover, Square and 1 more.
+
+**Where are the official NMI API docs?**  
+https://www.nmi.com/
+
 ## Alternatives to NMI API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

@@ -25,6 +25,23 @@ US bank account API that connects directly to banks and returns balances, transa
 
 - Requests are authenticated with mTLS client certificates plus per-user access tokens.
 
+## Quick answers
+
+**What is Teller API best for?**  
+Developers who want real-time, direct bank connections behind a simple API.
+
+**Does Teller API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Teller API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Teller API?**  
+Other options in Bank Data Aggregation: Akoya, Mastercard Open Finance, MX, Plaid, Quiltt, Stripe Financial Connections and 1 more.
+
+**Where are the official Teller API docs?**  
+https://teller.io/docs
+
 ## Alternatives to Teller API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

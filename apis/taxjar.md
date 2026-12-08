@@ -21,6 +21,23 @@ Sales tax calculation, reporting and filing for US ecommerce.
 - Nexus insights
 - Automated filing
 
+## Quick answers
+
+**What is TaxJar API best for?**  
+US online sellers.
+
+**Does TaxJar API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does TaxJar API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to TaxJar API?**  
+Other options in Sales Tax: Anrok, Avalara, Stripe Tax and Vertex.
+
+**Where are the official TaxJar API docs?**  
+https://developers.taxjar.com/api/reference/
+
 ## Alternatives to TaxJar API
 
 Other options in the [Sales Tax](../categories/sales-tax.md) category:

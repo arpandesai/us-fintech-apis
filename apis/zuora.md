@@ -20,6 +20,23 @@ Enterprise subscription management and billing.
 - Billing and invoicing
 - Revenue recognition
 
+## Quick answers
+
+**What is Zuora API best for?**  
+Large enterprises with complex subscription models.
+
+**Does Zuora API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Zuora API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Zuora API?**  
+Other options in Subscription Billing: Chargebee, Lago, Maxio, Metronome, Orb, Recurly and 1 more.
+
+**Where are the official Zuora API docs?**  
+https://developer.zuora.com/
+
 ## Alternatives to Zuora API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

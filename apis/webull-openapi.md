@@ -25,6 +25,23 @@ Trading, market data and broker APIs from Webull covering stocks, options, futur
 
 - Individuals apply for API access from the OpenAPI Management section after opening a Webull US account.
 
+## Quick answers
+
+**What is Webull OpenAPI best for?**  
+Quant traders and platforms building on Webull.
+
+**Does Webull OpenAPI have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Webull OpenAPI work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Webull OpenAPI?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade and 3 more.
+
+**Where are the official Webull OpenAPI docs?**  
+https://developer.webull.com/apis/docs
+
 ## Alternatives to Webull OpenAPI
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

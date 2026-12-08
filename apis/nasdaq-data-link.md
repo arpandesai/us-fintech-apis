@@ -20,6 +20,23 @@ Financial, economic and alternative datasets from Nasdaq and partners.
 - Table datasets
 - Free and premium data
 
+## Quick answers
+
+**What is Nasdaq Data Link API best for?**  
+Research and quant teams.
+
+**Does Nasdaq Data Link API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Nasdaq Data Link API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Nasdaq Data Link API?**  
+Other options in Market Data: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive and 2 more.
+
+**Where are the official Nasdaq Data Link API docs?**  
+https://docs.data.nasdaq.com/
+
 ## Alternatives to Nasdaq Data Link API
 
 Other options in the [Market Data](../categories/market-data.md) category:

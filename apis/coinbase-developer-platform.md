@@ -21,6 +21,23 @@ Wallet, onchain payments, trading and onramp APIs from Coinbase.
 - Onchain payments
 - Trading
 
+## Quick answers
+
+**What is Coinbase Developer Platform API best for?**  
+Apps adding crypto features quickly.
+
+**Does Coinbase Developer Platform API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Coinbase Developer Platform API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Coinbase Developer Platform API?**  
+Other options in Digital Assets: Anchorage Digital, BitGo, Bridge, Circle, Fireblocks, Paxos and 1 more.
+
+**Where are the official Coinbase Developer Platform API docs?**  
+https://docs.cdp.coinbase.com/
+
 ## Alternatives to Coinbase Developer Platform API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

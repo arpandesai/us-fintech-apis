@@ -19,6 +19,23 @@ Embedded credit tools that show users their credit reports, scores and monitorin
 - Credit monitoring alerts
 - Embeddable UI components
 
+## Quick answers
+
+**What is Array API best for?**  
+Consumer finance apps adding credit features.
+
+**Does Array API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Array API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Array API?**  
+Other options in Credit Data: Bloom Credit, Equifax, Experian, Nova Credit, Plaid Check and TransUnion.
+
+**Where are the official Array API docs?**  
+https://array.com/
+
 ## Alternatives to Array API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

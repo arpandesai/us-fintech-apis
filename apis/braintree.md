@@ -21,6 +21,23 @@ PayPal's developer payments platform for cards, PayPal, Venmo and digital wallet
 - Apple Pay and Google Pay
 - Vault for stored payment methods
 
+## Quick answers
+
+**What is Braintree API best for?**  
+Merchants that want PayPal and Venmo alongside cards.
+
+**Does Braintree API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Braintree API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Braintree API?**  
+Other options in Card Acceptance: Adyen, Authorize.net, Checkout.com, Clover, NMI, Square and 1 more.
+
+**Where are the official Braintree API docs?**  
+https://developer.paypal.com/braintree/docs
+
 ## Alternatives to Braintree API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

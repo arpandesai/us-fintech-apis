@@ -21,6 +21,23 @@ ID document and selfie verification that runs on Stripe.
 - Selfie matching
 - ID number verification
 
+## Quick answers
+
+**What is Stripe Identity API best for?**  
+Stripe users who need lightweight ID checks.
+
+**Does Stripe Identity API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Identity API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Stripe Identity API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification and 4 more.
+
+**Where are the official Stripe Identity API docs?**  
+https://docs.stripe.com/identity
+
 ## Alternatives to Stripe Identity API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

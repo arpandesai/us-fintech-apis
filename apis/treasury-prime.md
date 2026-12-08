@@ -23,6 +23,23 @@ Embedded banking software that banks use to serve fintech and business clients t
 
 - Moved in 2024 to a bank-direct model, in which banks hold the relationships with fintech clients.
 
+## Quick answers
+
+**What is Treasury Prime API best for?**  
+Banks building embedded banking programs.
+
+**Does Treasury Prime API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Treasury Prime API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Treasury Prime API?**  
+Other options in Banking as a Service: Column, Cross River, Synctera and Unit.
+
+**Where are the official Treasury Prime API docs?**  
+https://www.treasuryprime.com/
+
 ## Alternatives to Treasury Prime API
 
 Other options in the [Banking as a Service](../categories/banking-as-a-service.md) category:

@@ -21,6 +21,23 @@ Payments, point-of-sale and commerce APIs for in-person and online sellers.
 - Customers and loyalty
 - Invoices
 
+## Quick answers
+
+**What is Square API best for?**  
+Apps built for sellers who already use Square.
+
+**Does Square API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Square API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Square API?**  
+Other options in Card Acceptance: Adyen, Authorize.net, Braintree, Checkout.com, Clover, NMI and 1 more.
+
+**Where are the official Square API docs?**  
+https://developer.squareup.com/docs
+
 ## Alternatives to Square API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

@@ -2,13 +2,15 @@
 
 # US Fintech APIs
 
-A vendor-neutral directory of the APIs you build US fintech products on: bank data, payments, cards, identity, credit, payroll, brokerage and more.
+[![154 APIs](https://img.shields.io/badge/APIs-154-0b5d4b)](#contents) [![27 categories](https://img.shields.io/badge/categories-27-0b5d4b)](#contents) [![Reviewed December 2026](https://img.shields.io/badge/reviewed-December_2026-0b5d4b)](#how-listings-are-chosen) [![Link check](https://github.com/arpandesai/us-fintech-apis/actions/workflows/links.yml/badge.svg)](https://github.com/arpandesai/us-fintech-apis/actions/workflows/links.yml) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC_BY_4.0-555555)](LICENSE-DATA)
 
-**154 APIs** · **27 categories** · Reviewed December 2026
+A vendor-neutral directory of the APIs you build US fintech products on: bank data, payments, cards, identity, credit, payroll, brokerage and more.
 
 Every API has its own page with what it does, who it suits, how to get a sandbox, where it works, integration notes and alternatives, plus links to the provider's own documentation. Links are checked automatically every week.
 
-**Browse and search it as a website: [arpandesai.github.io/us-fintech-apis](https://arpandesai.github.io/us-fintech-apis/)**
+**[Search the website](https://arpandesai.github.io/us-fintech-apis/)** · [JSON data](dist/apis.json) · [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [Suggest an API](https://github.com/arpandesai/us-fintech-apis/issues/new?template=add-api.yml)
+
+If this saves you research time, star the repo so other developers can find it.
 
 ## Contents
 
@@ -442,7 +444,7 @@ Vault sensitive card and personal data so it never touches your servers.
 ## Using the data
 
 - **JSON:** [`dist/apis.json`](dist/apis.json) has every listing with all of its fields.
-- **For AI assistants:** [`llms.txt`](llms.txt) summarizes the directory for ChatGPT, Claude, Perplexity and other AI tools.
+- **For AI assistants:** [`llms.txt`](llms.txt) summarizes the directory, and [`llms-full.txt`](llms-full.txt) has every listing in full, for ChatGPT, Codex, Claude, Perplexity, Gemini and other AI tools.
 
 ## How listings are chosen
 

@@ -20,6 +20,23 @@ Credit bureau APIs for consumer and business credit reports, scores and verifica
 - Business credit data
 - Identity and fraud tools
 
+## Quick answers
+
+**What is Experian API best for?**  
+Lenders needing direct bureau access.
+
+**Does Experian API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Experian API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Experian API?**  
+Other options in Credit Data: Array, Bloom Credit, Equifax, Nova Credit, Plaid Check and TransUnion.
+
+**Where are the official Experian API docs?**  
+https://developer.experian.com/
+
 ## Alternatives to Experian API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

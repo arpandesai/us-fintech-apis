@@ -19,6 +19,23 @@ Infrastructure for reporting data to credit bureaus and pulling credit data.
 - Credit data access
 - Compliance tooling for furnishing
 
+## Quick answers
+
+**What is Bloom Credit API best for?**  
+Lenders and fintechs that need to report to bureaus.
+
+**Does Bloom Credit API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Bloom Credit API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Bloom Credit API?**  
+Other options in Credit Data: Array, Equifax, Experian, Nova Credit, Plaid Check and TransUnion.
+
+**Where are the official Bloom Credit API docs?**  
+https://bloomcredit.io/
+
 ## Alternatives to Bloom Credit API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

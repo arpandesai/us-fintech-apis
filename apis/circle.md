@@ -20,6 +20,23 @@ USDC issuer with APIs for stablecoin payments, wallets and cross-chain transfers
 - Programmable wallets
 - Cross-chain transfers
 
+## Quick answers
+
+**What is Circle API best for?**  
+Apps building on USDC.
+
+**Does Circle API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Circle API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Circle API?**  
+Other options in Digital Assets: Anchorage Digital, BitGo, Bridge, Coinbase Developer Platform, Fireblocks, Paxos and 1 more.
+
+**Where are the official Circle API docs?**  
+https://developers.circle.com/
+
 ## Alternatives to Circle API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

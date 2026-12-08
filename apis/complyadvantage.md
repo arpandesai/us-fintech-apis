@@ -20,6 +20,23 @@ Sanctions, PEP and adverse media screening, plus transaction monitoring.
 - Transaction monitoring
 - Ongoing monitoring
 
+## Quick answers
+
+**What is ComplyAdvantage API best for?**  
+Fintechs that need screening and monitoring from one vendor.
+
+**Does ComplyAdvantage API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does ComplyAdvantage API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to ComplyAdvantage API?**  
+Other options in AML Compliance: Hummingbird and Unit21.
+
+**Where are the official ComplyAdvantage API docs?**  
+https://complyadvantage.com/
+
 ## Alternatives to ComplyAdvantage API
 
 Other options in the [AML Compliance](../categories/aml-compliance.md) category:

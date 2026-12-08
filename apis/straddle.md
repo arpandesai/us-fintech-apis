@@ -24,6 +24,23 @@ Pay-by-bank platform that combines identity checks, bank linking and ACH payment
 
 - Integrates with Plaid through processor tokens.
 
+## Quick answers
+
+**What is Straddle API best for?**  
+Businesses that want bank payments without stitching together identity, data and ACH vendors.
+
+**Does Straddle API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Straddle API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Straddle API?**  
+Other options in Money Movement: Checkbook, Dwolla, Increase, Modern Treasury, Moov and Plaid Transfer.
+
+**Where are the official Straddle API docs?**  
+https://straddle.com/
+
 ## Alternatives to Straddle API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

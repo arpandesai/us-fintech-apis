@@ -24,6 +24,23 @@ API-first loan management and servicing platform.
 
 - SoFi acquired Peach Finance in 2026 and added it to the technology platform that includes Galileo.
 
+## Quick answers
+
+**What is Peach Finance API best for?**  
+Consumer lenders launching or migrating programs.
+
+**Does Peach Finance API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Peach Finance API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Peach Finance API?**  
+Other options in Lending Infrastructure: Canopy Servicing, LoanPro and Mambu.
+
+**Where are the official Peach Finance API docs?**  
+https://www.peachfinance.com/
+
 ## Alternatives to Peach Finance API
 
 Other options in the [Lending Infrastructure](../categories/lending-infrastructure.md) category:

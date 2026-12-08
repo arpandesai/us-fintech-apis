@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md categories apis dist llms.txt .github/ISSUE_TEMPLATE/add-api.yml
+          git add README.md categories apis dist llms.txt llms-full.txt .github/ISSUE_TEMPLATE/add-api.yml
           if git diff --cached --quiet; then
             echo "Generated pages are up to date."
           else

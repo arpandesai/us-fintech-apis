@@ -19,6 +19,23 @@ Loan management and servicing platform for credit cards, lines of credit and ins
 - Configurable products
 - Payments and statements
 
+## Quick answers
+
+**What is Canopy Servicing API best for?**  
+Lenders launching new credit products.
+
+**Does Canopy Servicing API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Canopy Servicing API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Canopy Servicing API?**  
+Other options in Lending Infrastructure: LoanPro, Mambu and Peach Finance.
+
+**Where are the official Canopy Servicing API docs?**  
+https://www.canopyservicing.com/
+
 ## Alternatives to Canopy Servicing API
 
 Other options in the [Lending Infrastructure](../categories/lending-infrastructure.md) category:

@@ -21,6 +21,23 @@ Fiserv's point-of-sale platform, with APIs for building apps and integrations fo
 - Merchant app marketplace
 - Ecommerce payments API
 
+## Quick answers
+
+**What is Clover API best for?**  
+Developers building apps for restaurants and retailers on Clover.
+
+**Does Clover API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Clover API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Clover API?**  
+Other options in Card Acceptance: Adyen, Authorize.net, Braintree, Checkout.com, NMI, Square and 1 more.
+
+**Where are the official Clover API docs?**  
+https://docs.clover.com/
+
 ## Alternatives to Clover API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

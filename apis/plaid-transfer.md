@@ -21,6 +21,23 @@ Plaid's own payments product for ACH and instant transfers, built on top of Plai
 - Instant payouts
 - Built-in return risk checks
 
+## Quick answers
+
+**What is Plaid Transfer API best for?**  
+Teams already using Plaid to link accounts.
+
+**Does Plaid Transfer API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Plaid Transfer API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Plaid Transfer API?**  
+Other options in Money Movement: Checkbook, Dwolla, Increase, Modern Treasury, Moov and Straddle.
+
+**Where are the official Plaid Transfer API docs?**  
+https://plaid.com/docs/transfer/
+
 ## Alternatives to Plaid Transfer API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

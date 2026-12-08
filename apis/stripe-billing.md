@@ -22,6 +22,23 @@ Subscriptions, invoicing and usage-based billing on Stripe.
 - Customer portal
 - Revenue recovery
 
+## Quick answers
+
+**What is Stripe Billing API best for?**  
+Companies already processing payments on Stripe.
+
+**Does Stripe Billing API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Billing API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Stripe Billing API?**  
+Other options in Subscription Billing: Chargebee, Lago, Maxio, Metronome, Orb, Recurly and 1 more.
+
+**Where are the official Stripe Billing API docs?**  
+https://docs.stripe.com/billing
+
 ## Alternatives to Stripe Billing API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

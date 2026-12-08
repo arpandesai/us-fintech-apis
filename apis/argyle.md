@@ -21,6 +21,23 @@ Connects to users' payroll and employment accounts for income and employment ver
 - Direct deposit switching
 - Gig platform coverage
 
+## Quick answers
+
+**What is Argyle API best for?**  
+Lenders and renters verifying income, including gig workers.
+
+**Does Argyle API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Argyle API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Argyle API?**  
+Other options in Payroll Connectivity: Atomic, Finch, Pinwheel, Plaid Income, The Work Number and Truv.
+
+**Where are the official Argyle API docs?**  
+https://docs.argyle.com/
+
 ## Alternatives to Argyle API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

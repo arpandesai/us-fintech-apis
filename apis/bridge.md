@@ -20,6 +20,23 @@ Stablecoin orchestration and issuance APIs, owned by Stripe.
 - Stablecoin issuance
 - Wallets and virtual accounts
 
+## Quick answers
+
+**What is Bridge API best for?**  
+Companies moving money with stablecoins.
+
+**Does Bridge API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Bridge API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Bridge API?**  
+Other options in Digital Assets: Anchorage Digital, BitGo, Circle, Coinbase Developer Platform, Fireblocks, Paxos and 1 more.
+
+**Where are the official Bridge API docs?**  
+https://apidocs.bridge.xyz/
+
 ## Alternatives to Bridge API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

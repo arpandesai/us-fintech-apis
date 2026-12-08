@@ -21,6 +21,23 @@ Unified API covering accounting, HR, recruiting, CRM and other software categori
 - HRIS and payroll data
 - Hosted account linking
 
+## Quick answers
+
+**What is Merge API best for?**  
+B2B SaaS that needs many integrations through one API.
+
+**Does Merge API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Merge API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Merge API?**  
+Other options in Accounting Integrations: Codat, NetSuite, QuickBooks Online API, Rutter and Xero API.
+
+**Where are the official Merge API docs?**  
+https://docs.merge.dev/
+
 ## Alternatives to Merge API
 
 Other options in the [Accounting Integrations](../categories/accounting-integrations.md) category:

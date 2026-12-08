@@ -20,6 +20,23 @@ ID document, selfie and database checks that run inside the Plaid onboarding flo
 - Database verification
 - Watchlist screening with Plaid Monitor
 
+## Quick answers
+
+**What is Plaid Identity Verification API best for?**  
+Plaid users adding KYC to the same onboarding flow.
+
+**Does Plaid Identity Verification API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Plaid Identity Verification API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Plaid Identity Verification API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Prove and 4 more.
+
+**Where are the official Plaid Identity Verification API docs?**  
+https://plaid.com/docs/identity-verification/
+
 ## Alternatives to Plaid Identity Verification API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

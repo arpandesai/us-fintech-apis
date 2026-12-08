@@ -26,6 +26,26 @@ Document, biometric and watchlist checks, formerly sold as Onfido.
 - The API runs in separate regions, including a dedicated US host.
 - SDK tokens are scoped to one applicant and expire after 90 minutes; API tokens cannot authenticate the SDKs.
 
+## Quick answers
+
+**What is Entrust Identity Verification API best for?**  
+Teams that want orchestrated ID checks with mobile SDKs.
+
+**Is Entrust Identity Verification API the same as Onfido?**  
+Yes. Entrust Identity Verification was formerly Onfido.
+
+**Does Entrust Identity Verification API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Entrust Identity Verification API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Entrust Identity Verification API?**  
+Other options in Identity Verification: Alloy, Jumio, Middesk, Persona, Plaid Identity Verification, Prove and 4 more.
+
+**Where are the official Entrust Identity Verification API docs?**  
+https://documentation.identity.entrust.com/
+
 ## Alternatives to Entrust Identity Verification API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

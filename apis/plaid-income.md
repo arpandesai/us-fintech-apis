@@ -20,6 +20,23 @@ Income verification from payroll connections, bank data or uploaded documents.
 - Bank income
 - Document income parsing
 
+## Quick answers
+
+**What is Plaid Income API best for?**  
+Plaid users verifying income in the same flow.
+
+**Does Plaid Income API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Plaid Income API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Plaid Income API?**  
+Other options in Payroll Connectivity: Argyle, Atomic, Finch, Pinwheel, The Work Number and Truv.
+
+**Where are the official Plaid Income API docs?**  
+https://plaid.com/docs/income/
+
 ## Alternatives to Plaid Income API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

@@ -20,6 +20,23 @@ API access to Mercury business bank accounts for payments, transactions and stat
 - Read transactions and balances
 - Manage recipients
 
+## Quick answers
+
+**What is Mercury API best for?**  
+Startups on Mercury automating banking tasks.
+
+**Does Mercury API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Mercury API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Mercury API?**  
+Other options in Business Finance Platforms: Brex API and Ramp API.
+
+**Where are the official Mercury API docs?**  
+https://docs.mercury.com/
+
 ## Alternatives to Mercury API
 
 Other options in the [Business Finance Platforms](../categories/business-finance.md) category:

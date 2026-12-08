@@ -20,6 +20,23 @@ Financial data feeds for stocks, options, ETFs and fundamentals.
 - Options data
 - Fundamentals
 
+## Quick answers
+
+**What is Intrinio API best for?**  
+Fintech apps that need licensed data feeds.
+
+**Does Intrinio API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Intrinio API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Intrinio API?**  
+Other options in Market Data: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Massive, Nasdaq Data Link and 2 more.
+
+**Where are the official Intrinio API docs?**  
+https://docs.intrinio.com/
+
 ## Alternatives to Intrinio API
 
 Other options in the [Market Data](../categories/market-data.md) category:

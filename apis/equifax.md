@@ -20,6 +20,23 @@ Credit bureau APIs for credit reports, identity and employment data.
 - Identity and fraud tools
 - Commercial credit data
 
+## Quick answers
+
+**What is Equifax API best for?**  
+Lenders needing direct bureau access.
+
+**Does Equifax API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Equifax API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Equifax API?**  
+Other options in Credit Data: Array, Bloom Credit, Experian, Nova Credit, Plaid Check and TransUnion.
+
+**Where are the official Equifax API docs?**  
+https://developer.equifax.com/
+
 ## Alternatives to Equifax API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

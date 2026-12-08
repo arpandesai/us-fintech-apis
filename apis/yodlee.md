@@ -25,6 +25,26 @@ Long-running aggregation platform covering bank, card, loan and investment accou
 
 - Envestnet sold Yodlee to private equity firm STG; the sale closed in September 2025.
 
+## Quick answers
+
+**What is Yodlee API best for?**  
+Wealth platforms and enterprises that need broad account-type coverage.
+
+**Who owns Yodlee?**  
+Yodlee is part of STG.
+
+**Does Yodlee API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Yodlee API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Yodlee API?**  
+Other options in Bank Data Aggregation: Akoya, Mastercard Open Finance, MX, Plaid, Quiltt, Stripe Financial Connections and 1 more.
+
+**Where are the official Yodlee API docs?**  
+https://developer.yodlee.com/
+
 ## Alternatives to Yodlee API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

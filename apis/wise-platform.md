@@ -20,6 +20,23 @@ Cross-border payments infrastructure from Wise for banks and businesses.
 - Multi-currency accounts
 - Exchange rates
 
+## Quick answers
+
+**What is Wise Platform API best for?**  
+Banks and fintechs adding international payments.
+
+**Does Wise Platform API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Wise Platform API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Wise Platform API?**  
+Other options in Payouts: Mastercard Move, Payoneer, TabaPay, Trolley and Visa Direct.
+
+**Where are the official Wise Platform API docs?**  
+https://docs.wise.com/
+
 ## Alternatives to Wise Platform API
 
 Other options in the [Payouts](../categories/payouts.md) category:

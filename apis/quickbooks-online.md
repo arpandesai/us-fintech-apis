@@ -21,6 +21,23 @@ Read and write accounting data in QuickBooks Online, the most common small busin
 - Reports
 - Webhooks
 
+## Quick answers
+
+**What is QuickBooks Online API best for?**  
+Products serving US small businesses.
+
+**Does QuickBooks Online API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does QuickBooks Online API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to QuickBooks Online API?**  
+Other options in Accounting Integrations: Codat, Merge, NetSuite, Rutter and Xero API.
+
+**Where are the official QuickBooks Online API docs?**  
+https://developer.intuit.com/app/developer/qbo/docs/get-started
+
 ## Alternatives to QuickBooks Online API
 
 Other options in the [Accounting Integrations](../categories/accounting-integrations.md) category:

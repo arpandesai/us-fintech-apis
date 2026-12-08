@@ -20,6 +20,23 @@ Data privacy vault for PII, card and health data.
 - Data residency
 - Tokenization and redaction
 
+## Quick answers
+
+**What is Skyflow API best for?**  
+Companies with strict privacy and residency needs.
+
+**Does Skyflow API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Skyflow API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Skyflow API?**  
+Other options in Tokenization: Basis Theory, Evervault and Very Good Security (VGS).
+
+**Where are the official Skyflow API docs?**  
+https://docs.skyflow.com/
+
 ## Alternatives to Skyflow API
 
 Other options in the [Tokenization](../categories/tokenization.md) category:

@@ -20,6 +20,23 @@ Encryption and tokenization for card and sensitive data.
 - Card vault
 - Secure compute
 
+## Quick answers
+
+**What is Evervault API best for?**  
+Developers handling card data in custom flows.
+
+**Does Evervault API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Evervault API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Evervault API?**  
+Other options in Tokenization: Basis Theory, Skyflow and Very Good Security (VGS).
+
+**Where are the official Evervault API docs?**  
+https://docs.evervault.com/
+
 ## Alternatives to Evervault API
 
 Other options in the [Tokenization](../categories/tokenization.md) category:

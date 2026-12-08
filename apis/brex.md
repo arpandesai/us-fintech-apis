@@ -20,6 +20,23 @@ APIs for Brex customers covering cards, expenses, payments and accounting data.
 - Expenses and receipts
 - Payments
 
+## Quick answers
+
+**What is Brex API best for?**  
+Companies on Brex automating finance workflows.
+
+**Does Brex API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Brex API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Brex API?**  
+Other options in Business Finance Platforms: Mercury API and Ramp API.
+
+**Where are the official Brex API docs?**  
+https://developer.brex.com/
+
 ## Alternatives to Brex API
 
 Other options in the [Business Finance Platforms](../categories/business-finance.md) category:

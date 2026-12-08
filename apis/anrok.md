@@ -19,6 +19,23 @@ Sales tax and VAT for software companies.
 - Nexus monitoring
 - Filing
 
+## Quick answers
+
+**What is Anrok API best for?**  
+SaaS companies selling across states and countries.
+
+**Does Anrok API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Anrok API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Anrok API?**  
+Other options in Sales Tax: Avalara, Stripe Tax, TaxJar and Vertex.
+
+**Where are the official Anrok API docs?**  
+https://www.anrok.com/
+
 ## Alternatives to Anrok API
 
 Other options in the [Sales Tax](../categories/sales-tax.md) category:

@@ -24,6 +24,23 @@ Schwab's APIs for trading and market data on Schwab accounts, which replaced the
 
 - Third-party apps apply for commercial Trader API access on the Schwab developer portal.
 
+## Quick answers
+
+**What is Charles Schwab Trader API best for?**  
+Tools built for Schwab account holders.
+
+**Does Charles Schwab Trader API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Charles Schwab Trader API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Charles Schwab Trader API?**  
+Other options in Broker Trading APIs: E\*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API and 3 more.
+
+**Where are the official Charles Schwab Trader API docs?**  
+https://developer.schwab.com/
+
 ## Alternatives to Charles Schwab Trader API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

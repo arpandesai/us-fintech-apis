@@ -11,8 +11,12 @@ reviewed: "2026-12"
 # Used for "Suggest an update" links on every API page.
 repo: https://github.com/arpandesai/us-fintech-apis
 
-# The website built by scripts/site.py. Change it if you add a custom domain.
+# The website built by scripts/build_site.py. Change it if you add a custom domain.
 site_url: https://arpandesai.github.io/us-fintech-apis/
+
+# IndexNow key: published on the site so Bing (and the search engines that share with it) accept
+# our "these pages changed" pings. It is public by design; any 8 to 128 hex characters work.
+indexnow_key: bdf6dfbb56626eae3d33b81cd74127a9
 
 maintainer:
   name: Arpan Desai

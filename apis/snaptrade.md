@@ -26,6 +26,23 @@ Unified brokerage API that lets users connect accounts at many retail brokers fo
 - Trading support varies by broker; for example, Schwab and E\*TRADE allow trading while Interactive Brokers is read-only.
 - For Schwab, you apply for your own Schwab API credentials and share them with SnapTrade.
 
+## Quick answers
+
+**What is SnapTrade API best for?**  
+Portfolio and investing apps that need many brokers through one integration.
+
+**Does SnapTrade API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does SnapTrade API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to SnapTrade API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, tastytrade Open API and 3 more.
+
+**Where are the official SnapTrade API docs?**  
+https://docs.snaptrade.com/
+
 ## Alternatives to SnapTrade API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

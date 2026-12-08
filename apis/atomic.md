@@ -20,6 +20,23 @@ Payroll connectivity for direct deposit switching, paycheck-linked payments and 
 - Paycheck-linked payments
 - Income and employment verification
 
+## Quick answers
+
+**What is Atomic API best for?**  
+Banks and neobanks growing primary account relationships.
+
+**Does Atomic API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Atomic API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Atomic API?**  
+Other options in Payroll Connectivity: Argyle, Finch, Pinwheel, Plaid Income, The Work Number and Truv.
+
+**Where are the official Atomic API docs?**  
+https://docs.atomicfi.com/
+
 ## Alternatives to Atomic API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

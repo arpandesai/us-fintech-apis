@@ -19,6 +19,23 @@ Merchant and transaction enrichment for card issuers and fintechs.
 - Categorization
 - Location data
 
+## Quick answers
+
+**What is Spade API best for?**  
+Card issuers enriching authorizations in real time.
+
+**Does Spade API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Spade API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Spade API?**  
+Other options in Transaction Enrichment: Heron Data and Ntropy.
+
+**Where are the official Spade API docs?**  
+https://spade.com/
+
 ## Alternatives to Spade API
 
 Other options in the [Transaction Enrichment](../categories/transaction-enrichment.md) category:

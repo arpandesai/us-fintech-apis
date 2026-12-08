@@ -20,6 +20,23 @@ Fundamentals, financial statements and price data APIs.
 - Prices and quotes
 - Company profiles
 
+## Quick answers
+
+**What is Financial Modeling Prep API best for?**  
+Research and analytics apps.
+
+**Does Financial Modeling Prep API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Financial Modeling Prep API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Financial Modeling Prep API?**  
+Other options in Market Data: Alpha Vantage, Databento, Finnhub, Intrinio, Massive, Nasdaq Data Link and 2 more.
+
+**Where are the official Financial Modeling Prep API docs?**  
+https://site.financialmodelingprep.com/developer/docs
+
 ## Alternatives to Financial Modeling Prep API
 
 Other options in the [Market Data](../categories/market-data.md) category:

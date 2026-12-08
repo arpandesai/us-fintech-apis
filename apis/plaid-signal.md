@@ -20,6 +20,23 @@ Scores the chance that an ACH debit will be returned, before you release funds.
 - Balance-aware risk signals
 - Tunable rules
 
+## Quick answers
+
+**What is Plaid Signal API best for?**  
+Apps that pull ACH debits and want to release funds sooner.
+
+**Does Plaid Signal API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Plaid Signal API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Plaid Signal API?**  
+Other options in Fraud Prevention: Forter, Kount, Sardine, SEON, Sift and Signifyd.
+
+**Where are the official Plaid Signal API docs?**  
+https://plaid.com/docs/signal/
+
 ## Alternatives to Plaid Signal API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

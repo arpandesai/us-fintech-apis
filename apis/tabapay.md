@@ -19,6 +19,23 @@ Unified payments API with instant push-to-card and account-to-account payouts.
 - Pull from card
 - Account-to-account payments
 
+## Quick answers
+
+**What is TabaPay API best for?**  
+Apps offering instant payouts or withdrawals.
+
+**Does TabaPay API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does TabaPay API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to TabaPay API?**  
+Other options in Payouts: Mastercard Move, Payoneer, Trolley, Visa Direct and Wise Platform.
+
+**Where are the official TabaPay API docs?**  
+https://tabapay.com/
+
 ## Alternatives to TabaPay API
 
 Other options in the [Payouts](../categories/payouts.md) category:

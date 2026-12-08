@@ -20,6 +20,23 @@ Debt data and payments API that finds a user's liabilities, reads balances and p
 - Balances and payoff details
 - Payments to lenders
 
+## Quick answers
+
+**What is Method API best for?**  
+Debt payoff, refinancing and personal finance apps.
+
+**Does Method API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Method API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Method API?**  
+Other options in Liability Data: Spinwheel.
+
+**Where are the official Method API docs?**  
+https://docs.methodfi.com/
+
 ## Alternatives to Method API
 
 Other options in the [Liability Data](../categories/liability-data.md) category:

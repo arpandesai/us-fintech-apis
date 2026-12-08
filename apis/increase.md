@@ -21,6 +21,23 @@ Banking API with direct access to accounts, ACH, wires, checks, real-time paymen
 - RTP and FedNow
 - Card issuing
 
+## Quick answers
+
+**What is Increase API best for?**  
+Engineering teams that want low-level control over bank payments.
+
+**Does Increase API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Increase API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Increase API?**  
+Other options in Money Movement: Checkbook, Dwolla, Modern Treasury, Moov, Plaid Transfer and Straddle.
+
+**Where are the official Increase API docs?**  
+https://increase.com/documentation
+
 ## Alternatives to Increase API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

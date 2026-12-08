@@ -20,6 +20,23 @@ Platform for digital asset custody, transfers and tokenization.
 - Asset transfers
 - Tokenization
 
+## Quick answers
+
+**What is Fireblocks API best for?**  
+Financial institutions handling digital assets.
+
+**Does Fireblocks API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Fireblocks API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Fireblocks API?**  
+Other options in Digital Assets: Anchorage Digital, BitGo, Bridge, Circle, Coinbase Developer Platform, Paxos and 1 more.
+
+**Where are the official Fireblocks API docs?**  
+https://developers.fireblocks.com/
+
 ## Alternatives to Fireblocks API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

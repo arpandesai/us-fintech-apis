@@ -26,6 +26,23 @@ Trading API for Public.com accounts covering stocks, ETFs, options with multi-le
 - Public says the API is free to use, with no per-call fees.
 - The Individual API is for personal, non-commercial use; businesses integrate through Public's partner program.
 
+## Quick answers
+
+**What is Public API best for?**  
+Traders automating strategies, and partners embedding Public.
+
+**Does Public API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Public API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Public API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API and 3 more.
+
+**Where are the official Public API docs?**  
+https://public.com/api/docs
+
 ## Alternatives to Public API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

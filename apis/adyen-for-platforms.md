@@ -20,6 +20,23 @@ Adyen's embedded payments product for platforms that onboard sub-merchants and p
 - Split payments
 - Payouts to sub-merchants
 
+## Quick answers
+
+**What is Adyen for Platforms API best for?**  
+Large platforms with sub-merchants in several countries.
+
+**Does Adyen for Platforms API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Adyen for Platforms API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Adyen for Platforms API?**  
+Other options in Embedded Payments for Platforms: Finix, Payrix, Rainforest, Stripe Connect and Tilled.
+
+**Where are the official Adyen for Platforms API docs?**  
+https://docs.adyen.com/platforms
+
 ## Alternatives to Adyen for Platforms API
 
 Other options in the [Embedded Payments for Platforms](../categories/embedded-payments.md) category:

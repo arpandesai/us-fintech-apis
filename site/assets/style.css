@@ -1,4 +1,4 @@
-/* US Fintech APIs website. Built by scripts/site.py. */
+/* US Fintech APIs website. Built by scripts/build_site.py. */
 
 :root {
   --bg: #fbfaf7;
@@ -143,6 +143,9 @@ h2 { margin: 44px 0 14px; font-size: 22px; line-height: 1.25; letter-spacing: -0
 .facts dd { margin: 0; }
 .prose ul { padding-left: 20px; }
 .prose li { margin: 6px 0; }
+.qa h3 { margin: 22px 0 4px; font-size: 16px; line-height: 1.4; letter-spacing: -0.005em; }
+.qa p { margin: 0; color: var(--muted); }
+.qa a { word-break: break-all; }
 .update { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 
 footer { border-top: 1px solid var(--line); padding: 24px 20px 40px; font-size: 14px; color: var(--muted); }

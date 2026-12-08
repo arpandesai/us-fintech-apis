@@ -19,6 +19,23 @@ Transaction and document data processing for small business lenders.
 - Transaction categorization
 - Underwriting metrics
 
+## Quick answers
+
+**What is Heron Data API best for?**  
+Small business lenders and brokers.
+
+**Does Heron Data API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Heron Data API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Heron Data API?**  
+Other options in Transaction Enrichment: Ntropy and Spade.
+
+**Where are the official Heron Data API docs?**  
+https://www.herondata.io/
+
 ## Alternatives to Heron Data API
 
 Other options in the [Transaction Enrichment](../categories/transaction-enrichment.md) category:

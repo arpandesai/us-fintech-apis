@@ -19,6 +19,23 @@ Oracle NetSuite ERP, with REST and SOAP web services for reading and writing fin
 - Financial records and transactions
 - Custom records and scripts
 
+## Quick answers
+
+**What is NetSuite API best for?**  
+Integrations with mid-market and enterprise finance teams.
+
+**Does NetSuite API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does NetSuite API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to NetSuite API?**  
+Other options in Accounting Integrations: Codat, Merge, QuickBooks Online API, Rutter and Xero API.
+
+**Where are the official NetSuite API docs?**  
+https://www.netsuite.com/
+
 ## Alternatives to NetSuite API
 
 Other options in the [Accounting Integrations](../categories/accounting-integrations.md) category:

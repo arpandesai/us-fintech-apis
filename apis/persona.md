@@ -22,6 +22,23 @@ Configurable identity verification platform for government ID, selfie, database 
 - Visual workflow builder
 - Case management
 
+## Quick answers
+
+**What is Persona API best for?**  
+Teams that want to design their own KYC flows.
+
+**Does Persona API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Persona API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Persona API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Middesk, Plaid Identity Verification, Prove and 4 more.
+
+**Where are the official Persona API docs?**  
+https://docs.withpersona.com/
+
 ## Alternatives to Persona API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

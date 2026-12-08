@@ -30,6 +30,23 @@ Connects apps to users' bank accounts to verify account details, check balances,
 - Many large banks connect through OAuth, which needs a redirect URI registered in the Plaid Dashboard.
 - Processor tokens let you share a linked account with payment partners such as Dwolla or Straddle without handling account numbers.
 
+## Quick answers
+
+**What is Plaid API best for?**  
+Apps that need broad US bank coverage and a polished consumer linking flow.
+
+**Does Plaid API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Plaid API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Plaid API?**  
+Other options in Bank Data Aggregation: Akoya, Mastercard Open Finance, MX, Quiltt, Stripe Financial Connections, Teller and 1 more.
+
+**Where are the official Plaid API docs?**  
+https://plaid.com/docs/
+
 ## Alternatives to Plaid API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

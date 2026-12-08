@@ -20,6 +20,23 @@ Tokenization platform for storing and using card and personal data without holdi
 - Secure UI elements
 - Proxy to third-party APIs
 
+## Quick answers
+
+**What is Basis Theory API best for?**  
+Teams reducing PCI scope.
+
+**Does Basis Theory API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Basis Theory API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Basis Theory API?**  
+Other options in Tokenization: Evervault, Skyflow and Very Good Security (VGS).
+
+**Where are the official Basis Theory API docs?**  
+https://developers.basistheory.com/
+
 ## Alternatives to Basis Theory API
 
 Other options in the [Tokenization](../categories/tokenization.md) category:

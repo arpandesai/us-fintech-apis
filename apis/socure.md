@@ -20,6 +20,23 @@ Identity verification and fraud risk platform built on predictive models.
 - Document verification
 - Watchlist screening
 
+## Quick answers
+
+**What is Socure API best for?**  
+High-volume onboarding that needs strong fraud signals.
+
+**Does Socure API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Socure API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Socure API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification and 4 more.
+
+**Where are the official Socure API docs?**  
+https://www.socure.com/
+
 ## Alternatives to Socure API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

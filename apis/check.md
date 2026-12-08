@@ -21,6 +21,23 @@ Payroll-as-a-service API for embedding payroll in vertical SaaS, HR and time-tra
 - Money movement to employees
 - Embeddable onboarding components
 
+## Quick answers
+
+**What is Check API best for?**  
+Platforms that want to offer full-service payroll.
+
+**Does Check API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Check API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Check API?**  
+Other options in Embedded Payroll: Gusto Embedded Payroll and Zeal.
+
+**Where are the official Check API docs?**  
+https://docs.checkhq.com/
+
 ## Alternatives to Check API
 
 Other options in the [Embedded Payroll](../categories/embedded-payroll.md) category:

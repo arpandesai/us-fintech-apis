@@ -21,6 +21,23 @@ Fraud prevention using digital footprint, device and IP signals.
 - Device fingerprinting
 - Custom risk rules
 
+## Quick answers
+
+**What is SEON API best for?**  
+Teams that want fast fraud signals with self-serve setup.
+
+**Does SEON API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does SEON API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to SEON API?**  
+Other options in Fraud Prevention: Forter, Kount, Plaid Signal, Sardine, Sift and Signifyd.
+
+**Where are the official SEON API docs?**  
+https://docs.seon.io/
+
 ## Alternatives to SEON API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

@@ -30,6 +30,23 @@ Web API (REST and WebSocket), TWS socket API and FIX for trading and managing IB
 - Through SnapTrade, IBKR connections are read-only.
 - A free paper trading account lets you test orders against simulated fills before going live.
 
+## Quick answers
+
+**What is Interactive Brokers API best for?**  
+Algorithmic traders, advisors and fintechs that need global, multi-asset access.
+
+**Does Interactive Brokers API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Interactive Brokers API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Interactive Brokers API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API and 3 more.
+
+**Where are the official Interactive Brokers API docs?**  
+https://www.interactivebrokers.com/campus/ibkr-api-page/getting-started/
+
 ## Alternatives to Interactive Brokers API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

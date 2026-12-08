@@ -19,6 +19,23 @@ Visa's real-time push payments to cards and accounts.
 - Cross-border payouts
 - Account and wallet payouts
 
+## Quick answers
+
+**What is Visa Direct API best for?**  
+Payout programs that need instant delivery to cards.
+
+**Does Visa Direct API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Visa Direct API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Visa Direct API?**  
+Other options in Payouts: Mastercard Move, Payoneer, TabaPay, Trolley and Wise Platform.
+
+**Where are the official Visa Direct API docs?**  
+https://developer.visa.com/capabilities/visa_direct
+
 ## Alternatives to Visa Direct API
 
 Other options in the [Payouts](../categories/payouts.md) category:

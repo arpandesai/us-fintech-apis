@@ -19,6 +19,23 @@ Identity and business verification network covering many countries.
 - Document verification
 - Business verification
 
+## Quick answers
+
+**What is Trulioo API best for?**  
+Onboarding users and businesses worldwide.
+
+**Does Trulioo API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Trulioo API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Trulioo API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification and 4 more.
+
+**Where are the official Trulioo API docs?**  
+https://www.trulioo.com/
+
 ## Alternatives to Trulioo API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

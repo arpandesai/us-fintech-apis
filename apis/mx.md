@@ -21,6 +21,23 @@ Aggregates account data from US financial institutions and returns it cleaned an
 - Transaction categorization and enrichment
 - Balance and identity data
 
+## Quick answers
+
+**What is MX API best for?**  
+Banks, credit unions and fintechs that want categorized, ready-to-use data.
+
+**Does MX API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does MX API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to MX API?**  
+Other options in Bank Data Aggregation: Akoya, Mastercard Open Finance, Plaid, Quiltt, Stripe Financial Connections, Teller and 1 more.
+
+**Where are the official MX API docs?**  
+https://docs.mx.com/
+
 ## Alternatives to MX API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

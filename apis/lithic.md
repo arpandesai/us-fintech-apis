@@ -21,6 +21,23 @@ Card issuing platform for virtual and physical cards, built for developers.
 - Real-time authorization stream
 - Program management
 
+## Quick answers
+
+**What is Lithic API best for?**  
+Startups that want to launch a card program quickly.
+
+**Does Lithic API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Lithic API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Lithic API?**  
+Other options in Card Issuing: Galileo, Highnote, Marqeta and Stripe Issuing.
+
+**Where are the official Lithic API docs?**  
+https://docs.lithic.com/
+
 ## Alternatives to Lithic API
 
 Other options in the [Card Issuing](../categories/card-issuing.md) category:

@@ -20,6 +20,23 @@ Plaid's consumer reporting agency, providing cash-flow based reports for underwr
 - Cash-flow insights for underwriting
 - Income insights
 
+## Quick answers
+
+**What is Plaid Check API best for?**  
+Lenders underwriting with cash-flow data.
+
+**Does Plaid Check API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Plaid Check API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Plaid Check API?**  
+Other options in Credit Data: Array, Bloom Credit, Equifax, Experian, Nova Credit and TransUnion.
+
+**Where are the official Plaid Check API docs?**  
+https://plaid.com/docs/check/
+
 ## Alternatives to Plaid Check API
 
 Other options in the [Credit Data](../categories/credit-data.md) category:

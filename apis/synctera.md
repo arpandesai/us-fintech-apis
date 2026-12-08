@@ -25,6 +25,23 @@ Banking and payments platform that connects fintechs with sponsor banks and give
 
 - Acquired compliance testing platform Cable in April 2026.
 
+## Quick answers
+
+**What is Synctera API best for?**  
+Companies launching banking or card products with a sponsor bank.
+
+**Does Synctera API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Synctera API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Synctera API?**  
+Other options in Banking as a Service: Column, Cross River, Treasury Prime and Unit.
+
+**Where are the official Synctera API docs?**  
+https://docs.synctera.com/
+
 ## Alternatives to Synctera API
 
 Other options in the [Banking as a Service](../categories/banking-as-a-service.md) category:

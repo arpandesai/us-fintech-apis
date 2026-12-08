@@ -21,6 +21,23 @@ Sales tax, VAT and GST calculation and collection on Stripe.
 - Registration monitoring
 - Reporting for filing
 
+## Quick answers
+
+**What is Stripe Tax API best for?**  
+Businesses already on Stripe.
+
+**Does Stripe Tax API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Tax API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Stripe Tax API?**  
+Other options in Sales Tax: Anrok, Avalara, TaxJar and Vertex.
+
+**Where are the official Stripe Tax API docs?**  
+https://docs.stripe.com/tax
+
 ## Alternatives to Stripe Tax API
 
 Other options in the [Sales Tax](../categories/sales-tax.md) category:

@@ -20,6 +20,23 @@ Cloud payment orchestration with routing, vaulting and checkout.
 - Card vault
 - Hosted checkout
 
+## Quick answers
+
+**What is Gr4vy API best for?**  
+Merchants using several processors.
+
+**Does Gr4vy API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Gr4vy API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Gr4vy API?**  
+Other options in Payment Orchestration: Primer and Spreedly.
+
+**Where are the official Gr4vy API docs?**  
+https://docs.gr4vy.com/
+
 ## Alternatives to Gr4vy API
 
 Other options in the [Payment Orchestration](../categories/payment-orchestration.md) category:

@@ -25,6 +25,23 @@ Fraud and compliance platform that uses device, behavior and payment signals.
 
 - Full technical documentation requires a Sardine login.
 
+## Quick answers
+
+**What is Sardine API best for?**  
+Fintechs fighting account takeover and payment fraud.
+
+**Does Sardine API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Sardine API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Sardine API?**  
+Other options in Fraud Prevention: Forter, Kount, Plaid Signal, SEON, Sift and Signifyd.
+
+**Where are the official Sardine API docs?**  
+https://docs.sardine.ai/
+
 ## Alternatives to Sardine API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

@@ -26,6 +26,23 @@ Account-to-account payments platform for ACH, Same Day ACH and instant transfers
 
 - Works with Plaid processor tokens, so you can fund transfers without storing account numbers.
 
+## Quick answers
+
+**What is Dwolla API best for?**  
+Apps moving money between bank accounts at scale.
+
+**Does Dwolla API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Dwolla API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Dwolla API?**  
+Other options in Money Movement: Checkbook, Increase, Modern Treasury, Moov, Plaid Transfer and Straddle.
+
+**Where are the official Dwolla API docs?**  
+https://developers.dwolla.com/
+
 ## Alternatives to Dwolla API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

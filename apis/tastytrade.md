@@ -27,6 +27,23 @@ REST API for trading stocks, options and futures on tastytrade accounts, with st
 - Apps authenticate with an OAuth client registered with tastytrade.
 - The sandbox resets every 24 hours and serves 15-minute delayed quotes.
 
+## Quick answers
+
+**What is tastytrade Open API best for?**  
+Options-focused trading tools.
+
+**Does tastytrade Open API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does tastytrade Open API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to tastytrade Open API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade and 3 more.
+
+**Where are the official tastytrade Open API docs?**  
+https://developer.tastytrade.com/docs/
+
 ## Alternatives to tastytrade Open API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

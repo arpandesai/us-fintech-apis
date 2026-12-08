@@ -1,4 +1,4 @@
-// US Fintech APIs website: hamburger menu and search. Built by scripts/site.py.
+// US Fintech APIs website: hamburger menu and search. Built by scripts/build_site.py.
 (function () {
   var menu = document.getElementById("menu");
   var button = document.querySelector(".menu-btn");

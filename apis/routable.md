@@ -19,6 +19,23 @@ Accounts payable and mass payout platform with an API.
 - Mass payouts
 - Tax form collection
 
+## Quick answers
+
+**What is Routable API best for?**  
+Companies paying many vendors or contractors.
+
+**Does Routable API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Routable API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Routable API?**  
+Other options in Payables: BILL and Tipalti.
+
+**Where are the official Routable API docs?**  
+https://routable.com/
+
 ## Alternatives to Routable API
 
 Other options in the [Payables](../categories/payables.md) category:

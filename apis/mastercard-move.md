@@ -19,6 +19,23 @@ Mastercard's money movement services for sending funds to cards, accounts and wa
 - Cross-border transfers
 - Account and wallet payouts
 
+## Quick answers
+
+**What is Mastercard Move API best for?**  
+Payout programs that need network reach.
+
+**Does Mastercard Move API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Mastercard Move API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Mastercard Move API?**  
+Other options in Payouts: Payoneer, TabaPay, Trolley, Visa Direct and Wise Platform.
+
+**Where are the official Mastercard Move API docs?**  
+https://developer.mastercard.com/
+
 ## Alternatives to Mastercard Move API
 
 Other options in the [Payouts](../categories/payouts.md) category:

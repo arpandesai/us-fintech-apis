@@ -20,6 +20,23 @@ Unified API for commerce, accounting and payments platforms.
 - Accounting read and write
 - Payment processor data
 
+## Quick answers
+
+**What is Rutter API best for?**  
+Lenders and fintechs serving online merchants.
+
+**Does Rutter API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Rutter API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Rutter API?**  
+Other options in Accounting Integrations: Codat, Merge, NetSuite, QuickBooks Online API and Xero API.
+
+**Where are the official Rutter API docs?**  
+https://docs.rutter.com/
+
 ## Alternatives to Rutter API
 
 Other options in the [Accounting Integrations](../categories/accounting-integrations.md) category:

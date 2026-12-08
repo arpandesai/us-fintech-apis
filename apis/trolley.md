@@ -20,6 +20,23 @@ Payout platform for paying creators, sellers and contractors, with tax form coll
 - Recipient onboarding
 - Tax form collection
 
+## Quick answers
+
+**What is Trolley API best for?**  
+Platforms paying creators and contractors.
+
+**Does Trolley API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Trolley API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Trolley API?**  
+Other options in Payouts: Mastercard Move, Payoneer, TabaPay, Visa Direct and Wise Platform.
+
+**Where are the official Trolley API docs?**  
+https://developers.trolley.com/
+
 ## Alternatives to Trolley API
 
 Other options in the [Payouts](../categories/payouts.md) category:

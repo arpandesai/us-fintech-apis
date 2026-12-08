@@ -25,6 +25,26 @@ Mastercard's US open finance APIs, built on Finicity, for account data, verifica
 
 - Mastercard's US open finance products are provided by Finicity, a Mastercard company.
 
+## Quick answers
+
+**What is Mastercard Open Finance API best for?**  
+Lenders and mortgage platforms that need consumer-permissioned verification reports.
+
+**Is Mastercard Open Finance API the same as Finicity?**  
+Yes. Mastercard Open Finance was formerly Finicity.
+
+**Does Mastercard Open Finance API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Mastercard Open Finance API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Mastercard Open Finance API?**  
+Other options in Bank Data Aggregation: Akoya, MX, Plaid, Quiltt, Stripe Financial Connections, Teller and 1 more.
+
+**Where are the official Mastercard Open Finance API docs?**  
+https://developer.mastercard.com/open-finance-us/documentation/
+
 ## Alternatives to Mastercard Open Finance API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

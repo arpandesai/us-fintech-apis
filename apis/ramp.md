@@ -21,6 +21,23 @@ APIs for Ramp corporate cards, expenses, bills and accounting sync.
 - Bills
 - Accounting sync
 
+## Quick answers
+
+**What is Ramp API best for?**  
+Companies on Ramp building custom finance automation.
+
+**Does Ramp API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Ramp API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Ramp API?**  
+Other options in Business Finance Platforms: Brex API and Mercury API.
+
+**Where are the official Ramp API docs?**  
+https://docs.ramp.com/
+
 ## Alternatives to Ramp API
 
 Other options in the [Business Finance Platforms](../categories/business-finance.md) category:

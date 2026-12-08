@@ -21,6 +21,23 @@ Market data for equities, options and futures, sourced directly from exchanges.
 - Order book data
 - Usage-based pricing
 
+## Quick answers
+
+**What is Databento API best for?**  
+Quant teams that need exchange-grade data.
+
+**Does Databento API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Databento API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Databento API?**  
+Other options in Market Data: Alpha Vantage, Financial Modeling Prep, Finnhub, Intrinio, Massive, Nasdaq Data Link and 2 more.
+
+**Where are the official Databento API docs?**  
+https://databento.com/docs
+
 ## Alternatives to Databento API
 
 Other options in the [Market Data](../categories/market-data.md) category:

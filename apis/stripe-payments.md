@@ -22,6 +22,23 @@ Online and in-person payments with cards, wallets, bank debits and local methods
 - Hosted checkout and embeddable payment UI
 - In-person payments with Terminal
 
+## Quick answers
+
+**What is Stripe Payments API best for?**  
+Startups that want the fastest path to taking payments.
+
+**Does Stripe Payments API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Payments API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Stripe Payments API?**  
+Other options in Card Acceptance: Adyen, Authorize.net, Braintree, Checkout.com, Clover, NMI and 1 more.
+
+**Where are the official Stripe Payments API docs?**  
+https://docs.stripe.com/payments
+
 ## Alternatives to Stripe Payments API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

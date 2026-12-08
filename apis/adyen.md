@@ -22,6 +22,23 @@ Global payments platform that combines gateway, processing and acquiring for onl
 - Risk management
 - Card tokenization
 
+## Quick answers
+
+**What is Adyen API best for?**  
+Enterprises selling across many countries and channels.
+
+**Does Adyen API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Adyen API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Adyen API?**  
+Other options in Card Acceptance: Authorize.net, Braintree, Checkout.com, Clover, NMI, Square and 1 more.
+
+**Where are the official Adyen API docs?**  
+https://docs.adyen.com/
+
 ## Alternatives to Adyen API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

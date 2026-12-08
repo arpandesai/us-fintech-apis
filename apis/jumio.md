@@ -20,6 +20,23 @@ Identity verification and AML screening built on document and biometric checks.
 - AML screening
 - Risk signals
 
+## Quick answers
+
+**What is Jumio API best for?**  
+Enterprises verifying users across many countries.
+
+**Does Jumio API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Jumio API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Jumio API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Middesk, Persona, Plaid Identity Verification, Prove and 4 more.
+
+**Where are the official Jumio API docs?**  
+https://www.jumio.com/
+
 ## Alternatives to Jumio API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

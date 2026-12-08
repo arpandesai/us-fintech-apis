@@ -21,6 +21,23 @@ Long-established payment gateway used by US small businesses and the software th
 - Recurring billing
 - Fraud detection rules
 
+## Quick answers
+
+**What is Authorize.net API best for?**  
+Small business software that needs a widely supported gateway.
+
+**Does Authorize.net API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Authorize.net API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Authorize.net API?**  
+Other options in Card Acceptance: Adyen, Braintree, Checkout.com, Clover, NMI, Square and 1 more.
+
+**Where are the official Authorize.net API docs?**  
+https://developer.authorize.net/
+
 ## Alternatives to Authorize.net API
 
 Other options in the [Card Acceptance](../categories/card-acceptance.md) category:

@@ -21,6 +21,23 @@ Card issuing platform for creating and controlling debit, prepaid and credit car
 - Real-time spend controls
 - Program management services
 
+## Quick answers
+
+**What is Marqeta API best for?**  
+Companies launching card programs at scale.
+
+**Does Marqeta API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Marqeta API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Marqeta API?**  
+Other options in Card Issuing: Galileo, Highnote, Lithic and Stripe Issuing.
+
+**Where are the official Marqeta API docs?**  
+https://www.marqeta.com/docs
+
 ## Alternatives to Marqeta API
 
 Other options in the [Card Issuing](../categories/card-issuing.md) category:

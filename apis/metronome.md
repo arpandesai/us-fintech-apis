@@ -24,6 +24,23 @@ Usage-based billing that turns raw product events into billable metrics and invo
 
 - Stripe completed its acquisition of Metronome and is combining it with Stripe Billing.
 
+## Quick answers
+
+**What is Metronome API best for?**  
+AI and infrastructure companies with complex usage pricing.
+
+**Does Metronome API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Metronome API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Metronome API?**  
+Other options in Subscription Billing: Chargebee, Lago, Maxio, Orb, Recurly, Stripe Billing and 1 more.
+
+**Where are the official Metronome API docs?**  
+https://docs.metronome.com/
+
 ## Alternatives to Metronome API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

@@ -21,6 +21,23 @@ Nationally chartered bank built for developers, offering accounts, payments and 
 - Loan infrastructure
 - Book transfers
 
+## Quick answers
+
+**What is Column API best for?**  
+Fintechs that want to work directly with a chartered bank's API.
+
+**Does Column API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Column API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Column API?**  
+Other options in Banking as a Service: Cross River, Synctera, Treasury Prime and Unit.
+
+**Where are the official Column API docs?**  
+https://docs.column.com/
+
 ## Alternatives to Column API
 
 Other options in the [Banking as a Service](../categories/banking-as-a-service.md) category:

@@ -19,6 +19,23 @@ Embedded payroll API for W-2 employees and 1099 contractors.
 - Tax filing
 - Worker onboarding
 
+## Quick answers
+
+**What is Zeal API best for?**  
+Workforce platforms paying hourly and gig workers.
+
+**Does Zeal API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Zeal API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Zeal API?**  
+Other options in Embedded Payroll: Check and Gusto Embedded Payroll.
+
+**Where are the official Zeal API docs?**  
+https://www.zeal.com/
+
 ## Alternatives to Zeal API
 
 Other options in the [Embedded Payroll](../categories/embedded-payroll.md) category:

@@ -19,6 +19,23 @@ Ecommerce fraud protection with chargeback guarantees on approved orders.
 - Chargeback recovery
 - Abuse prevention
 
+## Quick answers
+
+**What is Signifyd API best for?**  
+Online retailers that want fraud losses covered.
+
+**Does Signifyd API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Signifyd API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Signifyd API?**  
+Other options in Fraud Prevention: Forter, Kount, Plaid Signal, Sardine, SEON and Sift.
+
+**Where are the official Signifyd API docs?**  
+https://www.signifyd.com/
+
 ## Alternatives to Signifyd API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

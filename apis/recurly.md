@@ -21,6 +21,23 @@ Subscription billing and recurring payments management.
 - Dunning and churn recovery
 - Revenue recognition
 
+## Quick answers
+
+**What is Recurly API best for?**  
+Consumer and B2B subscription businesses.
+
+**Does Recurly API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Recurly API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Recurly API?**  
+Other options in Subscription Billing: Chargebee, Lago, Maxio, Metronome, Orb, Stripe Billing and 1 more.
+
+**Where are the official Recurly API docs?**  
+https://recurly.com/developers/
+
 ## Alternatives to Recurly API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:

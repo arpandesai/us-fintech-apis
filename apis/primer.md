@@ -20,6 +20,23 @@ Payment orchestration with workflows for routing, retries and fraud checks.
 - Workflow builder
 - Universal checkout
 
+## Quick answers
+
+**What is Primer API best for?**  
+Merchants optimizing authorization rates.
+
+**Does Primer API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Primer API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Primer API?**  
+Other options in Payment Orchestration: Gr4vy and Spreedly.
+
+**Where are the official Primer API docs?**  
+https://primer.io/docs
+
 ## Alternatives to Primer API
 
 Other options in the [Payment Orchestration](../categories/payment-orchestration.md) category:

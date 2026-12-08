@@ -26,6 +26,23 @@ REST API for trading equities, options and futures on TradeStation, with HTTP st
 - Fintechs request access through TradeStation's developer business team; individual clients can use the API for their own trading.
 - API v3 is current; v2 endpoints are still available.
 
+## Quick answers
+
+**What is TradeStation API best for?**  
+Trading platforms and algorithmic traders.
+
+**Does TradeStation API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does TradeStation API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to TradeStation API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade and 3 more.
+
+**Where are the official TradeStation API docs?**  
+https://api.tradestation.com/docs/
+
 ## Alternatives to TradeStation API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

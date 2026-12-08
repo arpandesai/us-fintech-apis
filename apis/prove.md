@@ -20,6 +20,23 @@ Phone-centric identity verification that pre-fills and checks customer details f
 - Identity verification
 - Authentication
 
+## Quick answers
+
+**What is Prove API best for?**  
+Mobile onboarding flows that want less typing.
+
+**Does Prove API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Prove API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Prove API?**  
+Other options in Identity Verification: Alloy, Entrust Identity Verification, Jumio, Middesk, Persona, Plaid Identity Verification and 4 more.
+
+**Where are the official Prove API docs?**  
+https://www.prove.com/
+
 ## Alternatives to Prove API
 
 Other options in the [Identity Verification](../categories/identity-verification.md) category:

@@ -20,6 +20,23 @@ Sales tax calculation, filing and exemption certificate management.
 - Returns filing
 - Exemption certificate management
 
+## Quick answers
+
+**What is Avalara API best for?**  
+Businesses with complex sales tax obligations.
+
+**Does Avalara API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Avalara API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Avalara API?**  
+Other options in Sales Tax: Anrok, Stripe Tax, TaxJar and Vertex.
+
+**Where are the official Avalara API docs?**  
+https://developer.avalara.com/
+
 ## Alternatives to Avalara API
 
 Other options in the [Sales Tax](../categories/sales-tax.md) category:

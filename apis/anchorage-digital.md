@@ -19,6 +19,23 @@ Federally chartered crypto bank offering custody, trading and stablecoin infrast
 - Trading
 - Stablecoin services
 
+## Quick answers
+
+**What is Anchorage Digital API best for?**  
+Institutions that need a regulated custodian.
+
+**Does Anchorage Digital API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Anchorage Digital API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Anchorage Digital API?**  
+Other options in Digital Assets: BitGo, Bridge, Circle, Coinbase Developer Platform, Fireblocks, Paxos and 1 more.
+
+**Where are the official Anchorage Digital API docs?**  
+https://www.anchorage.com/
+
 ## Alternatives to Anchorage Digital API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

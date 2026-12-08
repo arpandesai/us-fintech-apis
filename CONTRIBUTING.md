@@ -39,7 +39,7 @@ Open an issue:
    python scripts/build.py --check
    ```
 
-4. Open a pull request. You do not need to regenerate `README.md`, `categories/` or `apis/`; that happens automatically after merge.
+4. Open a pull request. You do not need to regenerate `README.md`, `categories/`, `apis/` or the llms files; that happens automatically after merge.
 
 ## What gets listed
 

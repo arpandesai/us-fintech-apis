@@ -21,6 +21,23 @@ Read and write accounting data in Xero.
 - Contacts and accounts
 - Reports
 
+## Quick answers
+
+**What is Xero API best for?**  
+Products serving small businesses that use Xero.
+
+**Does Xero API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Xero API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Xero API?**  
+Other options in Accounting Integrations: Codat, Merge, NetSuite, QuickBooks Online API and Rutter.
+
+**Where are the official Xero API docs?**  
+https://developer.xero.com/
+
 ## Alternatives to Xero API
 
 Other options in the [Accounting Integrations](../categories/accounting-integrations.md) category:

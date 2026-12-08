@@ -19,6 +19,23 @@ Payment fraud and chargeback prevention, now part of Equifax.
 - Account protection
 - Chargeback management
 
+## Quick answers
+
+**What is Kount API best for?**  
+Merchants and payment providers fighting card fraud.
+
+**Does Kount API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Kount API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Kount API?**  
+Other options in Fraud Prevention: Forter, Plaid Signal, Sardine, SEON, Sift and Signifyd.
+
+**Where are the official Kount API docs?**  
+https://kount.com/
+
 ## Alternatives to Kount API
 
 Other options in the [Fraud Prevention](../categories/fraud-prevention.md) category:

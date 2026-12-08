@@ -297,3 +297,4 @@ Vault sensitive card and personal data so it never touches your servers.
 
 - [Directory README](README.md): every category with links to each API's page.
 - [Machine-readable data](dist/apis.json): every listing with all of its fields.
+- [Full listing](llms-full.txt): every API with all of its details in one file.

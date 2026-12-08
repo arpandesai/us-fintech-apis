@@ -26,6 +26,23 @@ Official API for US Robinhood Crypto customers to read market data and account d
 - Covers crypto only; stock and options trading are not part of this API.
 - Requests are signed with an Ed25519 key that you register in your Robinhood account.
 
+## Quick answers
+
+**What is Robinhood Crypto Trading API best for?**  
+Automating crypto trading on a Robinhood account.
+
+**Does Robinhood Crypto Trading API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Robinhood Crypto Trading API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Robinhood Crypto Trading API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, E\*TRADE API, Interactive Brokers API, Public API, SnapTrade, tastytrade Open API and 3 more.
+
+**Where are the official Robinhood Crypto Trading API docs?**  
+https://docs.robinhood.com/crypto/trading/
+
 ## Alternatives to Robinhood Crypto Trading API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

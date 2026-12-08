@@ -2,7 +2,7 @@
 """Build the directory website (GitHub Pages) from the files in data/.
 
 Usage:
-    python scripts/site.py            # validate, then write the site to _site/
+    python scripts/build_site.py            # validate, then write the site to _site/
 
 The site is built and deployed by .github/workflows/pages.yml; _site/ is never committed.
 """
@@ -64,6 +64,13 @@ class Site:
     def cat_path(self, category) -> str:
         return f"categories/{category['slug']}/"
 
+    def all_paths(self) -> list[str]:
+        paths = ["", "about/"]
+        for c in self.categories:
+            paths.append(self.cat_path(c))
+            paths += [self.api_path(a) for a in build.sort_apis(self.apis[c["slug"]])]
+        return paths
+
     # ------------------------------------------------------------------ pieces
 
     def menu(self) -> str:
@@ -114,7 +121,10 @@ class Site:
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{e(canonical)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{e(self.abs('social-preview.png'))}">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="{self.href('favicon.svg')}" type="image/svg+xml">
@@ -281,6 +291,20 @@ class Site:
         notes = ""
         if a.get("notes"):
             notes = "<h2>Integration notes</h2><ul>" + "".join(f"<li>{e(x)}</li>" for x in a["notes"]) + "</ul>"
+        qa = build.quick_answers(c, a, self.apis[c["slug"]])
+        def answer_html(q, ans):
+            if ans.startswith("https://"):
+                return f'<a href="{e(ans)}" rel="noopener" target="_blank">{e(build.link_label(ans))}</a>'
+            return e(ans)
+        answers = "<h2>Quick answers</h2><div class=\"qa\">" + "".join(
+            f"<h3>{e(q)}</h3><p>{answer_html(q, ans)}</p>" for q, ans in qa
+        ) + "</div>"
+        faq = {
+            "@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in qa
+            ],
+        }
         others = [x for x in build.sort_apis(self.apis[c["slug"]]) if x["id"] != a["id"]]
         alts = ""
         if others:
@@ -302,6 +326,7 @@ class Site:
 <h2>What you can do</h2>
 <ul>{caps}</ul>
 {notes}
+{answers}
 </div>
 {alts}
 <p class="update">Reviewed {e(self.reviewed)}. Something out of date? <a href="{e(update)}">Suggest an update</a>.</p>
@@ -310,7 +335,7 @@ class Site:
         desc = f"{a['summary']} Sandbox: {build.sandbox_label(a).lower()}. Coverage: {a.get('coverage', 'see docs')}."
         if others:
             desc += f" Compare {len(others)} alternatives."
-        self.write(path, self.layout(path=path, title=page_title, description=desc, body=body, jsonld=[ld]))
+        self.write(path, self.layout(path=path, title=page_title, description=desc, body=body, jsonld=[ld, faq]))
 
     def about(self) -> None:
         path = "about/"
@@ -337,7 +362,7 @@ class Site:
 <h2>Use the data</h2>
 <ul>
   <li><a href="{self.href('apis.json')}">apis.json</a> has every listing with all of its fields.</li>
-  <li><a href="{self.href('llms.txt')}">llms.txt</a> summarizes the directory for ChatGPT, Claude, Perplexity and other AI tools.</li>
+  <li><a href="{self.href('llms.txt')}">llms.txt</a> summarizes the directory, and <a href="{self.href('llms-full.txt')}">llms-full.txt</a> has every listing in full, for ChatGPT, Codex, Claude, Perplexity, Gemini and other AI tools.</li>
   <li>The data is licensed under <a href="{e(repo)}/blob/main/LICENSE-DATA">CC BY 4.0</a>: reuse it freely with a link back.</li>
 </ul>
 <h2>Contribute</h2>
@@ -361,7 +386,7 @@ class Site:
         tagline = " ".join(self.config["tagline"].split())
         out = [f"# {self.config['title']}", "",
                f"> {tagline} {self.total} APIs across {len(self.categories)} categories, reviewed {self.reviewed}. Maintained by {m['name']}.", "",
-               f"Each entry links to its page on this site, which has capabilities, integration notes, sandbox access, coverage and alternatives. Full data: {self.abs('apis.json')}", ""]
+               f"Each entry links to its page on this site, which has capabilities, integration notes, sandbox access, coverage and alternatives. Every listing in full: {self.abs('llms-full.txt')}. Data: {self.abs('apis.json')}", ""]
         for c in self.categories:
             out += [f"## {c['name']}", "", c["description"], ""]
             for a in build.sort_apis(self.apis[c["slug"]]):
@@ -393,6 +418,11 @@ class Site:
         self.about()
         self.not_found()
         self.llms()
+        (OUT / "llms-full.txt").write_text(build.render_llms_full(self.config, self.categories, self.apis, self.total), encoding="utf-8")
+        if self.config.get("indexnow_key"):
+            key = self.config["indexnow_key"]
+            (OUT / f"{key}.txt").write_text(key, encoding="utf-8")
+        shutil.copy(ASSETS / "social-preview.png", OUT / "social-preview.png")
         (OUT / "apis.json").write_text(build.render_json(self.config, self.categories, self.apis, self.total), encoding="utf-8")
         self.sitemap()
 

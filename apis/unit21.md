@@ -23,6 +23,23 @@ Fraud and AML monitoring with rules, case management and SAR filing.
 
 - Developer documentation requires a Unit21 login.
 
+## Quick answers
+
+**What is Unit21 API best for?**  
+Risk teams that want to write and tune their own rules.
+
+**Does Unit21 API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Unit21 API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Unit21 API?**  
+Other options in AML Compliance: ComplyAdvantage and Hummingbird.
+
+**Where are the official Unit21 API docs?**  
+https://www.unit21.ai/
+
 ## Alternatives to Unit21 API
 
 Other options in the [AML Compliance](../categories/aml-compliance.md) category:

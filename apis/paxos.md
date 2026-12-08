@@ -20,6 +20,23 @@ Regulated blockchain infrastructure for stablecoins, crypto brokerage and tokeni
 - Stablecoin issuance
 - Tokenization
 
+## Quick answers
+
+**What is Paxos API best for?**  
+Fintechs and banks offering crypto to customers.
+
+**Does Paxos API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Paxos API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Paxos API?**  
+Other options in Digital Assets: Anchorage Digital, BitGo, Bridge, Circle, Coinbase Developer Platform, Fireblocks and 1 more.
+
+**Where are the official Paxos API docs?**  
+https://docs.paxos.com/
+
 ## Alternatives to Paxos API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

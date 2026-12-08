@@ -19,6 +19,23 @@ Enterprise indirect tax calculation and compliance.
 - Returns and compliance
 - ERP connectors
 
+## Quick answers
+
+**What is Vertex API best for?**  
+Large enterprises.
+
+**Does Vertex API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Vertex API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Vertex API?**  
+Other options in Sales Tax: Anrok, Avalara, Stripe Tax and TaxJar.
+
+**Where are the official Vertex API docs?**  
+https://www.vertexinc.com/
+
 ## Alternatives to Vertex API
 
 Other options in the [Sales Tax](../categories/sales-tax.md) category:

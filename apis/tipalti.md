@@ -20,6 +20,23 @@ Payables automation covering supplier onboarding, tax forms and global payments.
 - Global payments
 - Invoice processing
 
+## Quick answers
+
+**What is Tipalti API best for?**  
+Finance teams paying suppliers worldwide.
+
+**Does Tipalti API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Tipalti API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Tipalti API?**  
+Other options in Payables: BILL and Routable.
+
+**Where are the official Tipalti API docs?**  
+https://tipalti.com/
+
 ## Alternatives to Tipalti API
 
 Other options in the [Payables](../categories/payables.md) category:

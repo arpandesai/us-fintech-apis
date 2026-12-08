@@ -21,6 +21,23 @@ Real-time and fundamental market data with a free tier.
 - Fundamentals
 - News and alternative data
 
+## Quick answers
+
+**What is Finnhub API best for?**  
+Apps that need broad data coverage on a budget.
+
+**Does Finnhub API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Finnhub API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Finnhub API?**  
+Other options in Market Data: Alpha Vantage, Databento, Financial Modeling Prep, Intrinio, Massive, Nasdaq Data Link and 2 more.
+
+**Where are the official Finnhub API docs?**  
+https://finnhub.io/docs/api
+
 ## Alternatives to Finnhub API
 
 Other options in the [Market Data](../categories/market-data.md) category:

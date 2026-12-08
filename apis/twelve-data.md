@@ -21,6 +21,23 @@ Stock, forex and crypto data over REST and WebSocket, with a free tier.
 - Technical indicators
 - WebSocket streaming
 
+## Quick answers
+
+**What is Twelve Data API best for?**  
+Apps that need multi-asset data quickly.
+
+**Does Twelve Data API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Twelve Data API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Twelve Data API?**  
+Other options in Market Data: Alpha Vantage, Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive and 2 more.
+
+**Where are the official Twelve Data API docs?**  
+https://twelvedata.com/docs
+
 ## Alternatives to Twelve Data API
 
 Other options in the [Market Data](../categories/market-data.md) category:

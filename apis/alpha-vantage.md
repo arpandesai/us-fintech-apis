@@ -21,6 +21,23 @@ Stock, forex, crypto and economic data APIs with a free tier.
 - Fundamentals
 - Technical indicators
 
+## Quick answers
+
+**What is Alpha Vantage API best for?**  
+Prototypes and small projects.
+
+**Does Alpha Vantage API have a sandbox?**  
+Yes. There is a free tier you can sign up for to build and test.
+
+**Does Alpha Vantage API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Alpha Vantage API?**  
+Other options in Market Data: Databento, Financial Modeling Prep, Finnhub, Intrinio, Massive, Nasdaq Data Link and 2 more.
+
+**Where are the official Alpha Vantage API docs?**  
+https://www.alphavantage.co/documentation/
+
 ## Alternatives to Alpha Vantage API
 
 Other options in the [Market Data](../categories/market-data.md) category:

@@ -20,6 +20,23 @@ Embedded payments platform for software companies, covering merchant onboarding,
 - Risk and underwriting tools
 - Split funding
 
+## Quick answers
+
+**What is Payrix API best for?**  
+Vertical SaaS embedding payments for its customers.
+
+**Does Payrix API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Payrix API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Payrix API?**  
+Other options in Embedded Payments for Platforms: Adyen for Platforms, Finix, Rainforest, Stripe Connect and Tilled.
+
+**Where are the official Payrix API docs?**  
+https://www.payrix.com/
+
 ## Alternatives to Payrix API
 
 Other options in the [Embedded Payments for Platforms](../categories/embedded-payments.md) category:

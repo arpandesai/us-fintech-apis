@@ -19,6 +19,23 @@ Cross-border payouts and receiving accounts for marketplaces and freelancers.
 - Receiving accounts in several currencies
 - Payee onboarding
 
+## Quick answers
+
+**What is Payoneer API best for?**  
+Marketplaces paying sellers and freelancers abroad.
+
+**Does Payoneer API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Payoneer API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Payoneer API?**  
+Other options in Payouts: Mastercard Move, TabaPay, Trolley, Visa Direct and Wise Platform.
+
+**Where are the official Payoneer API docs?**  
+https://www.payoneer.com/
+
 ## Alternatives to Payoneer API
 
 Other options in the [Payouts](../categories/payouts.md) category:

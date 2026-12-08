@@ -19,6 +19,23 @@ Payout API for sending digital checks, ACH and instant payments in place of pape
 - ACH payouts
 - Instant payouts
 
+## Quick answers
+
+**What is Checkbook API best for?**  
+Businesses replacing paper check disbursements.
+
+**Does Checkbook API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Checkbook API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Checkbook API?**  
+Other options in Money Movement: Dwolla, Increase, Modern Treasury, Moov, Plaid Transfer and Straddle.
+
+**Where are the official Checkbook API docs?**  
+https://checkbook.io/
+
 ## Alternatives to Checkbook API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

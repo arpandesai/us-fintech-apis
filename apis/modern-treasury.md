@@ -21,6 +21,23 @@ Payment operations platform that connects to your own banks to send payments, re
 - Ledgers
 - Counterparty account verification
 
+## Quick answers
+
+**What is Modern Treasury API best for?**  
+Companies running payments through their own bank accounts.
+
+**Does Modern Treasury API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Modern Treasury API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Modern Treasury API?**  
+Other options in Money Movement: Checkbook, Dwolla, Increase, Moov, Plaid Transfer and Straddle.
+
+**Where are the official Modern Treasury API docs?**  
+https://docs.moderntreasury.com/
+
 ## Alternatives to Modern Treasury API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

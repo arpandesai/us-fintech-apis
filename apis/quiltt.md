@@ -20,6 +20,23 @@ Unified layer over several data aggregators, so one integration can connect acco
 - Prebuilt account connector UI
 - Unified data model with webhooks
 
+## Quick answers
+
+**What is Quiltt API best for?**  
+Apps that want aggregator redundancy without building several integrations.
+
+**Does Quiltt API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Quiltt API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Quiltt API?**  
+Other options in Bank Data Aggregation: Akoya, Mastercard Open Finance, MX, Plaid, Stripe Financial Connections, Teller and 1 more.
+
+**Where are the official Quiltt API docs?**  
+https://www.quiltt.dev/
+
 ## Alternatives to Quiltt API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

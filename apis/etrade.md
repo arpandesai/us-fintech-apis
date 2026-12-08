@@ -25,6 +25,26 @@ REST API for E\*TRADE customers and the apps they authorize to read accounts, ge
 
 - Authorization uses OAuth 1.0a, not OAuth 2.0.
 
+## Quick answers
+
+**What is E\*TRADE API best for?**  
+Tools built for E\*TRADE account holders.
+
+**Who owns E\*TRADE API?**  
+E\*TRADE from Morgan Stanley is part of Morgan Stanley.
+
+**Does E\*TRADE API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does E\*TRADE API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to E\*TRADE API?**  
+Other options in Broker Trading APIs: Charles Schwab Trader API, Interactive Brokers API, Public API, Robinhood Crypto Trading API, SnapTrade, tastytrade Open API and 3 more.
+
+**Where are the official E\*TRADE API docs?**  
+https://developer.etrade.com/getting-started
+
 ## Alternatives to E\*TRADE API
 
 Other options in the [Broker Trading APIs](../categories/broker-trading.md) category:

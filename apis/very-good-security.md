@@ -19,6 +19,23 @@ Data vault that tokenizes card and personal data so it never touches your system
 - Inbound and outbound proxies
 - Card management
 
+## Quick answers
+
+**What is Very Good Security (VGS) API best for?**  
+Fintechs that want to stay out of PCI scope.
+
+**Does Very Good Security (VGS) API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Very Good Security (VGS) API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Very Good Security (VGS) API?**  
+Other options in Tokenization: Basis Theory, Evervault and Skyflow.
+
+**Where are the official Very Good Security (VGS) API docs?**  
+https://www.verygoodsecurity.com/
+
 ## Alternatives to Very Good Security (VGS) API
 
 Other options in the [Tokenization](../categories/tokenization.md) category:

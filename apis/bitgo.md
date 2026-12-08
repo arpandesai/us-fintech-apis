@@ -20,6 +20,23 @@ Custody and wallet infrastructure for digital assets.
 - Qualified custody
 - Trading and settlement
 
+## Quick answers
+
+**What is BitGo API best for?**  
+Exchanges and platforms holding customer crypto.
+
+**Does BitGo API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does BitGo API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to BitGo API?**  
+Other options in Digital Assets: Anchorage Digital, Bridge, Circle, Coinbase Developer Platform, Fireblocks, Paxos and 1 more.
+
+**Where are the official BitGo API docs?**  
+https://developers.bitgo.com/
+
 ## Alternatives to BitGo API
 
 Other options in the [Digital Assets](../categories/digital-assets.md) category:

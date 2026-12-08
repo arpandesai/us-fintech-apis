@@ -21,6 +21,23 @@ Data access network owned by banks and Fidelity that delivers account data over 
 - Investment account data
 - Token-based access with no screen scraping
 
+## Quick answers
+
+**What is Akoya API best for?**  
+Apps that want API-only data access to large US institutions.
+
+**Does Akoya API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Akoya API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Akoya API?**  
+Other options in Bank Data Aggregation: Mastercard Open Finance, MX, Plaid, Quiltt, Stripe Financial Connections, Teller and 1 more.
+
+**Where are the official Akoya API docs?**  
+https://docs.akoya.com/
+
 ## Alternatives to Akoya API
 
 Other options in the [Bank Data Aggregation](../categories/bank-data.md) category:

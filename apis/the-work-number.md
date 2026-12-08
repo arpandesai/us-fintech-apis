@@ -18,6 +18,23 @@ Equifax's employment and income verification database, built from employer-contr
 - Employment verification
 - Income verification
 
+## Quick answers
+
+**What is The Work Number API best for?**  
+Lenders and employers needing instant verification at scale.
+
+**Does The Work Number API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does The Work Number API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to The Work Number API?**  
+Other options in Payroll Connectivity: Argyle, Atomic, Finch, Pinwheel, Plaid Income and Truv.
+
+**Where are the official The Work Number API docs?**  
+https://theworknumber.com/
+
 ## Alternatives to The Work Number API
 
 Other options in the [Payroll Connectivity](../categories/payroll-connectivity.md) category:

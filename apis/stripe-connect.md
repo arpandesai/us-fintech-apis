@@ -22,6 +22,23 @@ Lets platforms and marketplaces onboard sellers, route payments and pay out to c
 - Payouts to sellers
 - Embedded dashboard components
 
+## Quick answers
+
+**What is Stripe Connect API best for?**  
+Marketplaces and SaaS platforms that want to monetize payments.
+
+**Does Stripe Connect API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Stripe Connect API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Stripe Connect API?**  
+Other options in Embedded Payments for Platforms: Adyen for Platforms, Finix, Payrix, Rainforest and Tilled.
+
+**Where are the official Stripe Connect API docs?**  
+https://docs.stripe.com/connect
+
 ## Alternatives to Stripe Connect API
 
 Other options in the [Embedded Payments for Platforms](../categories/embedded-payments.md) category:

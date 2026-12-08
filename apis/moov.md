@@ -21,6 +21,23 @@ Money movement platform to accept, store, send and spend money with one API.
 - Wallets
 - Account onboarding with KYC and KYB
 
+## Quick answers
+
+**What is Moov API best for?**  
+Platforms that want acceptance and payouts in one API.
+
+**Does Moov API have a sandbox?**  
+Yes. You can set up sandbox access yourself from the provider's developer site.
+
+**Does Moov API work outside the US?**  
+This directory lists it for the US. Check the provider's docs for other countries.
+
+**What are the alternatives to Moov API?**  
+Other options in Money Movement: Checkbook, Dwolla, Increase, Modern Treasury, Plaid Transfer and Straddle.
+
+**Where are the official Moov API docs?**  
+https://docs.moov.io/
+
 ## Alternatives to Moov API
 
 Other options in the [Money Movement](../categories/money-movement.md) category:

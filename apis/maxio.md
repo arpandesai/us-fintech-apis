@@ -19,6 +19,23 @@ Billing and financial operations for B2B SaaS, formed from Chargify and SaaSOpti
 - Revenue recognition
 - SaaS metrics
 
+## Quick answers
+
+**What is Maxio API best for?**  
+B2B SaaS finance teams.
+
+**Does Maxio API have a sandbox?**  
+Self-serve sandbox access isn't confirmed in this directory. Check the integration notes and the official docs.
+
+**Does Maxio API work outside the US?**  
+Yes. It works in the US and in other countries.
+
+**What are the alternatives to Maxio API?**  
+Other options in Subscription Billing: Chargebee, Lago, Metronome, Orb, Recurly, Stripe Billing and 1 more.
+
+**Where are the official Maxio API docs?**  
+https://www.maxio.com/
+
 ## Alternatives to Maxio API
 
 Other options in the [Subscription Billing](../categories/billing.md) category:
