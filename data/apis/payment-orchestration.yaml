@@ -1,0 +1,41 @@
+# Payment Orchestration
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: gr4vy
+  name: Gr4vy
+  provider: Gr4vy
+  summary: "Cloud payment orchestration with routing, vaulting and checkout."
+  capabilities:
+    - Processor routing
+    - Card vault
+    - Hosted checkout
+  best_for: "Merchants using several processors."
+  website: https://gr4vy.com/
+  docs: https://docs.gr4vy.com/
+  coverage: US + global
+
+- id: primer
+  name: Primer
+  provider: Primer
+  summary: "Payment orchestration with workflows for routing, retries and fraud checks."
+  capabilities:
+    - Processor routing and retries
+    - Workflow builder
+    - Universal checkout
+  best_for: "Merchants optimizing authorization rates."
+  website: https://primer.io/
+  docs: https://primer.io/docs
+  coverage: US + global
+
+- id: spreedly
+  name: Spreedly
+  provider: Spreedly
+  summary: "Payments orchestration with a card vault and connections to many gateways."
+  capabilities:
+    - Card vault
+    - Connections to many gateways
+    - Network tokenization
+  best_for: "Businesses that want processor independence."
+  website: https://www.spreedly.com/
+  docs: https://docs.spreedly.com/
+  coverage: US + global

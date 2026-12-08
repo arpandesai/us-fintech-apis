@@ -1,0 +1,161 @@
+# Identity Verification
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: alloy
+  name: Alloy
+  provider: Alloy
+  summary: "Identity and risk decisioning platform that orchestrates KYC, KYB and fraud data sources in one workflow."
+  capabilities:
+    - KYC and KYB orchestration
+    - Ongoing customer monitoring
+    - Credit underwriting workflows
+    - Case management
+  best_for: "Banks and fintechs combining many identity data vendors."
+  website: https://www.alloy.com/
+  docs: https://developer.alloy.com/public/docs/introduction
+  coverage: US
+
+- id: entrust-idv
+  name: Entrust Identity Verification
+  provider: Entrust
+  formerly: Onfido
+  summary: "Document, biometric and watchlist checks, formerly sold as Onfido."
+  capabilities:
+    - Document verification
+    - Biometric selfie and video checks
+    - Watchlist screening
+    - No-code workflow builder
+  best_for: "Teams that want orchestrated ID checks with mobile SDKs."
+  website: https://www.entrust.com/identity-verification
+  docs: https://documentation.identity.entrust.com/
+  coverage: US + global
+  notes:
+    - "The API runs in separate regions, including a dedicated US host."
+    - "SDK tokens are scoped to one applicant and expire after 90 minutes; API tokens cannot authenticate the SDKs."
+
+- id: jumio
+  name: Jumio
+  provider: Jumio
+  summary: "Identity verification and AML screening built on document and biometric checks."
+  capabilities:
+    - ID document and selfie verification
+    - Liveness detection
+    - AML screening
+    - Risk signals
+  best_for: "Enterprises verifying users across many countries."
+  website: https://www.jumio.com/
+  docs: https://www.jumio.com/
+  coverage: US + global
+
+- id: middesk
+  name: Middesk
+  provider: Middesk
+  summary: "Business identity verification (KYB) using Secretary of State, IRS and other official sources."
+  capabilities:
+    - Business registration and good standing
+    - TIN verification
+    - Watchlist and lien checks
+    - Ongoing business monitoring
+  best_for: "Fintechs onboarding US businesses."
+  website: https://www.middesk.com/
+  docs: https://docs.middesk.com/
+  coverage: US
+
+- id: persona
+  name: Persona
+  provider: Persona
+  summary: "Configurable identity verification platform for government ID, selfie, database and document checks."
+  capabilities:
+    - Government ID and selfie verification
+    - Database checks
+    - Visual workflow builder
+    - Case management
+  best_for: "Teams that want to design their own KYC flows."
+  website: https://withpersona.com/
+  docs: https://docs.withpersona.com/
+  pricing: https://withpersona.com/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: plaid-identity-verification
+  name: Plaid Identity Verification
+  provider: Plaid Inc.
+  summary: "ID document, selfie and database checks that run inside the Plaid onboarding flow."
+  capabilities:
+    - ID document and selfie checks
+    - Database verification
+    - Watchlist screening with Plaid Monitor
+  best_for: "Plaid users adding KYC to the same onboarding flow."
+  website: https://plaid.com/
+  docs: https://plaid.com/docs/identity-verification/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: prove
+  name: Prove
+  provider: Prove Identity
+  summary: "Phone-centric identity verification that pre-fills and checks customer details from a mobile number."
+  capabilities:
+    - Identity pre-fill from a phone number
+    - Phone possession checks
+    - Identity verification
+    - Authentication
+  best_for: "Mobile onboarding flows that want less typing."
+  website: https://www.prove.com/
+  docs: https://www.prove.com/
+  coverage: US
+
+- id: socure
+  name: Socure
+  provider: Socure
+  summary: "Identity verification and fraud risk platform built on predictive models."
+  capabilities:
+    - Identity verification
+    - Synthetic and identity fraud scores
+    - Document verification
+    - Watchlist screening
+  best_for: "High-volume onboarding that needs strong fraud signals."
+  website: https://www.socure.com/
+  docs: https://www.socure.com/
+  coverage: US
+
+- id: stripe-identity
+  name: Stripe Identity
+  provider: Stripe
+  summary: "ID document and selfie verification that runs on Stripe."
+  capabilities:
+    - ID document checks
+    - Selfie matching
+    - ID number verification
+  best_for: "Stripe users who need lightweight ID checks."
+  website: https://stripe.com/identity
+  docs: https://docs.stripe.com/identity
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: trulioo
+  name: Trulioo
+  provider: Trulioo
+  summary: "Identity and business verification network covering many countries."
+  capabilities:
+    - Person verification across many countries
+    - Document verification
+    - Business verification
+  best_for: "Onboarding users and businesses worldwide."
+  website: https://www.trulioo.com/
+  docs: https://www.trulioo.com/
+  coverage: US + global
+
+- id: veriff
+  name: Veriff
+  provider: Veriff
+  summary: "Identity verification with document and biometric checks for users worldwide."
+  capabilities:
+    - Document verification
+    - Biometric and liveness checks
+    - Fraud signals
+  best_for: "Global apps that need fast, automated ID checks."
+  website: https://www.veriff.com/
+  docs: https://devdocs.veriff.com/
+  coverage: US + global

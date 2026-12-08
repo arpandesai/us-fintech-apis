@@ -1,0 +1,46 @@
+# Brokerage Infrastructure
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: alpaca
+  name: Alpaca
+  provider: Alpaca
+  summary: "Trading API for US stocks, ETFs, options and crypto, plus a Broker API for building investing apps."
+  capabilities:
+    - Trading API for algorithmic trading
+    - Broker API for opening customer accounts
+    - Paper trading
+    - Market data
+  best_for: "Investing apps and algorithmic traders."
+  website: https://alpaca.markets/
+  docs: https://docs.alpaca.markets/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: apex-fintech
+  name: Apex Fintech Solutions
+  provider: Apex Fintech Solutions
+  summary: "Clearing, custody and investing infrastructure; Apex Ascend is its cloud-native API platform."
+  capabilities:
+    - Account opening
+    - Trading, clearing and custody
+    - Retirement and alternative investments
+  best_for: "Brokerages and wealth platforms at scale."
+  website: https://apexfintechsolutions.com/
+  docs: https://apexfintechsolutions.com/
+  coverage: US
+
+- id: drivewealth
+  name: DriveWealth
+  provider: DriveWealth
+  summary: "Brokerage-as-a-Service API for fractional US equities, options and other assets, used by apps worldwide."
+  capabilities:
+    - Account opening
+    - Fractional equities trading
+    - Options trading
+    - Fixed income access
+  best_for: "Apps outside the US offering US stock investing."
+  website: https://www.drivewealth.com/
+  docs: https://developer.drivewealth.com/
+  coverage: US + global
+  notes:
+    - "Added options trading to its API in February 2026."

@@ -1,0 +1,93 @@
+# Credit Data
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: array
+  name: Array
+  provider: Array
+  summary: "Embedded credit tools that show users their credit reports, scores and monitoring inside your app."
+  capabilities:
+    - Credit reports and scores
+    - Credit monitoring alerts
+    - Embeddable UI components
+  best_for: "Consumer finance apps adding credit features."
+  website: https://array.com/
+  docs: https://array.com/
+  coverage: US
+
+- id: bloom-credit
+  name: Bloom Credit
+  provider: Bloom Credit
+  summary: "Infrastructure for reporting data to credit bureaus and pulling credit data."
+  capabilities:
+    - Credit data furnishing to bureaus
+    - Credit data access
+    - Compliance tooling for furnishing
+  best_for: "Lenders and fintechs that need to report to bureaus."
+  website: https://bloomcredit.io/
+  docs: https://bloomcredit.io/
+  coverage: US
+
+- id: equifax
+  name: Equifax
+  provider: Equifax
+  summary: "Credit bureau APIs for credit reports, identity and employment data."
+  capabilities:
+    - Consumer credit reports and scores
+    - Identity and fraud tools
+    - Commercial credit data
+  best_for: "Lenders needing direct bureau access."
+  website: https://www.equifax.com/
+  docs: https://developer.equifax.com/
+  coverage: US
+
+- id: experian
+  name: Experian
+  provider: Experian
+  summary: "Credit bureau APIs for consumer and business credit reports, scores and verification."
+  capabilities:
+    - Consumer credit reports and scores
+    - Business credit data
+    - Identity and fraud tools
+  best_for: "Lenders needing direct bureau access."
+  website: https://www.experian.com/
+  docs: https://developer.experian.com/
+  coverage: US
+
+- id: nova-credit
+  name: Nova Credit
+  provider: Nova Credit
+  summary: "Credit data for underwriting, including cash-flow data and credit history from other countries."
+  capabilities:
+    - Cash-flow underwriting data
+    - Cross-border credit history
+    - Income verification
+  best_for: "Lenders serving thin-file and newly arrived customers."
+  website: https://www.novacredit.com/
+  docs: https://www.novacredit.com/
+  coverage: US
+
+- id: plaid-check
+  name: Plaid Check
+  provider: Plaid Inc.
+  summary: "Plaid's consumer reporting agency, providing cash-flow based reports for underwriting."
+  capabilities:
+    - Consumer reports from bank data
+    - Cash-flow insights for underwriting
+    - Income insights
+  best_for: "Lenders underwriting with cash-flow data."
+  website: https://plaid.com/
+  docs: https://plaid.com/docs/check/
+  sandbox: self-serve
+  coverage: US
+
+- id: transunion
+  name: TransUnion
+  provider: TransUnion
+  summary: "Credit bureau providing credit reports, scores and identity data."
+  capabilities:
+    - Consumer credit reports and scores
+    - Identity and fraud tools
+  best_for: "Lenders needing direct bureau access."
+  website: https://www.transunion.com/
+  docs: https://www.transunion.com/
+  coverage: US

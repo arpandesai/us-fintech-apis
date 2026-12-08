@@ -1,0 +1,98 @@
+# Payroll Connectivity
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: argyle
+  name: Argyle
+  provider: Argyle
+  summary: "Connects to users' payroll and employment accounts for income and employment verification."
+  capabilities:
+    - Income and employment verification
+    - Paystubs and W-2 documents
+    - Direct deposit switching
+    - Gig platform coverage
+  best_for: "Lenders and renters verifying income, including gig workers."
+  website: https://argyle.com/
+  docs: https://docs.argyle.com/
+  sandbox: self-serve
+  coverage: US
+
+- id: atomic
+  name: Atomic
+  provider: Atomic
+  summary: "Payroll connectivity for direct deposit switching, paycheck-linked payments and verification."
+  capabilities:
+    - Direct deposit switching
+    - Paycheck-linked payments
+    - Income and employment verification
+  best_for: "Banks and neobanks growing primary account relationships."
+  website: https://atomic.financial/
+  docs: https://docs.atomicfi.com/
+  coverage: US
+
+- id: finch
+  name: Finch
+  provider: Finch
+  summary: "Unified employer-side API for hundreds of HR and payroll systems."
+  capabilities:
+    - Employee directory and employment data
+    - Pay statements
+    - Deductions and benefits write-back
+  best_for: "Benefits, 401(k) and HR tech that needs employer data."
+  website: https://www.tryfinch.com/
+  docs: https://developer.tryfinch.com/
+  coverage: US
+
+- id: pinwheel
+  name: Pinwheel
+  provider: Pinwheel
+  summary: "Payroll connectivity for direct deposit switching, income and employment data."
+  capabilities:
+    - Direct deposit switching
+    - Income and employment data
+    - Bill switching
+  best_for: "Banks that want to win direct deposits."
+  website: https://www.pinwheelapi.com/
+  docs: https://docs.pinwheelapi.com/
+  coverage: US
+  notes:
+    - "Plaid named Pinwheel its preferred provider for direct deposit switching."
+
+- id: plaid-income
+  name: Plaid Income
+  provider: Plaid Inc.
+  summary: "Income verification from payroll connections, bank data or uploaded documents."
+  capabilities:
+    - Payroll income verification
+    - Bank income
+    - Document income parsing
+  best_for: "Plaid users verifying income in the same flow."
+  website: https://plaid.com/
+  docs: https://plaid.com/docs/income/
+  sandbox: self-serve
+  coverage: US
+
+- id: the-work-number
+  name: The Work Number
+  provider: Equifax
+  owner: Equifax
+  summary: "Equifax's employment and income verification database, built from employer-contributed payroll records."
+  capabilities:
+    - Employment verification
+    - Income verification
+  best_for: "Lenders and employers needing instant verification at scale."
+  website: https://theworknumber.com/
+  docs: https://theworknumber.com/
+  coverage: US
+
+- id: truv
+  name: Truv
+  provider: Truv
+  summary: "Consumer-permissioned income, employment and asset verification, plus deposit switching."
+  capabilities:
+    - Income and employment verification
+    - Asset verification
+    - Direct deposit switching
+  best_for: "Mortgage and consumer lenders."
+  website: https://truv.com/
+  docs: https://docs.truv.com/
+  coverage: US

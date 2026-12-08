@@ -1,0 +1,91 @@
+# Accounting Integrations
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: codat
+  name: Codat
+  provider: Codat
+  summary: "Business data connectivity for banks and lenders across accounting, banking and commerce platforms."
+  capabilities:
+    - Bank feeds into accounting software
+    - Bill pay and expense sync
+    - Lending data and underwriting
+    - Spend insights
+  best_for: "Commercial banks and lenders working with small business data."
+  website: https://www.codat.io/
+  docs: https://docs.codat.io/
+  coverage: US + global
+  notes:
+    - "Codat now leads with packaged products for commercial banks. Confirm with Codat whether its general-purpose Accounting API is open to new customers."
+
+- id: merge
+  name: Merge
+  provider: Merge
+  summary: "Unified API covering accounting, HR, recruiting, CRM and other software categories."
+  capabilities:
+    - Unified accounting data model
+    - HRIS and payroll data
+    - Hosted account linking
+  best_for: "B2B SaaS that needs many integrations through one API."
+  website: https://www.merge.dev/
+  docs: https://docs.merge.dev/
+  pricing: https://www.merge.dev/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: netsuite
+  name: NetSuite
+  provider: Oracle
+  owner: Oracle
+  summary: "Oracle NetSuite ERP, with REST and SOAP web services for reading and writing financial records."
+  capabilities:
+    - REST and SOAP web services
+    - Financial records and transactions
+    - Custom records and scripts
+  best_for: "Integrations with mid-market and enterprise finance teams."
+  website: https://www.netsuite.com/
+  docs: https://www.netsuite.com/
+  coverage: US + global
+
+- id: quickbooks-online
+  name: QuickBooks Online API
+  provider: Intuit
+  owner: Intuit
+  summary: "Read and write accounting data in QuickBooks Online, the most common small business ledger in the US."
+  capabilities:
+    - Invoices, bills and payments
+    - Customers, vendors and accounts
+    - Reports
+    - Webhooks
+  best_for: "Products serving US small businesses."
+  website: https://quickbooks.intuit.com/
+  docs: https://developer.intuit.com/app/developer/qbo/docs/get-started
+  sandbox: self-serve
+  coverage: US + global
+
+- id: rutter
+  name: Rutter
+  provider: Rutter
+  summary: "Unified API for commerce, accounting and payments platforms."
+  capabilities:
+    - Commerce platform data
+    - Accounting read and write
+    - Payment processor data
+  best_for: "Lenders and fintechs serving online merchants."
+  website: https://www.rutter.com/
+  docs: https://docs.rutter.com/
+  coverage: US + global
+
+- id: xero
+  name: Xero API
+  provider: Xero
+  summary: "Read and write accounting data in Xero."
+  capabilities:
+    - Invoices, bills and payments
+    - Bank transactions
+    - Contacts and accounts
+    - Reports
+  best_for: "Products serving small businesses that use Xero."
+  website: https://www.xero.com/
+  docs: https://developer.xero.com/
+  sandbox: self-serve
+  coverage: US + global

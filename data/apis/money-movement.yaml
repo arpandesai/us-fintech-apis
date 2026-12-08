@@ -1,0 +1,108 @@
+# Money Movement
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: checkbook
+  name: Checkbook
+  provider: Checkbook
+  summary: "Payout API for sending digital checks, ACH and instant payments in place of paper checks."
+  capabilities:
+    - Digital checks delivered by email
+    - ACH payouts
+    - Instant payouts
+  best_for: "Businesses replacing paper check disbursements."
+  website: https://checkbook.io/
+  docs: https://checkbook.io/
+  coverage: US
+
+- id: dwolla
+  name: Dwolla
+  provider: Dwolla
+  summary: "Account-to-account payments platform for ACH, Same Day ACH and instant transfers."
+  capabilities:
+    - ACH and Same Day ACH transfers
+    - Instant payments over real-time rails
+    - Customer onboarding with identity checks
+    - Mass payouts
+  best_for: "Apps moving money between bank accounts at scale."
+  website: https://www.dwolla.com/
+  docs: https://developers.dwolla.com/
+  pricing: https://www.dwolla.com/pricing
+  sandbox: self-serve
+  coverage: US
+  notes:
+    - "Works with Plaid processor tokens, so you can fund transfers without storing account numbers."
+
+- id: increase
+  name: Increase
+  provider: Increase
+  summary: "Banking API with direct access to accounts, ACH, wires, checks, real-time payments and cards."
+  capabilities:
+    - Accounts and account numbers
+    - ACH, wire and check payments
+    - RTP and FedNow
+    - Card issuing
+  best_for: "Engineering teams that want low-level control over bank payments."
+  website: https://increase.com/
+  docs: https://increase.com/documentation
+  sandbox: self-serve
+  coverage: US
+
+- id: modern-treasury
+  name: Modern Treasury
+  provider: Modern Treasury
+  summary: "Payment operations platform that connects to your own banks to send payments, reconcile and keep a ledger."
+  capabilities:
+    - ACH, wire, RTP and check payments through your banks
+    - Automated reconciliation
+    - Ledgers
+    - Counterparty account verification
+  best_for: "Companies running payments through their own bank accounts."
+  website: https://www.moderntreasury.com/
+  docs: https://docs.moderntreasury.com/
+  coverage: US
+
+- id: moov
+  name: Moov
+  provider: Moov Financial
+  summary: "Money movement platform to accept, store, send and spend money with one API."
+  capabilities:
+    - Card and ACH acceptance
+    - Instant payouts
+    - Wallets
+    - Account onboarding with KYC and KYB
+  best_for: "Platforms that want acceptance and payouts in one API."
+  website: https://moov.io/
+  docs: https://docs.moov.io/
+  sandbox: self-serve
+  coverage: US
+
+- id: plaid-transfer
+  name: Plaid Transfer
+  provider: Plaid Inc.
+  summary: "Plaid's own payments product for ACH and instant transfers, built on top of Plaid account linking."
+  capabilities:
+    - ACH debits and credits
+    - Same Day ACH
+    - Instant payouts
+    - Built-in return risk checks
+  best_for: "Teams already using Plaid to link accounts."
+  website: https://plaid.com/
+  docs: https://plaid.com/docs/transfer/
+  sandbox: self-serve
+  coverage: US
+
+- id: straddle
+  name: Straddle
+  provider: Straddle
+  summary: "Pay-by-bank platform that combines identity checks, bank linking and ACH payments in one API."
+  capabilities:
+    - Customer identity verification
+    - Bank account linking
+    - ACH charges and payouts
+    - Balance checks and transaction monitoring
+  best_for: "Businesses that want bank payments without stitching together identity, data and ACH vendors."
+  website: https://straddle.com/
+  docs: https://straddle.com/
+  coverage: US
+  notes:
+    - "Integrates with Plaid through processor tokens."

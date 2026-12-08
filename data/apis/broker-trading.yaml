@@ -1,0 +1,173 @@
+# Broker Trading APIs
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: interactive-brokers
+  name: Interactive Brokers API
+  provider: Interactive Brokers
+  summary: "Web API (REST and WebSocket), TWS socket API and FIX for trading and managing IBKR accounts across 175 markets in 40 countries."
+  capabilities:
+    - "Web API: REST with OAuth 2.0, plus WebSocket streaming"
+    - Account Management API for advisors and introducing brokers
+    - TWS API libraries for Python, Java, C++ and C#
+    - FIX connectivity for institutional order flow
+    - Flex Web Service for automated statements and reports
+    - Stocks, options, futures, currencies, bonds and funds
+  best_for: "Algorithmic traders, advisors and fintechs that need global, multi-asset access."
+  website: https://www.interactivebrokers.com/en/trading/ib-api.php
+  docs: https://www.interactivebrokers.com/campus/ibkr-api-page/getting-started/
+  coverage: US + global
+  notes:
+    - "The TWS API connects through a running Trader Workstation or IB Gateway session."
+    - "The Web API also covers account opening, funding and reporting for advisors and brokers, not just trading."
+    - "Through SnapTrade, IBKR connections are read-only."
+    - "A free paper trading account lets you test orders against simulated fills before going live."
+
+- id: schwab-trader-api
+  name: Charles Schwab Trader API
+  provider: Charles Schwab
+  summary: "Schwab's APIs for trading and market data on Schwab accounts, which replaced the TD Ameritrade API."
+  capabilities:
+    - Order placement
+    - Accounts, balances and positions
+    - Quotes, price history and option chains
+    - Individual and commercial (third-party app) access
+  best_for: "Tools built for Schwab account holders."
+  website: https://developer.schwab.com/
+  docs: https://developer.schwab.com/
+  coverage: US
+  notes:
+    - "Third-party apps apply for commercial Trader API access on the Schwab developer portal."
+
+- id: etrade
+  name: E*TRADE API
+  provider: E*TRADE from Morgan Stanley
+  owner: Morgan Stanley
+  summary: "REST API for E*TRADE customers and the apps they authorize to read accounts, get market data and place orders."
+  capabilities:
+    - Account balances, positions and transactions
+    - Quotes and option chains
+    - Order preview, placement and cancellation
+    - Sandbox environment
+  best_for: "Tools built for E*TRADE account holders."
+  website: https://us.etrade.com/
+  docs: https://developer.etrade.com/getting-started
+  coverage: US
+  notes:
+    - "Authorization uses OAuth 1.0a, not OAuth 2.0."
+
+- id: public-api
+  name: Public API
+  provider: Public.com
+  summary: "Trading API for Public.com accounts covering stocks, ETFs, options with multi-leg orders, and crypto."
+  capabilities:
+    - Stock, ETF and options orders, including multi-leg
+    - Crypto trading
+    - Real-time quotes, balances and portfolio data
+    - Python SDK, command-line tool and MCP server
+  best_for: "Traders automating strategies, and partners embedding Public."
+  website: https://public.com/api
+  docs: https://public.com/api/docs
+  coverage: US
+  notes:
+    - "Public says the API is free to use, with no per-call fees."
+    - "The Individual API is for personal, non-commercial use; businesses integrate through Public's partner program."
+
+- id: robinhood-crypto
+  name: Robinhood Crypto Trading API
+  provider: Robinhood
+  summary: "Official API for US Robinhood Crypto customers to read market data and account details and place crypto orders."
+  capabilities:
+    - Best bid, ask and estimated execution prices
+    - Holdings and buying power
+    - Place and cancel crypto orders
+    - Fee-tier order placement on v2
+  best_for: "Automating crypto trading on a Robinhood account."
+  website: https://robinhood.com/us/en/support/articles/crypto-api/
+  docs: https://docs.robinhood.com/crypto/trading/
+  coverage: US
+  notes:
+    - "Covers crypto only; stock and options trading are not part of this API."
+    - "Requests are signed with an Ed25519 key that you register in your Robinhood account."
+
+- id: snaptrade
+  name: SnapTrade
+  provider: SnapTrade
+  summary: "Unified brokerage API that lets users connect accounts at many retail brokers for holdings data and, where supported, trading."
+  capabilities:
+    - Holdings, balances and transactions across brokers
+    - Trading at brokers that allow it
+    - Hosted connection portal that handles broker sign-in
+    - Normalized data model across brokers
+  best_for: "Portfolio and investing apps that need many brokers through one integration."
+  website: https://snaptrade.com/
+  docs: https://docs.snaptrade.com/
+  coverage: US + global
+  notes:
+    - "Trading support varies by broker; for example, Schwab and E*TRADE allow trading while Interactive Brokers is read-only."
+    - "For Schwab, you apply for your own Schwab API credentials and share them with SnapTrade."
+
+- id: tastytrade
+  name: tastytrade Open API
+  provider: tastytrade
+  summary: "REST API for trading stocks, options and futures on tastytrade accounts, with streaming market and account data."
+  capabilities:
+    - Orders, including multi-leg options
+    - Accounts, balances and positions
+    - Streaming market data through DXLink
+    - Streaming account updates
+    - Sandbox environment
+  best_for: "Options-focused trading tools."
+  website: https://tastytrade.com/api/
+  docs: https://developer.tastytrade.com/docs/
+  sandbox: self-serve
+  coverage: US
+  notes:
+    - "Apps authenticate with an OAuth client registered with tastytrade."
+    - "The sandbox resets every 24 hours and serves 15-minute delayed quotes."
+
+- id: tradestation
+  name: TradeStation API
+  provider: TradeStation
+  summary: "REST API for trading equities, options and futures on TradeStation, with HTTP streaming for quotes, orders and positions."
+  capabilities:
+    - Equities, options and futures with one API key
+    - Streaming quotes, orders and positions
+    - Simulated trading environment
+    - FIX connectivity for institutions
+  best_for: "Trading platforms and algorithmic traders."
+  website: https://developer.tradestation.com/
+  docs: https://api.tradestation.com/docs/
+  coverage: US
+  notes:
+    - "Fintechs request access through TradeStation's developer business team; individual clients can use the API for their own trading."
+    - "API v3 is current; v2 endpoints are still available."
+
+- id: tradier
+  name: Tradier
+  provider: Tradier
+  summary: "Brokerage API for equities and options trading."
+  capabilities:
+    - Equities and options trading
+    - Market data
+    - Account management
+  best_for: "Trading platforms and options tools."
+  website: https://tradier.com/
+  docs: https://docs.tradier.com/
+  sandbox: self-serve
+  coverage: US
+
+- id: webull-openapi
+  name: Webull OpenAPI
+  provider: Webull
+  summary: "Trading, market data and broker APIs from Webull covering stocks, options, futures, crypto and event contracts."
+  capabilities:
+    - Trading API across stocks, options, futures, crypto and event contracts
+    - Market Data API over HTTP, with MQTT streaming
+    - Broker API for onboarding, accounts and funding
+    - Official Python and Java SDKs
+  best_for: "Quant traders and platforms building on Webull."
+  website: https://www.webull.com/open-api
+  docs: https://developer.webull.com/apis/docs
+  coverage: US + global
+  notes:
+    - "Individuals apply for API access from the OpenAPI Management section after opening a Webull US account."

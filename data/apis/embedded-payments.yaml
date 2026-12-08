@@ -1,0 +1,88 @@
+# Embedded Payments for Platforms
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: adyen-for-platforms
+  name: Adyen for Platforms
+  provider: Adyen
+  summary: "Adyen's embedded payments product for platforms that onboard sub-merchants and pay them out."
+  capabilities:
+    - Sub-merchant onboarding and verification
+    - Split payments
+    - Payouts to sub-merchants
+  best_for: "Large platforms with sub-merchants in several countries."
+  website: https://www.adyen.com/
+  docs: https://docs.adyen.com/platforms
+  sandbox: self-serve
+  coverage: US + global
+
+- id: finix
+  name: Finix
+  provider: Finix
+  summary: "Payments infrastructure that lets software companies offer payments, from a referral setup up to becoming their own PayFac."
+  capabilities:
+    - Merchant onboarding and underwriting
+    - Card and ACH processing
+    - Payouts
+    - Dispute management
+  best_for: "Vertical SaaS that wants to own its payments economics."
+  website: https://finix.com/
+  docs: https://docs.finix.com/
+
+- id: payrix
+  name: Payrix
+  provider: Payrix
+  summary: "Embedded payments platform for software companies, covering merchant onboarding, risk and payouts."
+  capabilities:
+    - Merchant onboarding
+    - Payment processing
+    - Risk and underwriting tools
+    - Split funding
+  best_for: "Vertical SaaS embedding payments for its customers."
+  website: https://www.payrix.com/
+  docs: https://www.payrix.com/
+  coverage: US
+
+- id: rainforest
+  name: Rainforest
+  provider: Rainforest
+  summary: "PayFac-as-a-Service for vertical software platforms, with embeddable payment components."
+  capabilities:
+    - Embeddable onboarding and payment components
+    - Card and ACH processing
+    - Merchant risk management
+    - Reporting
+  best_for: "Vertical SaaS that wants embedded payments without becoming a PayFac."
+  website: https://www.rainforestpay.com/
+  docs: https://www.rainforestpay.com/
+  coverage: US
+
+- id: stripe-connect
+  name: Stripe Connect
+  provider: Stripe
+  summary: "Lets platforms and marketplaces onboard sellers, route payments and pay out to connected accounts."
+  capabilities:
+    - Hosted or embedded seller onboarding with KYC
+    - Split payments and platform fees
+    - Payouts to sellers
+    - Embedded dashboard components
+  best_for: "Marketplaces and SaaS platforms that want to monetize payments."
+  website: https://stripe.com/connect
+  docs: https://docs.stripe.com/connect
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: tilled
+  name: Tilled
+  provider: Tilled
+  summary: "PayFac-as-a-Service that lets B2B software companies embed payments without registering as a payment facilitator."
+  capabilities:
+    - Merchant onboarding
+    - Card and ACH processing
+    - Revenue share on processing
+    - Card-present support
+  best_for: "B2B vertical SaaS companies."
+  website: https://www.tilled.com/
+  docs: https://www.tilled.com/
+  pricing: https://www.tilled.com/pricing
+  coverage: US, CA

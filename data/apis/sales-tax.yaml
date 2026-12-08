@@ -1,0 +1,72 @@
+# Sales Tax
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: anrok
+  name: Anrok
+  provider: Anrok
+  summary: "Sales tax and VAT for software companies."
+  capabilities:
+    - Tax calculation for SaaS
+    - Nexus monitoring
+    - Filing
+  best_for: "SaaS companies selling across states and countries."
+  website: https://www.anrok.com/
+  docs: https://www.anrok.com/
+  coverage: US + global
+
+- id: avalara
+  name: Avalara
+  provider: Avalara
+  summary: "Sales tax calculation, filing and exemption certificate management."
+  capabilities:
+    - Real-time tax calculation
+    - Returns filing
+    - Exemption certificate management
+  best_for: "Businesses with complex sales tax obligations."
+  website: https://www.avalara.com/
+  docs: https://developer.avalara.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: stripe-tax
+  name: Stripe Tax
+  provider: Stripe
+  summary: "Sales tax, VAT and GST calculation and collection on Stripe."
+  capabilities:
+    - Tax calculation at checkout
+    - Registration monitoring
+    - Reporting for filing
+  best_for: "Businesses already on Stripe."
+  website: https://stripe.com/tax
+  docs: https://docs.stripe.com/tax
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: taxjar
+  name: TaxJar
+  provider: Stripe
+  owner: Stripe
+  summary: "Sales tax calculation, reporting and filing for US ecommerce."
+  capabilities:
+    - Sales tax calculation
+    - Nexus insights
+    - Automated filing
+  best_for: "US online sellers."
+  website: https://www.taxjar.com/
+  docs: https://developers.taxjar.com/api/reference/
+  pricing: https://www.taxjar.com/pricing
+  coverage: US
+
+- id: vertex
+  name: Vertex
+  provider: Vertex
+  summary: "Enterprise indirect tax calculation and compliance."
+  capabilities:
+    - Indirect tax calculation
+    - Returns and compliance
+    - ERP connectors
+  best_for: "Large enterprises."
+  website: https://www.vertexinc.com/
+  docs: https://www.vertexinc.com/
+  coverage: US + global

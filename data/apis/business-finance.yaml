@@ -1,0 +1,42 @@
+# Business Finance Platforms
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: brex
+  name: Brex API
+  provider: Brex
+  summary: "APIs for Brex customers covering cards, expenses, payments and accounting data."
+  capabilities:
+    - Cards and spend limits
+    - Expenses and receipts
+    - Payments
+  best_for: "Companies on Brex automating finance workflows."
+  website: https://www.brex.com/
+  docs: https://developer.brex.com/
+  coverage: US + global
+
+- id: mercury
+  name: Mercury API
+  provider: Mercury
+  summary: "API access to Mercury business bank accounts for payments, transactions and statements."
+  capabilities:
+    - Send payments
+    - Read transactions and balances
+    - Manage recipients
+  best_for: "Startups on Mercury automating banking tasks."
+  website: https://mercury.com/
+  docs: https://docs.mercury.com/
+  coverage: US
+
+- id: ramp
+  name: Ramp API
+  provider: Ramp
+  summary: "APIs for Ramp corporate cards, expenses, bills and accounting sync."
+  capabilities:
+    - Cards and spend limits
+    - Transactions and receipts
+    - Bills
+    - Accounting sync
+  best_for: "Companies on Ramp building custom finance automation."
+  website: https://ramp.com/
+  docs: https://docs.ramp.com/
+  coverage: US

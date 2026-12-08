@@ -1,0 +1,135 @@
+# Bank Data Aggregation
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: akoya
+  name: Akoya
+  provider: Akoya LLC
+  summary: "Data access network owned by banks and Fidelity that delivers account data over direct, token-based API connections instead of credential sharing."
+  capabilities:
+    - Account details and balances
+    - Transaction history
+    - Investment account data
+    - Token-based access with no screen scraping
+  best_for: "Apps that want API-only data access to large US institutions."
+  website: https://akoya.com/
+  docs: https://docs.akoya.com/
+  coverage: US
+
+- id: mastercard-open-finance
+  name: Mastercard Open Finance
+  provider: Mastercard
+  formerly: Finicity
+  summary: "Mastercard's US open finance APIs, built on Finicity, for account data, verification reports and payment enablement."
+  capabilities:
+    - Account and transaction aggregation
+    - Verification reports for assets, income and employment
+    - Account owner and ACH account details
+    - Deposit and bill payment switching
+  best_for: "Lenders and mortgage platforms that need consumer-permissioned verification reports."
+  website: https://www.finicity.com/
+  docs: https://developer.mastercard.com/open-finance-us/documentation/
+  sandbox: self-serve
+  coverage: US
+  notes:
+    - "Mastercard's US open finance products are provided by Finicity, a Mastercard company."
+
+- id: mx
+  name: MX
+  provider: MX Technologies
+  summary: "Aggregates account data from US financial institutions and returns it cleaned and categorized, with insights built in."
+  capabilities:
+    - Account aggregation
+    - Instant account verification
+    - Transaction categorization and enrichment
+    - Balance and identity data
+  best_for: "Banks, credit unions and fintechs that want categorized, ready-to-use data."
+  website: https://www.mx.com/
+  docs: https://docs.mx.com/
+  sandbox: self-serve
+  coverage: US
+
+- id: plaid
+  name: Plaid
+  provider: Plaid Inc.
+  summary: "Connects apps to users' bank accounts to verify account details, check balances, confirm ownership and pull transactions."
+  capabilities:
+    - Account and routing number verification (Auth)
+    - Real-time balance checks
+    - Transaction history with incremental sync
+    - Account holder identity (name, address, contact details)
+    - Investment and liability account data
+  best_for: "Apps that need broad US bank coverage and a polished consumer linking flow."
+  website: https://plaid.com/
+  docs: https://plaid.com/docs/
+  pricing: https://plaid.com/pricing/
+  sandbox: self-serve
+  coverage: US + global
+  notes:
+    - "When an Item returns ITEM_LOGIN_REQUIRED, send the user back through Link in update mode instead of creating a new Item."
+    - "Use /transactions/sync for incremental transaction updates; it replaces polling the older /transactions/get endpoint."
+    - "Many large banks connect through OAuth, which needs a redirect URI registered in the Plaid Dashboard."
+    - "Processor tokens let you share a linked account with payment partners such as Dwolla or Straddle without handling account numbers."
+
+- id: quiltt
+  name: Quiltt
+  provider: Quiltt
+  summary: "Unified layer over several data aggregators, so one integration can connect accounts through more than one provider."
+  capabilities:
+    - One API across Akoya, Finicity, MX and Plaid
+    - Prebuilt account connector UI
+    - Unified data model with webhooks
+  best_for: "Apps that want aggregator redundancy without building several integrations."
+  website: https://www.quiltt.io/
+  docs: https://www.quiltt.dev/
+  coverage: US
+
+- id: stripe-financial-connections
+  name: Stripe Financial Connections
+  provider: Stripe
+  summary: "Lets Stripe users link customer bank accounts to verify them, check balances, confirm ownership and pull transactions."
+  capabilities:
+    - Instant bank account verification for ACH
+    - Balance checks
+    - Account ownership data
+    - Transactions
+  best_for: "Teams already on Stripe that need bank linking for ACH payments."
+  website: https://stripe.com/financial-connections
+  docs: https://docs.stripe.com/financial-connections
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US
+
+- id: teller
+  name: Teller
+  provider: Teller
+  summary: "US bank account API that connects directly to banks and returns balances, transactions and account details in real time."
+  capabilities:
+    - Real-time balances
+    - Transactions
+    - Account and routing numbers
+    - Account holder identity
+  best_for: "Developers who want real-time, direct bank connections behind a simple API."
+  website: https://teller.io/
+  docs: https://teller.io/docs
+  sandbox: self-serve
+  coverage: US
+  notes:
+    - "Requests are authenticated with mTLS client certificates plus per-user access tokens."
+
+- id: yodlee
+  name: Yodlee
+  provider: Yodlee
+  owner: STG
+  summary: "Long-running aggregation platform covering bank, card, loan and investment accounts, with data enrichment."
+  capabilities:
+    - Account aggregation across account types
+    - Account verification
+    - Transaction data enrichment
+    - Wealth and investment data
+  best_for: "Wealth platforms and enterprises that need broad account-type coverage."
+  website: https://www.yodlee.com/
+  docs: https://developer.yodlee.com/
+  sandbox: self-serve
+  coverage: US + global
+  notes:
+    - "Envestnet sold Yodlee to private equity firm STG; the sale closed in September 2025."

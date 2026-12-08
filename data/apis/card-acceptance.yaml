@@ -1,0 +1,127 @@
+# Card Acceptance
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: adyen
+  name: Adyen
+  provider: Adyen
+  summary: "Global payments platform that combines gateway, processing and acquiring for online and in-person payments."
+  capabilities:
+    - Cards and local payment methods
+    - Unified online and point-of-sale commerce
+    - Risk management
+    - Card tokenization
+  best_for: "Enterprises selling across many countries and channels."
+  website: https://www.adyen.com/
+  docs: https://docs.adyen.com/
+  pricing: https://www.adyen.com/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: authorize-net
+  name: Authorize.net
+  provider: Visa
+  owner: Visa
+  summary: "Long-established payment gateway used by US small businesses and the software they run on."
+  capabilities:
+    - Card and eCheck processing
+    - Stored customer payment profiles
+    - Recurring billing
+    - Fraud detection rules
+  best_for: "Small business software that needs a widely supported gateway."
+  website: https://www.authorize.net/
+  docs: https://developer.authorize.net/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: braintree
+  name: Braintree
+  provider: PayPal
+  owner: PayPal
+  summary: "PayPal's developer payments platform for cards, PayPal, Venmo and digital wallets."
+  capabilities:
+    - Card processing
+    - PayPal and Venmo checkout
+    - Apple Pay and Google Pay
+    - Vault for stored payment methods
+  best_for: "Merchants that want PayPal and Venmo alongside cards."
+  website: https://www.braintreepayments.com/
+  docs: https://developer.paypal.com/braintree/docs
+  sandbox: self-serve
+  coverage: US + global
+
+- id: checkout-com
+  name: Checkout.com
+  provider: Checkout.com
+  summary: "Enterprise payment processing with global acquiring behind a single API."
+  capabilities:
+    - Cards and alternative payment methods
+    - Payouts
+    - Fraud detection
+    - Global acquiring
+  best_for: "High-volume merchants with international sales."
+  website: https://www.checkout.com/
+  docs: https://www.checkout.com/docs
+  sandbox: self-serve
+  coverage: US + global
+
+- id: clover
+  name: Clover
+  provider: Fiserv
+  owner: Fiserv
+  summary: "Fiserv's point-of-sale platform, with APIs for building apps and integrations for Clover merchants."
+  capabilities:
+    - Payments on Clover devices
+    - Orders, items and inventory
+    - Merchant app marketplace
+    - Ecommerce payments API
+  best_for: "Developers building apps for restaurants and retailers on Clover."
+  website: https://www.clover.com/
+  docs: https://docs.clover.com/
+  sandbox: self-serve
+  coverage: US
+
+- id: nmi
+  name: NMI
+  provider: NMI
+  summary: "Payment gateway and embedded payments platform sold through software providers and ISOs."
+  capabilities:
+    - Card and ACH gateway
+    - Merchant boarding
+    - Recurring billing
+    - In-person device support
+  best_for: "ISVs and ISOs that want a white-label gateway."
+  website: https://www.nmi.com/
+  docs: https://www.nmi.com/
+  coverage: US
+
+- id: square
+  name: Square
+  provider: Block
+  owner: Block
+  summary: "Payments, point-of-sale and commerce APIs for in-person and online sellers."
+  capabilities:
+    - In-person and online payments
+    - Orders, catalog and inventory
+    - Customers and loyalty
+    - Invoices
+  best_for: "Apps built for sellers who already use Square."
+  website: https://squareup.com/
+  docs: https://developer.squareup.com/docs
+  sandbox: self-serve
+  coverage: US + global
+
+- id: stripe-payments
+  name: Stripe Payments
+  provider: Stripe
+  summary: "Online and in-person payments with cards, wallets, bank debits and local methods through one API."
+  capabilities:
+    - Cards and digital wallets
+    - ACH Direct Debit
+    - Hosted checkout and embeddable payment UI
+    - In-person payments with Terminal
+  best_for: "Startups that want the fastest path to taking payments."
+  website: https://stripe.com/payments
+  docs: https://docs.stripe.com/payments
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US + global

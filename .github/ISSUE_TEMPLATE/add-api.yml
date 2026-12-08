@@ -1,0 +1,67 @@
+name: Add an API
+description: Suggest a fintech API that belongs in the directory
+title: "Add: "
+labels: ["new-api"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: API name
+      placeholder: Example API
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to official docs
+      placeholder: https://docs.example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Bank Data Aggregation
+        - Card Acceptance
+        - Embedded Payments for Platforms
+        - Money Movement
+        - Banking as a Service
+        - Card Issuing
+        - Identity Verification
+        - Fraud Prevention
+        - AML Compliance
+        - Credit Data
+        - Payroll Connectivity
+        - Liability Data
+        - Lending Infrastructure
+        - Embedded Payroll
+        - Accounting Integrations
+        - Payables
+        - Payouts
+        - Subscription Billing
+        - Sales Tax
+        - Brokerage Infrastructure
+        - Broker Trading APIs
+        - Market Data
+        - Digital Assets
+        - Business Finance Platforms
+        - Transaction Enrichment
+        - Payment Orchestration
+        - Tokenization
+        - Something else (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do, and who is it for?
+      description: A sentence or two in your own words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: provider
+    attributes:
+      label: Disclosure
+      options:
+        - label: I work for this provider

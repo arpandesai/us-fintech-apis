@@ -1,0 +1,109 @@
+# Categories in display order. Each slug must have a matching file in data/apis/<slug>.yaml.
+
+- slug: bank-data
+  name: Bank Data Aggregation
+  description: Link users' bank accounts to verify account details, check balances, confirm ownership and pull transactions.
+
+- slug: card-acceptance
+  name: Card Acceptance
+  description: Gateways and processors for accepting cards, wallets and other payment methods online and in person.
+
+- slug: embedded-payments
+  name: Embedded Payments for Platforms
+  description: Let software platforms onboard merchants and process payments on their behalf, often as PayFac-as-a-Service.
+
+- slug: money-movement
+  name: Money Movement
+  description: Move money between bank accounts over ACH, Same Day ACH, wires, RTP and FedNow.
+
+- slug: banking-as-a-service
+  name: Banking as a Service
+  description: Offer accounts, cards and payments through partner banks or developer-focused banks.
+
+- slug: card-issuing
+  name: Card Issuing
+  description: Issue and control virtual and physical debit, prepaid and credit cards.
+
+- slug: identity-verification
+  name: Identity Verification
+  description: Verify people (KYC) and businesses (KYB) during onboarding.
+
+- slug: fraud-prevention
+  name: Fraud Prevention
+  description: Score transactions, devices and users for fraud and payment return risk.
+
+- slug: aml-compliance
+  name: AML Compliance
+  description: Screen against sanctions lists, monitor transactions and manage investigations.
+
+- slug: credit-data
+  name: Credit Data
+  description: Credit reports, scores and alternative credit data for underwriting and consumer apps.
+
+- slug: payroll-connectivity
+  name: Payroll Connectivity
+  description: Read income and employment data, or switch direct deposits, through users' payroll and HR accounts.
+
+- slug: liability-data
+  name: Liability Data
+  description: Find a user's debts, read balances and payoff details, and pay lenders directly.
+
+- slug: lending-infrastructure
+  name: Lending Infrastructure
+  description: Loan management, servicing and credit card platforms for lenders.
+
+- slug: embedded-payroll
+  name: Embedded Payroll
+  description: Run payroll, taxes and filings inside your own product.
+
+- slug: accounting-integrations
+  name: Accounting Integrations
+  description: Read and write data in the accounting, ERP and commerce systems your customers use.
+
+- slug: payables
+  name: Payables
+  description: Automate bills, vendor onboarding and business payments.
+
+- slug: payouts
+  name: Payouts
+  description: Pay contractors, sellers and creators at home and across borders, including instant push-to-card.
+
+- slug: billing
+  name: Subscription Billing
+  description: Subscriptions, usage-based pricing, invoicing and revenue operations.
+
+- slug: sales-tax
+  name: Sales Tax
+  description: Calculate, collect and file sales tax and VAT.
+
+- slug: brokerage
+  name: Brokerage Infrastructure
+  description: Launch your own investing product by opening brokerage accounts for your users and trading stocks, ETFs and options under your brand.
+
+- slug: broker-trading
+  name: Broker Trading APIs
+  description: Trade and read accounts at a specific broker, for its own customers or the apps they authorize, plus unified access across brokers.
+
+- slug: market-data
+  name: Market Data
+  description: Real-time and historical prices, fundamentals and reference data.
+
+- slug: digital-assets
+  name: Digital Assets
+  description: Crypto trading, custody, wallets and stablecoin payments.
+
+- slug: business-finance
+  name: Business Finance Platforms
+  description: APIs that business banking and spend management platforms offer their own customers.
+
+- slug: transaction-enrichment
+  name: Transaction Enrichment
+  description: Clean, categorize and identify merchants in raw transaction data.
+
+- slug: payment-orchestration
+  name: Payment Orchestration
+  description: Route payments across multiple processors through one integration.
+
+- slug: tokenization
+  name: Tokenization
+  description: Vault sensitive card and personal data so it never touches your servers.

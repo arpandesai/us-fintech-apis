@@ -1,0 +1,43 @@
+# Transaction Enrichment
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: heron-data
+  name: Heron Data
+  provider: Heron Data
+  summary: "Transaction and document data processing for small business lenders."
+  capabilities:
+    - Bank statement parsing
+    - Transaction categorization
+    - Underwriting metrics
+  best_for: "Small business lenders and brokers."
+  website: https://www.herondata.io/
+  docs: https://www.herondata.io/
+  coverage: US + global
+
+- id: ntropy
+  name: Ntropy
+  provider: Ntropy
+  summary: "LLM-powered transaction categorization and enrichment, plus bank statement parsing."
+  capabilities:
+    - Merchant identification
+    - Categorization
+    - Recurring payment detection
+    - Bank statement extraction
+  best_for: "Fintechs cleaning consumer or business transactions."
+  website: https://www.ntropy.com/
+  docs: https://docs.ntropy.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: spade
+  name: Spade
+  provider: Spade
+  summary: "Merchant and transaction enrichment for card issuers and fintechs."
+  capabilities:
+    - Merchant identification
+    - Categorization
+    - Location data
+  best_for: "Card issuers enriching authorizations in real time."
+  website: https://spade.com/
+  docs: https://spade.com/
+  coverage: US

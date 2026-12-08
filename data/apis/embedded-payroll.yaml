@@ -1,0 +1,43 @@
+# Embedded Payroll
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: check
+  name: Check
+  provider: Check Technologies
+  summary: "Payroll-as-a-service API for embedding payroll in vertical SaaS, HR and time-tracking platforms."
+  capabilities:
+    - Payroll runs
+    - Tax calculation, remittance and filing
+    - Money movement to employees
+    - Embeddable onboarding components
+  best_for: "Platforms that want to offer full-service payroll."
+  website: https://www.checkhq.com/
+  docs: https://docs.checkhq.com/
+  coverage: US
+
+- id: gusto-embedded
+  name: Gusto Embedded Payroll
+  provider: Gusto
+  summary: "Gusto's payroll engine offered as an API for platforms."
+  capabilities:
+    - Payroll runs
+    - Tax filings
+    - Employee onboarding
+    - Prebuilt UI flows
+  best_for: "Platforms that want a well-known payroll engine behind their brand."
+  website: https://gusto.com/
+  docs: https://docs.gusto.com/
+  coverage: US
+
+- id: zeal
+  name: Zeal
+  provider: Zeal
+  summary: "Embedded payroll API for W-2 employees and 1099 contractors."
+  capabilities:
+    - W-2 and 1099 payroll
+    - Tax filing
+    - Worker onboarding
+  best_for: "Workforce platforms paying hourly and gig workers."
+  website: https://www.zeal.com/
+  docs: https://www.zeal.com/
+  coverage: US

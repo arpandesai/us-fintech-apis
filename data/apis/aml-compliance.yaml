@@ -1,0 +1,44 @@
+# AML Compliance
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: complyadvantage
+  name: ComplyAdvantage
+  provider: ComplyAdvantage
+  summary: "Sanctions, PEP and adverse media screening, plus transaction monitoring."
+  capabilities:
+    - Sanctions and PEP screening
+    - Adverse media checks
+    - Transaction monitoring
+    - Ongoing monitoring
+  best_for: "Fintechs that need screening and monitoring from one vendor."
+  website: https://complyadvantage.com/
+  docs: https://complyadvantage.com/
+  coverage: US + global
+
+- id: hummingbird
+  name: Hummingbird
+  provider: Hummingbird
+  summary: "Case management and investigations platform for AML and fraud teams, including regulatory filings."
+  capabilities:
+    - Investigation case management
+    - SAR preparation and filing
+    - Data integrations for investigators
+  best_for: "Compliance teams running investigations."
+  website: https://www.hummingbird.co/
+  docs: https://www.hummingbird.co/
+  coverage: US
+
+- id: unit21
+  name: Unit21
+  provider: Unit21
+  summary: "Fraud and AML monitoring with rules, case management and SAR filing."
+  capabilities:
+    - Transaction monitoring rules
+    - Case management
+    - SAR filing
+  best_for: "Risk teams that want to write and tune their own rules."
+  website: https://www.unit21.ai/
+  docs: https://www.unit21.ai/
+  coverage: US
+  notes:
+    - "Developer documentation requires a Unit21 login."

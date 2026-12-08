@@ -1,0 +1,30 @@
+# Liability Data
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: method
+  name: Method
+  provider: Method Financial
+  summary: "Debt data and payments API that finds a user's liabilities, reads balances and pays lenders."
+  capabilities:
+    - Liability discovery from identity data
+    - Balances and payoff details
+    - Payments to lenders
+  best_for: "Debt payoff, refinancing and personal finance apps."
+  website: https://methodfi.com/
+  docs: https://docs.methodfi.com/
+  coverage: US
+
+- id: spinwheel
+  name: Spinwheel
+  provider: Spinwheel
+  summary: "Debt API for credit cards and student, auto, home and personal loans, with real-time balances and payments."
+  capabilities:
+    - Connect with a phone number and date of birth
+    - Credit bureau-backed debt profiles
+    - Real-time balances and payoff quotes
+    - Debt payments and balance transfers
+  best_for: "Refinancing, debt management and lending apps."
+  website: https://spinwheel.io/
+  docs: https://docs.spinwheel.io/
+  sandbox: on-request
+  coverage: US

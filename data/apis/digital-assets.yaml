@@ -1,0 +1,114 @@
+# Digital Assets
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: anchorage-digital
+  name: Anchorage Digital
+  provider: Anchorage Digital
+  summary: "Federally chartered crypto bank offering custody, trading and stablecoin infrastructure."
+  capabilities:
+    - Institutional custody
+    - Trading
+    - Stablecoin services
+  best_for: "Institutions that need a regulated custodian."
+  website: https://www.anchorage.com/
+  docs: https://www.anchorage.com/
+  coverage: US
+
+- id: bitgo
+  name: BitGo
+  provider: BitGo
+  summary: "Custody and wallet infrastructure for digital assets."
+  capabilities:
+    - Multi-signature wallets
+    - Qualified custody
+    - Trading and settlement
+  best_for: "Exchanges and platforms holding customer crypto."
+  website: https://www.bitgo.com/
+  docs: https://developers.bitgo.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: bridge
+  name: Bridge
+  provider: Stripe
+  owner: Stripe
+  summary: "Stablecoin orchestration and issuance APIs, owned by Stripe."
+  capabilities:
+    - Stablecoin to fiat conversion
+    - Stablecoin issuance
+    - Wallets and virtual accounts
+  best_for: "Companies moving money with stablecoins."
+  website: https://www.bridge.xyz/
+  docs: https://apidocs.bridge.xyz/
+  coverage: US + global
+
+- id: circle
+  name: Circle
+  provider: Circle
+  summary: "USDC issuer with APIs for stablecoin payments, wallets and cross-chain transfers."
+  capabilities:
+    - USDC minting and redemption
+    - Programmable wallets
+    - Cross-chain transfers
+  best_for: "Apps building on USDC."
+  website: https://www.circle.com/
+  docs: https://developers.circle.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: coinbase-developer-platform
+  name: Coinbase Developer Platform
+  provider: Coinbase
+  summary: "Wallet, onchain payments, trading and onramp APIs from Coinbase."
+  capabilities:
+    - Embedded wallets
+    - Onramp and offramp
+    - Onchain payments
+    - Trading
+  best_for: "Apps adding crypto features quickly."
+  website: https://www.coinbase.com/developer-platform
+  docs: https://docs.cdp.coinbase.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: fireblocks
+  name: Fireblocks
+  provider: Fireblocks
+  summary: "Platform for digital asset custody, transfers and tokenization."
+  capabilities:
+    - MPC wallets
+    - Asset transfers
+    - Tokenization
+  best_for: "Financial institutions handling digital assets."
+  website: https://www.fireblocks.com/
+  docs: https://developers.fireblocks.com/
+  coverage: US + global
+
+- id: paxos
+  name: Paxos
+  provider: Paxos
+  summary: "Regulated blockchain infrastructure for stablecoins, crypto brokerage and tokenization."
+  capabilities:
+    - Crypto brokerage
+    - Stablecoin issuance
+    - Tokenization
+  best_for: "Fintechs and banks offering crypto to customers."
+  website: https://www.paxos.com/
+  docs: https://docs.paxos.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: zero-hash
+  name: Zero Hash
+  provider: Zero Hash
+  summary: "Embedded crypto, stablecoin and tokenization infrastructure for fintechs and banks."
+  capabilities:
+    - Crypto buying and selling
+    - Stablecoin payments
+    - Custody and settlement
+  best_for: "Fintechs adding crypto under someone else's licenses."
+  website: https://zerohash.com/
+  docs: https://docs.zerohash.com/
+  coverage: US + global
+  notes:
+    - "Stayed independent after acquisition talks with Mastercard ended in January 2026."

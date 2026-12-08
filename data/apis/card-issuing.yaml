@@ -1,0 +1,78 @@
+# Card Issuing
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: galileo
+  name: Galileo
+  provider: SoFi
+  owner: SoFi
+  summary: "Card processing and digital banking platform owned by SoFi and used by many neobanks."
+  capabilities:
+    - Debit, prepaid and credit processing
+    - Account management
+    - Real-time authorization controls
+    - Program management
+  best_for: "Large card programs that need a proven processor."
+  website: https://www.galileo-ft.com/
+  docs: https://docs.tech.sofi.com/pro/docs/introduction
+  coverage: US + global
+  notes:
+    - "Galileo's developer documentation is now hosted on SoFi's technology platform site."
+
+- id: highnote
+  name: Highnote
+  provider: Highnote
+  summary: "Unified platform for card issuing, merchant acquiring, credit, ledger and money movement."
+  capabilities:
+    - Debit, prepaid and credit card issuing
+    - Merchant acquiring
+    - Built-in general ledger
+    - Instant payments
+  best_for: "Companies that want issuing and acquiring on one ledger."
+  website: https://highnote.com/
+  docs: https://highnote.com/
+  coverage: US
+
+- id: lithic
+  name: Lithic
+  provider: Lithic
+  summary: "Card issuing platform for virtual and physical cards, built for developers."
+  capabilities:
+    - Virtual and physical cards
+    - Authorization rules and spend controls
+    - Real-time authorization stream
+    - Program management
+  best_for: "Startups that want to launch a card program quickly."
+  website: https://www.lithic.com/
+  docs: https://docs.lithic.com/
+  sandbox: self-serve
+  coverage: US
+
+- id: marqeta
+  name: Marqeta
+  provider: Marqeta
+  summary: "Card issuing platform for creating and controlling debit, prepaid and credit card programs."
+  capabilities:
+    - Virtual, physical and tokenized cards
+    - Just-in-time funding
+    - Real-time spend controls
+    - Program management services
+  best_for: "Companies launching card programs at scale."
+  website: https://www.marqeta.com/
+  docs: https://www.marqeta.com/docs
+  sandbox: self-serve
+  coverage: US + global
+
+- id: stripe-issuing
+  name: Stripe Issuing
+  provider: Stripe
+  summary: "Create, manage and authorize virtual and physical cards on Stripe."
+  capabilities:
+    - Virtual and physical cards
+    - Real-time authorization webhooks
+    - Spend controls
+  best_for: "Platforms on Stripe adding cards for their users."
+  website: https://stripe.com/issuing
+  docs: https://docs.stripe.com/issuing
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US + global

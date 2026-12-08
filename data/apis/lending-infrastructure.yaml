@@ -1,0 +1,59 @@
+# Lending Infrastructure
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: canopy-servicing
+  name: Canopy Servicing
+  provider: Canopy
+  summary: "Loan management and servicing platform for credit cards, lines of credit and installment loans."
+  capabilities:
+    - Loan and line servicing
+    - Configurable products
+    - Payments and statements
+  best_for: "Lenders launching new credit products."
+  website: https://www.canopyservicing.com/
+  docs: https://www.canopyservicing.com/
+  coverage: US
+
+- id: loanpro
+  name: LoanPro
+  provider: LoanPro
+  summary: "API-first loan and credit card management platform."
+  capabilities:
+    - Loan servicing and management
+    - Credit card platform
+    - Payment processing
+    - Configurable products
+  best_for: "Lenders and card programs that want a modern core."
+  website: https://www.loanpro.io/
+  docs: https://www.loanpro.io/
+  coverage: US
+
+- id: mambu
+  name: Mambu
+  provider: Mambu
+  summary: "Cloud banking and lending core with API access."
+  capabilities:
+    - Loan and deposit products
+    - Configurable product engine
+    - Event streaming
+  best_for: "Lenders and banks replacing a legacy core."
+  website: https://mambu.com/
+  docs: https://mambu.com/
+  coverage: US + global
+
+- id: peach-finance
+  name: Peach Finance
+  provider: SoFi
+  owner: SoFi
+  summary: "API-first loan management and servicing platform."
+  capabilities:
+    - Loan management system
+    - Borrower portal
+    - Payment processing
+    - Compliance monitoring
+  best_for: "Consumer lenders launching or migrating programs."
+  website: https://www.peachfinance.com/
+  docs: https://www.peachfinance.com/
+  coverage: US
+  notes:
+    - "SoFi acquired Peach Finance in 2026 and added it to the technology platform that includes Galileo."

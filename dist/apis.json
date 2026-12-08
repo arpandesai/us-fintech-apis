@@ -1,0 +1,3213 @@
+{
+  "name": "US Fintech APIs",
+  "description": "A vendor-neutral directory of the APIs you build US fintech products on: bank data, payments, cards, identity, credit, payroll, brokerage and more.",
+  "reviewed": "2026-12",
+  "count": 154,
+  "license": "CC-BY-4.0",
+  "categories": [
+    {
+      "slug": "bank-data",
+      "name": "Bank Data Aggregation",
+      "description": "Link users' bank accounts to verify account details, check balances, confirm ownership and pull transactions.",
+      "count": 8
+    },
+    {
+      "slug": "card-acceptance",
+      "name": "Card Acceptance",
+      "description": "Gateways and processors for accepting cards, wallets and other payment methods online and in person.",
+      "count": 8
+    },
+    {
+      "slug": "embedded-payments",
+      "name": "Embedded Payments for Platforms",
+      "description": "Let software platforms onboard merchants and process payments on their behalf, often as PayFac-as-a-Service.",
+      "count": 6
+    },
+    {
+      "slug": "money-movement",
+      "name": "Money Movement",
+      "description": "Move money between bank accounts over ACH, Same Day ACH, wires, RTP and FedNow.",
+      "count": 7
+    },
+    {
+      "slug": "banking-as-a-service",
+      "name": "Banking as a Service",
+      "description": "Offer accounts, cards and payments through partner banks or developer-focused banks.",
+      "count": 5
+    },
+    {
+      "slug": "card-issuing",
+      "name": "Card Issuing",
+      "description": "Issue and control virtual and physical debit, prepaid and credit cards.",
+      "count": 5
+    },
+    {
+      "slug": "identity-verification",
+      "name": "Identity Verification",
+      "description": "Verify people (KYC) and businesses (KYB) during onboarding.",
+      "count": 11
+    },
+    {
+      "slug": "fraud-prevention",
+      "name": "Fraud Prevention",
+      "description": "Score transactions, devices and users for fraud and payment return risk.",
+      "count": 7
+    },
+    {
+      "slug": "aml-compliance",
+      "name": "AML Compliance",
+      "description": "Screen against sanctions lists, monitor transactions and manage investigations.",
+      "count": 3
+    },
+    {
+      "slug": "credit-data",
+      "name": "Credit Data",
+      "description": "Credit reports, scores and alternative credit data for underwriting and consumer apps.",
+      "count": 7
+    },
+    {
+      "slug": "payroll-connectivity",
+      "name": "Payroll Connectivity",
+      "description": "Read income and employment data, or switch direct deposits, through users' payroll and HR accounts.",
+      "count": 7
+    },
+    {
+      "slug": "liability-data",
+      "name": "Liability Data",
+      "description": "Find a user's debts, read balances and payoff details, and pay lenders directly.",
+      "count": 2
+    },
+    {
+      "slug": "lending-infrastructure",
+      "name": "Lending Infrastructure",
+      "description": "Loan management, servicing and credit card platforms for lenders.",
+      "count": 4
+    },
+    {
+      "slug": "embedded-payroll",
+      "name": "Embedded Payroll",
+      "description": "Run payroll, taxes and filings inside your own product.",
+      "count": 3
+    },
+    {
+      "slug": "accounting-integrations",
+      "name": "Accounting Integrations",
+      "description": "Read and write data in the accounting, ERP and commerce systems your customers use.",
+      "count": 6
+    },
+    {
+      "slug": "payables",
+      "name": "Payables",
+      "description": "Automate bills, vendor onboarding and business payments.",
+      "count": 3
+    },
+    {
+      "slug": "payouts",
+      "name": "Payouts",
+      "description": "Pay contractors, sellers and creators at home and across borders, including instant push-to-card.",
+      "count": 6
+    },
+    {
+      "slug": "billing",
+      "name": "Subscription Billing",
+      "description": "Subscriptions, usage-based pricing, invoicing and revenue operations.",
+      "count": 8
+    },
+    {
+      "slug": "sales-tax",
+      "name": "Sales Tax",
+      "description": "Calculate, collect and file sales tax and VAT.",
+      "count": 5
+    },
+    {
+      "slug": "brokerage",
+      "name": "Brokerage Infrastructure",
+      "description": "Launch your own investing product by opening brokerage accounts for your users and trading stocks, ETFs and options under your brand.",
+      "count": 3
+    },
+    {
+      "slug": "broker-trading",
+      "name": "Broker Trading APIs",
+      "description": "Trade and read accounts at a specific broker, for its own customers or the apps they authorize, plus unified access across brokers.",
+      "count": 10
+    },
+    {
+      "slug": "market-data",
+      "name": "Market Data",
+      "description": "Real-time and historical prices, fundamentals and reference data.",
+      "count": 9
+    },
+    {
+      "slug": "digital-assets",
+      "name": "Digital Assets",
+      "description": "Crypto trading, custody, wallets and stablecoin payments.",
+      "count": 8
+    },
+    {
+      "slug": "business-finance",
+      "name": "Business Finance Platforms",
+      "description": "APIs that business banking and spend management platforms offer their own customers.",
+      "count": 3
+    },
+    {
+      "slug": "transaction-enrichment",
+      "name": "Transaction Enrichment",
+      "description": "Clean, categorize and identify merchants in raw transaction data.",
+      "count": 3
+    },
+    {
+      "slug": "payment-orchestration",
+      "name": "Payment Orchestration",
+      "description": "Route payments across multiple processors through one integration.",
+      "count": 3
+    },
+    {
+      "slug": "tokenization",
+      "name": "Tokenization",
+      "description": "Vault sensitive card and personal data so it never touches your servers.",
+      "count": 4
+    }
+  ],
+  "apis": [
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/akoya.md",
+      "id": "akoya",
+      "name": "Akoya",
+      "provider": "Akoya LLC",
+      "summary": "Data access network owned by banks and Fidelity that delivers account data over direct, token-based API connections instead of credential sharing.",
+      "capabilities": [
+        "Account details and balances",
+        "Transaction history",
+        "Investment account data",
+        "Token-based access with no screen scraping"
+      ],
+      "best_for": "Apps that want API-only data access to large US institutions.",
+      "website": "https://akoya.com/",
+      "docs": "https://docs.akoya.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/mastercard-open-finance.md",
+      "id": "mastercard-open-finance",
+      "name": "Mastercard Open Finance",
+      "provider": "Mastercard",
+      "formerly": "Finicity",
+      "summary": "Mastercard's US open finance APIs, built on Finicity, for account data, verification reports and payment enablement.",
+      "capabilities": [
+        "Account and transaction aggregation",
+        "Verification reports for assets, income and employment",
+        "Account owner and ACH account details",
+        "Deposit and bill payment switching"
+      ],
+      "best_for": "Lenders and mortgage platforms that need consumer-permissioned verification reports.",
+      "website": "https://www.finicity.com/",
+      "docs": "https://developer.mastercard.com/open-finance-us/documentation/",
+      "sandbox": "self-serve",
+      "coverage": "US",
+      "notes": [
+        "Mastercard's US open finance products are provided by Finicity, a Mastercard company."
+      ]
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/mx.md",
+      "id": "mx",
+      "name": "MX",
+      "provider": "MX Technologies",
+      "summary": "Aggregates account data from US financial institutions and returns it cleaned and categorized, with insights built in.",
+      "capabilities": [
+        "Account aggregation",
+        "Instant account verification",
+        "Transaction categorization and enrichment",
+        "Balance and identity data"
+      ],
+      "best_for": "Banks, credit unions and fintechs that want categorized, ready-to-use data.",
+      "website": "https://www.mx.com/",
+      "docs": "https://docs.mx.com/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/plaid.md",
+      "id": "plaid",
+      "name": "Plaid",
+      "provider": "Plaid Inc.",
+      "summary": "Connects apps to users' bank accounts to verify account details, check balances, confirm ownership and pull transactions.",
+      "capabilities": [
+        "Account and routing number verification (Auth)",
+        "Real-time balance checks",
+        "Transaction history with incremental sync",
+        "Account holder identity (name, address, contact details)",
+        "Investment and liability account data"
+      ],
+      "best_for": "Apps that need broad US bank coverage and a polished consumer linking flow.",
+      "website": "https://plaid.com/",
+      "docs": "https://plaid.com/docs/",
+      "pricing": "https://plaid.com/pricing/",
+      "sandbox": "self-serve",
+      "coverage": "US + global",
+      "notes": [
+        "When an Item returns ITEM_LOGIN_REQUIRED, send the user back through Link in update mode instead of creating a new Item.",
+        "Use /transactions/sync for incremental transaction updates; it replaces polling the older /transactions/get endpoint.",
+        "Many large banks connect through OAuth, which needs a redirect URI registered in the Plaid Dashboard.",
+        "Processor tokens let you share a linked account with payment partners such as Dwolla or Straddle without handling account numbers."
+      ]
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/quiltt.md",
+      "id": "quiltt",
+      "name": "Quiltt",
+      "provider": "Quiltt",
+      "summary": "Unified layer over several data aggregators, so one integration can connect accounts through more than one provider.",
+      "capabilities": [
+        "One API across Akoya, Finicity, MX and Plaid",
+        "Prebuilt account connector UI",
+        "Unified data model with webhooks"
+      ],
+      "best_for": "Apps that want aggregator redundancy without building several integrations.",
+      "website": "https://www.quiltt.io/",
+      "docs": "https://www.quiltt.dev/",
+      "coverage": "US"
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/stripe-financial-connections.md",
+      "id": "stripe-financial-connections",
+      "name": "Stripe Financial Connections",
+      "provider": "Stripe",
+      "summary": "Lets Stripe users link customer bank accounts to verify them, check balances, confirm ownership and pull transactions.",
+      "capabilities": [
+        "Instant bank account verification for ACH",
+        "Balance checks",
+        "Account ownership data",
+        "Transactions"
+      ],
+      "best_for": "Teams already on Stripe that need bank linking for ACH payments.",
+      "website": "https://stripe.com/financial-connections",
+      "docs": "https://docs.stripe.com/financial-connections",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/teller.md",
+      "id": "teller",
+      "name": "Teller",
+      "provider": "Teller",
+      "summary": "US bank account API that connects directly to banks and returns balances, transactions and account details in real time.",
+      "capabilities": [
+        "Real-time balances",
+        "Transactions",
+        "Account and routing numbers",
+        "Account holder identity"
+      ],
+      "best_for": "Developers who want real-time, direct bank connections behind a simple API.",
+      "website": "https://teller.io/",
+      "docs": "https://teller.io/docs",
+      "sandbox": "self-serve",
+      "coverage": "US",
+      "notes": [
+        "Requests are authenticated with mTLS client certificates plus per-user access tokens."
+      ]
+    },
+    {
+      "category": "bank-data",
+      "category_name": "Bank Data Aggregation",
+      "page": "apis/yodlee.md",
+      "id": "yodlee",
+      "name": "Yodlee",
+      "provider": "Yodlee",
+      "owner": "STG",
+      "summary": "Long-running aggregation platform covering bank, card, loan and investment accounts, with data enrichment.",
+      "capabilities": [
+        "Account aggregation across account types",
+        "Account verification",
+        "Transaction data enrichment",
+        "Wealth and investment data"
+      ],
+      "best_for": "Wealth platforms and enterprises that need broad account-type coverage.",
+      "website": "https://www.yodlee.com/",
+      "docs": "https://developer.yodlee.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global",
+      "notes": [
+        "Envestnet sold Yodlee to private equity firm STG; the sale closed in September 2025."
+      ]
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/adyen.md",
+      "id": "adyen",
+      "name": "Adyen",
+      "provider": "Adyen",
+      "summary": "Global payments platform that combines gateway, processing and acquiring for online and in-person payments.",
+      "capabilities": [
+        "Cards and local payment methods",
+        "Unified online and point-of-sale commerce",
+        "Risk management",
+        "Card tokenization"
+      ],
+      "best_for": "Enterprises selling across many countries and channels.",
+      "website": "https://www.adyen.com/",
+      "docs": "https://docs.adyen.com/",
+      "pricing": "https://www.adyen.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/authorize-net.md",
+      "id": "authorize-net",
+      "name": "Authorize.net",
+      "provider": "Visa",
+      "owner": "Visa",
+      "summary": "Long-established payment gateway used by US small businesses and the software they run on.",
+      "capabilities": [
+        "Card and eCheck processing",
+        "Stored customer payment profiles",
+        "Recurring billing",
+        "Fraud detection rules"
+      ],
+      "best_for": "Small business software that needs a widely supported gateway.",
+      "website": "https://www.authorize.net/",
+      "docs": "https://developer.authorize.net/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/braintree.md",
+      "id": "braintree",
+      "name": "Braintree",
+      "provider": "PayPal",
+      "owner": "PayPal",
+      "summary": "PayPal's developer payments platform for cards, PayPal, Venmo and digital wallets.",
+      "capabilities": [
+        "Card processing",
+        "PayPal and Venmo checkout",
+        "Apple Pay and Google Pay",
+        "Vault for stored payment methods"
+      ],
+      "best_for": "Merchants that want PayPal and Venmo alongside cards.",
+      "website": "https://www.braintreepayments.com/",
+      "docs": "https://developer.paypal.com/braintree/docs",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/checkout-com.md",
+      "id": "checkout-com",
+      "name": "Checkout.com",
+      "provider": "Checkout.com",
+      "summary": "Enterprise payment processing with global acquiring behind a single API.",
+      "capabilities": [
+        "Cards and alternative payment methods",
+        "Payouts",
+        "Fraud detection",
+        "Global acquiring"
+      ],
+      "best_for": "High-volume merchants with international sales.",
+      "website": "https://www.checkout.com/",
+      "docs": "https://www.checkout.com/docs",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/clover.md",
+      "id": "clover",
+      "name": "Clover",
+      "provider": "Fiserv",
+      "owner": "Fiserv",
+      "summary": "Fiserv's point-of-sale platform, with APIs for building apps and integrations for Clover merchants.",
+      "capabilities": [
+        "Payments on Clover devices",
+        "Orders, items and inventory",
+        "Merchant app marketplace",
+        "Ecommerce payments API"
+      ],
+      "best_for": "Developers building apps for restaurants and retailers on Clover.",
+      "website": "https://www.clover.com/",
+      "docs": "https://docs.clover.com/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/nmi.md",
+      "id": "nmi",
+      "name": "NMI",
+      "provider": "NMI",
+      "summary": "Payment gateway and embedded payments platform sold through software providers and ISOs.",
+      "capabilities": [
+        "Card and ACH gateway",
+        "Merchant boarding",
+        "Recurring billing",
+        "In-person device support"
+      ],
+      "best_for": "ISVs and ISOs that want a white-label gateway.",
+      "website": "https://www.nmi.com/",
+      "docs": "https://www.nmi.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/square.md",
+      "id": "square",
+      "name": "Square",
+      "provider": "Block",
+      "owner": "Block",
+      "summary": "Payments, point-of-sale and commerce APIs for in-person and online sellers.",
+      "capabilities": [
+        "In-person and online payments",
+        "Orders, catalog and inventory",
+        "Customers and loyalty",
+        "Invoices"
+      ],
+      "best_for": "Apps built for sellers who already use Square.",
+      "website": "https://squareup.com/",
+      "docs": "https://developer.squareup.com/docs",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "card-acceptance",
+      "category_name": "Card Acceptance",
+      "page": "apis/stripe-payments.md",
+      "id": "stripe-payments",
+      "name": "Stripe Payments",
+      "provider": "Stripe",
+      "summary": "Online and in-person payments with cards, wallets, bank debits and local methods through one API.",
+      "capabilities": [
+        "Cards and digital wallets",
+        "ACH Direct Debit",
+        "Hosted checkout and embeddable payment UI",
+        "In-person payments with Terminal"
+      ],
+      "best_for": "Startups that want the fastest path to taking payments.",
+      "website": "https://stripe.com/payments",
+      "docs": "https://docs.stripe.com/payments",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "embedded-payments",
+      "category_name": "Embedded Payments for Platforms",
+      "page": "apis/adyen-for-platforms.md",
+      "id": "adyen-for-platforms",
+      "name": "Adyen for Platforms",
+      "provider": "Adyen",
+      "summary": "Adyen's embedded payments product for platforms that onboard sub-merchants and pay them out.",
+      "capabilities": [
+        "Sub-merchant onboarding and verification",
+        "Split payments",
+        "Payouts to sub-merchants"
+      ],
+      "best_for": "Large platforms with sub-merchants in several countries.",
+      "website": "https://www.adyen.com/",
+      "docs": "https://docs.adyen.com/platforms",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "embedded-payments",
+      "category_name": "Embedded Payments for Platforms",
+      "page": "apis/finix.md",
+      "id": "finix",
+      "name": "Finix",
+      "provider": "Finix",
+      "summary": "Payments infrastructure that lets software companies offer payments, from a referral setup up to becoming their own PayFac.",
+      "capabilities": [
+        "Merchant onboarding and underwriting",
+        "Card and ACH processing",
+        "Payouts",
+        "Dispute management"
+      ],
+      "best_for": "Vertical SaaS that wants to own its payments economics.",
+      "website": "https://finix.com/",
+      "docs": "https://docs.finix.com/"
+    },
+    {
+      "category": "embedded-payments",
+      "category_name": "Embedded Payments for Platforms",
+      "page": "apis/payrix.md",
+      "id": "payrix",
+      "name": "Payrix",
+      "provider": "Payrix",
+      "summary": "Embedded payments platform for software companies, covering merchant onboarding, risk and payouts.",
+      "capabilities": [
+        "Merchant onboarding",
+        "Payment processing",
+        "Risk and underwriting tools",
+        "Split funding"
+      ],
+      "best_for": "Vertical SaaS embedding payments for its customers.",
+      "website": "https://www.payrix.com/",
+      "docs": "https://www.payrix.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "embedded-payments",
+      "category_name": "Embedded Payments for Platforms",
+      "page": "apis/rainforest.md",
+      "id": "rainforest",
+      "name": "Rainforest",
+      "provider": "Rainforest",
+      "summary": "PayFac-as-a-Service for vertical software platforms, with embeddable payment components.",
+      "capabilities": [
+        "Embeddable onboarding and payment components",
+        "Card and ACH processing",
+        "Merchant risk management",
+        "Reporting"
+      ],
+      "best_for": "Vertical SaaS that wants embedded payments without becoming a PayFac.",
+      "website": "https://www.rainforestpay.com/",
+      "docs": "https://www.rainforestpay.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "embedded-payments",
+      "category_name": "Embedded Payments for Platforms",
+      "page": "apis/stripe-connect.md",
+      "id": "stripe-connect",
+      "name": "Stripe Connect",
+      "provider": "Stripe",
+      "summary": "Lets platforms and marketplaces onboard sellers, route payments and pay out to connected accounts.",
+      "capabilities": [
+        "Hosted or embedded seller onboarding with KYC",
+        "Split payments and platform fees",
+        "Payouts to sellers",
+        "Embedded dashboard components"
+      ],
+      "best_for": "Marketplaces and SaaS platforms that want to monetize payments.",
+      "website": "https://stripe.com/connect",
+      "docs": "https://docs.stripe.com/connect",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "embedded-payments",
+      "category_name": "Embedded Payments for Platforms",
+      "page": "apis/tilled.md",
+      "id": "tilled",
+      "name": "Tilled",
+      "provider": "Tilled",
+      "summary": "PayFac-as-a-Service that lets B2B software companies embed payments without registering as a payment facilitator.",
+      "capabilities": [
+        "Merchant onboarding",
+        "Card and ACH processing",
+        "Revenue share on processing",
+        "Card-present support"
+      ],
+      "best_for": "B2B vertical SaaS companies.",
+      "website": "https://www.tilled.com/",
+      "docs": "https://www.tilled.com/",
+      "pricing": "https://www.tilled.com/pricing",
+      "coverage": "US, CA"
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/checkbook.md",
+      "id": "checkbook",
+      "name": "Checkbook",
+      "provider": "Checkbook",
+      "summary": "Payout API for sending digital checks, ACH and instant payments in place of paper checks.",
+      "capabilities": [
+        "Digital checks delivered by email",
+        "ACH payouts",
+        "Instant payouts"
+      ],
+      "best_for": "Businesses replacing paper check disbursements.",
+      "website": "https://checkbook.io/",
+      "docs": "https://checkbook.io/",
+      "coverage": "US"
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/dwolla.md",
+      "id": "dwolla",
+      "name": "Dwolla",
+      "provider": "Dwolla",
+      "summary": "Account-to-account payments platform for ACH, Same Day ACH and instant transfers.",
+      "capabilities": [
+        "ACH and Same Day ACH transfers",
+        "Instant payments over real-time rails",
+        "Customer onboarding with identity checks",
+        "Mass payouts"
+      ],
+      "best_for": "Apps moving money between bank accounts at scale.",
+      "website": "https://www.dwolla.com/",
+      "docs": "https://developers.dwolla.com/",
+      "pricing": "https://www.dwolla.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US",
+      "notes": [
+        "Works with Plaid processor tokens, so you can fund transfers without storing account numbers."
+      ]
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/increase.md",
+      "id": "increase",
+      "name": "Increase",
+      "provider": "Increase",
+      "summary": "Banking API with direct access to accounts, ACH, wires, checks, real-time payments and cards.",
+      "capabilities": [
+        "Accounts and account numbers",
+        "ACH, wire and check payments",
+        "RTP and FedNow",
+        "Card issuing"
+      ],
+      "best_for": "Engineering teams that want low-level control over bank payments.",
+      "website": "https://increase.com/",
+      "docs": "https://increase.com/documentation",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/modern-treasury.md",
+      "id": "modern-treasury",
+      "name": "Modern Treasury",
+      "provider": "Modern Treasury",
+      "summary": "Payment operations platform that connects to your own banks to send payments, reconcile and keep a ledger.",
+      "capabilities": [
+        "ACH, wire, RTP and check payments through your banks",
+        "Automated reconciliation",
+        "Ledgers",
+        "Counterparty account verification"
+      ],
+      "best_for": "Companies running payments through their own bank accounts.",
+      "website": "https://www.moderntreasury.com/",
+      "docs": "https://docs.moderntreasury.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/moov.md",
+      "id": "moov",
+      "name": "Moov",
+      "provider": "Moov Financial",
+      "summary": "Money movement platform to accept, store, send and spend money with one API.",
+      "capabilities": [
+        "Card and ACH acceptance",
+        "Instant payouts",
+        "Wallets",
+        "Account onboarding with KYC and KYB"
+      ],
+      "best_for": "Platforms that want acceptance and payouts in one API.",
+      "website": "https://moov.io/",
+      "docs": "https://docs.moov.io/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/plaid-transfer.md",
+      "id": "plaid-transfer",
+      "name": "Plaid Transfer",
+      "provider": "Plaid Inc.",
+      "summary": "Plaid's own payments product for ACH and instant transfers, built on top of Plaid account linking.",
+      "capabilities": [
+        "ACH debits and credits",
+        "Same Day ACH",
+        "Instant payouts",
+        "Built-in return risk checks"
+      ],
+      "best_for": "Teams already using Plaid to link accounts.",
+      "website": "https://plaid.com/",
+      "docs": "https://plaid.com/docs/transfer/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "money-movement",
+      "category_name": "Money Movement",
+      "page": "apis/straddle.md",
+      "id": "straddle",
+      "name": "Straddle",
+      "provider": "Straddle",
+      "summary": "Pay-by-bank platform that combines identity checks, bank linking and ACH payments in one API.",
+      "capabilities": [
+        "Customer identity verification",
+        "Bank account linking",
+        "ACH charges and payouts",
+        "Balance checks and transaction monitoring"
+      ],
+      "best_for": "Businesses that want bank payments without stitching together identity, data and ACH vendors.",
+      "website": "https://straddle.com/",
+      "docs": "https://straddle.com/",
+      "coverage": "US",
+      "notes": [
+        "Integrates with Plaid through processor tokens."
+      ]
+    },
+    {
+      "category": "banking-as-a-service",
+      "category_name": "Banking as a Service",
+      "page": "apis/column.md",
+      "id": "column",
+      "name": "Column",
+      "provider": "Column N.A.",
+      "summary": "Nationally chartered bank built for developers, offering accounts, payments and lending infrastructure by API.",
+      "capabilities": [
+        "Accounts and sub-ledgers",
+        "ACH, wire and real-time payments",
+        "Loan infrastructure",
+        "Book transfers"
+      ],
+      "best_for": "Fintechs that want to work directly with a chartered bank's API.",
+      "website": "https://column.com/",
+      "docs": "https://docs.column.com/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "banking-as-a-service",
+      "category_name": "Banking as a Service",
+      "page": "apis/cross-river.md",
+      "id": "cross-river",
+      "name": "Cross River",
+      "provider": "Cross River Bank",
+      "summary": "Technology-focused bank providing embedded payments, lending and card infrastructure to fintech partners.",
+      "capabilities": [
+        "Embedded payments",
+        "Lending programs",
+        "Card programs"
+      ],
+      "best_for": "Established fintechs that need a bank partner with API access.",
+      "website": "https://www.crossriver.com/",
+      "docs": "https://www.crossriver.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "banking-as-a-service",
+      "category_name": "Banking as a Service",
+      "page": "apis/synctera.md",
+      "id": "synctera",
+      "name": "Synctera",
+      "provider": "Synctera",
+      "summary": "Banking and payments platform that connects fintechs with sponsor banks and gives both sides compliance tooling.",
+      "capabilities": [
+        "Accounts and ledgers",
+        "Card programs",
+        "Payments",
+        "Compliance and program management"
+      ],
+      "best_for": "Companies launching banking or card products with a sponsor bank.",
+      "website": "https://www.synctera.com/",
+      "docs": "https://docs.synctera.com/",
+      "coverage": "US",
+      "notes": [
+        "Acquired compliance testing platform Cable in April 2026."
+      ]
+    },
+    {
+      "category": "banking-as-a-service",
+      "category_name": "Banking as a Service",
+      "page": "apis/treasury-prime.md",
+      "id": "treasury-prime",
+      "name": "Treasury Prime",
+      "provider": "Treasury Prime",
+      "summary": "Embedded banking software that banks use to serve fintech and business clients through APIs.",
+      "capabilities": [
+        "Account opening",
+        "ACH, wire and book transfers",
+        "Bank-side program oversight"
+      ],
+      "best_for": "Banks building embedded banking programs.",
+      "website": "https://www.treasuryprime.com/",
+      "docs": "https://www.treasuryprime.com/",
+      "coverage": "US",
+      "notes": [
+        "Moved in 2024 to a bank-direct model, in which banks hold the relationships with fintech clients."
+      ]
+    },
+    {
+      "category": "banking-as-a-service",
+      "category_name": "Banking as a Service",
+      "page": "apis/unit.md",
+      "id": "unit",
+      "name": "Unit",
+      "provider": "Unit",
+      "summary": "Embedded financial infrastructure for deposit accounts, cards, payments and lending through partner banks.",
+      "capabilities": [
+        "Deposit and wallet accounts",
+        "Debit and charge cards",
+        "ACH, wire and book payments",
+        "Credit products"
+      ],
+      "best_for": "Software companies launching branded financial accounts.",
+      "website": "https://www.unit.co/",
+      "docs": "https://www.unit.co/docs/",
+      "sandbox": "self-serve",
+      "coverage": "US",
+      "notes": [
+        "Partner banks designate Unit as a service provider that submits payments directly to Fedwire and FedACH."
+      ]
+    },
+    {
+      "category": "card-issuing",
+      "category_name": "Card Issuing",
+      "page": "apis/galileo.md",
+      "id": "galileo",
+      "name": "Galileo",
+      "provider": "SoFi",
+      "owner": "SoFi",
+      "summary": "Card processing and digital banking platform owned by SoFi and used by many neobanks.",
+      "capabilities": [
+        "Debit, prepaid and credit processing",
+        "Account management",
+        "Real-time authorization controls",
+        "Program management"
+      ],
+      "best_for": "Large card programs that need a proven processor.",
+      "website": "https://www.galileo-ft.com/",
+      "docs": "https://docs.tech.sofi.com/pro/docs/introduction",
+      "coverage": "US + global",
+      "notes": [
+        "Galileo's developer documentation is now hosted on SoFi's technology platform site."
+      ]
+    },
+    {
+      "category": "card-issuing",
+      "category_name": "Card Issuing",
+      "page": "apis/highnote.md",
+      "id": "highnote",
+      "name": "Highnote",
+      "provider": "Highnote",
+      "summary": "Unified platform for card issuing, merchant acquiring, credit, ledger and money movement.",
+      "capabilities": [
+        "Debit, prepaid and credit card issuing",
+        "Merchant acquiring",
+        "Built-in general ledger",
+        "Instant payments"
+      ],
+      "best_for": "Companies that want issuing and acquiring on one ledger.",
+      "website": "https://highnote.com/",
+      "docs": "https://highnote.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "card-issuing",
+      "category_name": "Card Issuing",
+      "page": "apis/lithic.md",
+      "id": "lithic",
+      "name": "Lithic",
+      "provider": "Lithic",
+      "summary": "Card issuing platform for virtual and physical cards, built for developers.",
+      "capabilities": [
+        "Virtual and physical cards",
+        "Authorization rules and spend controls",
+        "Real-time authorization stream",
+        "Program management"
+      ],
+      "best_for": "Startups that want to launch a card program quickly.",
+      "website": "https://www.lithic.com/",
+      "docs": "https://docs.lithic.com/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "card-issuing",
+      "category_name": "Card Issuing",
+      "page": "apis/marqeta.md",
+      "id": "marqeta",
+      "name": "Marqeta",
+      "provider": "Marqeta",
+      "summary": "Card issuing platform for creating and controlling debit, prepaid and credit card programs.",
+      "capabilities": [
+        "Virtual, physical and tokenized cards",
+        "Just-in-time funding",
+        "Real-time spend controls",
+        "Program management services"
+      ],
+      "best_for": "Companies launching card programs at scale.",
+      "website": "https://www.marqeta.com/",
+      "docs": "https://www.marqeta.com/docs",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "card-issuing",
+      "category_name": "Card Issuing",
+      "page": "apis/stripe-issuing.md",
+      "id": "stripe-issuing",
+      "name": "Stripe Issuing",
+      "provider": "Stripe",
+      "summary": "Create, manage and authorize virtual and physical cards on Stripe.",
+      "capabilities": [
+        "Virtual and physical cards",
+        "Real-time authorization webhooks",
+        "Spend controls"
+      ],
+      "best_for": "Platforms on Stripe adding cards for their users.",
+      "website": "https://stripe.com/issuing",
+      "docs": "https://docs.stripe.com/issuing",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/alloy.md",
+      "id": "alloy",
+      "name": "Alloy",
+      "provider": "Alloy",
+      "summary": "Identity and risk decisioning platform that orchestrates KYC, KYB and fraud data sources in one workflow.",
+      "capabilities": [
+        "KYC and KYB orchestration",
+        "Ongoing customer monitoring",
+        "Credit underwriting workflows",
+        "Case management"
+      ],
+      "best_for": "Banks and fintechs combining many identity data vendors.",
+      "website": "https://www.alloy.com/",
+      "docs": "https://developer.alloy.com/public/docs/introduction",
+      "coverage": "US"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/entrust-idv.md",
+      "id": "entrust-idv",
+      "name": "Entrust Identity Verification",
+      "provider": "Entrust",
+      "formerly": "Onfido",
+      "summary": "Document, biometric and watchlist checks, formerly sold as Onfido.",
+      "capabilities": [
+        "Document verification",
+        "Biometric selfie and video checks",
+        "Watchlist screening",
+        "No-code workflow builder"
+      ],
+      "best_for": "Teams that want orchestrated ID checks with mobile SDKs.",
+      "website": "https://www.entrust.com/identity-verification",
+      "docs": "https://documentation.identity.entrust.com/",
+      "coverage": "US + global",
+      "notes": [
+        "The API runs in separate regions, including a dedicated US host.",
+        "SDK tokens are scoped to one applicant and expire after 90 minutes; API tokens cannot authenticate the SDKs."
+      ]
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/jumio.md",
+      "id": "jumio",
+      "name": "Jumio",
+      "provider": "Jumio",
+      "summary": "Identity verification and AML screening built on document and biometric checks.",
+      "capabilities": [
+        "ID document and selfie verification",
+        "Liveness detection",
+        "AML screening",
+        "Risk signals"
+      ],
+      "best_for": "Enterprises verifying users across many countries.",
+      "website": "https://www.jumio.com/",
+      "docs": "https://www.jumio.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/middesk.md",
+      "id": "middesk",
+      "name": "Middesk",
+      "provider": "Middesk",
+      "summary": "Business identity verification (KYB) using Secretary of State, IRS and other official sources.",
+      "capabilities": [
+        "Business registration and good standing",
+        "TIN verification",
+        "Watchlist and lien checks",
+        "Ongoing business monitoring"
+      ],
+      "best_for": "Fintechs onboarding US businesses.",
+      "website": "https://www.middesk.com/",
+      "docs": "https://docs.middesk.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/persona.md",
+      "id": "persona",
+      "name": "Persona",
+      "provider": "Persona",
+      "summary": "Configurable identity verification platform for government ID, selfie, database and document checks.",
+      "capabilities": [
+        "Government ID and selfie verification",
+        "Database checks",
+        "Visual workflow builder",
+        "Case management"
+      ],
+      "best_for": "Teams that want to design their own KYC flows.",
+      "website": "https://withpersona.com/",
+      "docs": "https://docs.withpersona.com/",
+      "pricing": "https://withpersona.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/plaid-identity-verification.md",
+      "id": "plaid-identity-verification",
+      "name": "Plaid Identity Verification",
+      "provider": "Plaid Inc.",
+      "summary": "ID document, selfie and database checks that run inside the Plaid onboarding flow.",
+      "capabilities": [
+        "ID document and selfie checks",
+        "Database verification",
+        "Watchlist screening with Plaid Monitor"
+      ],
+      "best_for": "Plaid users adding KYC to the same onboarding flow.",
+      "website": "https://plaid.com/",
+      "docs": "https://plaid.com/docs/identity-verification/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/prove.md",
+      "id": "prove",
+      "name": "Prove",
+      "provider": "Prove Identity",
+      "summary": "Phone-centric identity verification that pre-fills and checks customer details from a mobile number.",
+      "capabilities": [
+        "Identity pre-fill from a phone number",
+        "Phone possession checks",
+        "Identity verification",
+        "Authentication"
+      ],
+      "best_for": "Mobile onboarding flows that want less typing.",
+      "website": "https://www.prove.com/",
+      "docs": "https://www.prove.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/socure.md",
+      "id": "socure",
+      "name": "Socure",
+      "provider": "Socure",
+      "summary": "Identity verification and fraud risk platform built on predictive models.",
+      "capabilities": [
+        "Identity verification",
+        "Synthetic and identity fraud scores",
+        "Document verification",
+        "Watchlist screening"
+      ],
+      "best_for": "High-volume onboarding that needs strong fraud signals.",
+      "website": "https://www.socure.com/",
+      "docs": "https://www.socure.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/stripe-identity.md",
+      "id": "stripe-identity",
+      "name": "Stripe Identity",
+      "provider": "Stripe",
+      "summary": "ID document and selfie verification that runs on Stripe.",
+      "capabilities": [
+        "ID document checks",
+        "Selfie matching",
+        "ID number verification"
+      ],
+      "best_for": "Stripe users who need lightweight ID checks.",
+      "website": "https://stripe.com/identity",
+      "docs": "https://docs.stripe.com/identity",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/trulioo.md",
+      "id": "trulioo",
+      "name": "Trulioo",
+      "provider": "Trulioo",
+      "summary": "Identity and business verification network covering many countries.",
+      "capabilities": [
+        "Person verification across many countries",
+        "Document verification",
+        "Business verification"
+      ],
+      "best_for": "Onboarding users and businesses worldwide.",
+      "website": "https://www.trulioo.com/",
+      "docs": "https://www.trulioo.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "identity-verification",
+      "category_name": "Identity Verification",
+      "page": "apis/veriff.md",
+      "id": "veriff",
+      "name": "Veriff",
+      "provider": "Veriff",
+      "summary": "Identity verification with document and biometric checks for users worldwide.",
+      "capabilities": [
+        "Document verification",
+        "Biometric and liveness checks",
+        "Fraud signals"
+      ],
+      "best_for": "Global apps that need fast, automated ID checks.",
+      "website": "https://www.veriff.com/",
+      "docs": "https://devdocs.veriff.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/forter.md",
+      "id": "forter",
+      "name": "Forter",
+      "provider": "Forter",
+      "summary": "Ecommerce fraud prevention that returns real-time approve or decline decisions.",
+      "capabilities": [
+        "Real-time transaction decisions",
+        "Account protection",
+        "Chargeback recovery"
+      ],
+      "best_for": "Large online merchants.",
+      "website": "https://www.forter.com/",
+      "docs": "https://www.forter.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/kount.md",
+      "id": "kount",
+      "name": "Kount",
+      "provider": "Equifax",
+      "owner": "Equifax",
+      "summary": "Payment fraud and chargeback prevention, now part of Equifax.",
+      "capabilities": [
+        "Payment fraud scoring",
+        "Account protection",
+        "Chargeback management"
+      ],
+      "best_for": "Merchants and payment providers fighting card fraud.",
+      "website": "https://kount.com/",
+      "docs": "https://kount.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/plaid-signal.md",
+      "id": "plaid-signal",
+      "name": "Plaid Signal",
+      "provider": "Plaid Inc.",
+      "summary": "Scores the chance that an ACH debit will be returned, before you release funds.",
+      "capabilities": [
+        "ACH return risk scores",
+        "Balance-aware risk signals",
+        "Tunable rules"
+      ],
+      "best_for": "Apps that pull ACH debits and want to release funds sooner.",
+      "website": "https://plaid.com/",
+      "docs": "https://plaid.com/docs/signal/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/sardine.md",
+      "id": "sardine",
+      "name": "Sardine",
+      "provider": "Sardine",
+      "summary": "Fraud and compliance platform that uses device, behavior and payment signals.",
+      "capabilities": [
+        "Device intelligence and behavior biometrics",
+        "Payment fraud scoring",
+        "AML transaction monitoring",
+        "Case management"
+      ],
+      "best_for": "Fintechs fighting account takeover and payment fraud.",
+      "website": "https://www.sardine.ai/",
+      "docs": "https://docs.sardine.ai/",
+      "coverage": "US + global",
+      "notes": [
+        "Full technical documentation requires a Sardine login."
+      ]
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/seon.md",
+      "id": "seon",
+      "name": "SEON",
+      "provider": "SEON",
+      "summary": "Fraud prevention using digital footprint, device and IP signals.",
+      "capabilities": [
+        "Email and phone digital footprint checks",
+        "Device fingerprinting",
+        "Custom risk rules"
+      ],
+      "best_for": "Teams that want fast fraud signals with self-serve setup.",
+      "website": "https://seon.io/",
+      "docs": "https://docs.seon.io/",
+      "pricing": "https://seon.io/pricing/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/sift.md",
+      "id": "sift",
+      "name": "Sift",
+      "provider": "Sift",
+      "summary": "Machine learning fraud detection for payments, account takeover and content abuse.",
+      "capabilities": [
+        "Payment fraud detection",
+        "Account takeover prevention",
+        "Dispute management"
+      ],
+      "best_for": "Digital businesses with high transaction volume.",
+      "website": "https://sift.com/",
+      "docs": "https://developers.sift.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "fraud-prevention",
+      "category_name": "Fraud Prevention",
+      "page": "apis/signifyd.md",
+      "id": "signifyd",
+      "name": "Signifyd",
+      "provider": "Signifyd",
+      "summary": "Ecommerce fraud protection with chargeback guarantees on approved orders.",
+      "capabilities": [
+        "Order decisions with guarantee",
+        "Chargeback recovery",
+        "Abuse prevention"
+      ],
+      "best_for": "Online retailers that want fraud losses covered.",
+      "website": "https://www.signifyd.com/",
+      "docs": "https://www.signifyd.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "aml-compliance",
+      "category_name": "AML Compliance",
+      "page": "apis/complyadvantage.md",
+      "id": "complyadvantage",
+      "name": "ComplyAdvantage",
+      "provider": "ComplyAdvantage",
+      "summary": "Sanctions, PEP and adverse media screening, plus transaction monitoring.",
+      "capabilities": [
+        "Sanctions and PEP screening",
+        "Adverse media checks",
+        "Transaction monitoring",
+        "Ongoing monitoring"
+      ],
+      "best_for": "Fintechs that need screening and monitoring from one vendor.",
+      "website": "https://complyadvantage.com/",
+      "docs": "https://complyadvantage.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "aml-compliance",
+      "category_name": "AML Compliance",
+      "page": "apis/hummingbird.md",
+      "id": "hummingbird",
+      "name": "Hummingbird",
+      "provider": "Hummingbird",
+      "summary": "Case management and investigations platform for AML and fraud teams, including regulatory filings.",
+      "capabilities": [
+        "Investigation case management",
+        "SAR preparation and filing",
+        "Data integrations for investigators"
+      ],
+      "best_for": "Compliance teams running investigations.",
+      "website": "https://www.hummingbird.co/",
+      "docs": "https://www.hummingbird.co/",
+      "coverage": "US"
+    },
+    {
+      "category": "aml-compliance",
+      "category_name": "AML Compliance",
+      "page": "apis/unit21.md",
+      "id": "unit21",
+      "name": "Unit21",
+      "provider": "Unit21",
+      "summary": "Fraud and AML monitoring with rules, case management and SAR filing.",
+      "capabilities": [
+        "Transaction monitoring rules",
+        "Case management",
+        "SAR filing"
+      ],
+      "best_for": "Risk teams that want to write and tune their own rules.",
+      "website": "https://www.unit21.ai/",
+      "docs": "https://www.unit21.ai/",
+      "coverage": "US",
+      "notes": [
+        "Developer documentation requires a Unit21 login."
+      ]
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/array.md",
+      "id": "array",
+      "name": "Array",
+      "provider": "Array",
+      "summary": "Embedded credit tools that show users their credit reports, scores and monitoring inside your app.",
+      "capabilities": [
+        "Credit reports and scores",
+        "Credit monitoring alerts",
+        "Embeddable UI components"
+      ],
+      "best_for": "Consumer finance apps adding credit features.",
+      "website": "https://array.com/",
+      "docs": "https://array.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/bloom-credit.md",
+      "id": "bloom-credit",
+      "name": "Bloom Credit",
+      "provider": "Bloom Credit",
+      "summary": "Infrastructure for reporting data to credit bureaus and pulling credit data.",
+      "capabilities": [
+        "Credit data furnishing to bureaus",
+        "Credit data access",
+        "Compliance tooling for furnishing"
+      ],
+      "best_for": "Lenders and fintechs that need to report to bureaus.",
+      "website": "https://bloomcredit.io/",
+      "docs": "https://bloomcredit.io/",
+      "coverage": "US"
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/equifax.md",
+      "id": "equifax",
+      "name": "Equifax",
+      "provider": "Equifax",
+      "summary": "Credit bureau APIs for credit reports, identity and employment data.",
+      "capabilities": [
+        "Consumer credit reports and scores",
+        "Identity and fraud tools",
+        "Commercial credit data"
+      ],
+      "best_for": "Lenders needing direct bureau access.",
+      "website": "https://www.equifax.com/",
+      "docs": "https://developer.equifax.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/experian.md",
+      "id": "experian",
+      "name": "Experian",
+      "provider": "Experian",
+      "summary": "Credit bureau APIs for consumer and business credit reports, scores and verification.",
+      "capabilities": [
+        "Consumer credit reports and scores",
+        "Business credit data",
+        "Identity and fraud tools"
+      ],
+      "best_for": "Lenders needing direct bureau access.",
+      "website": "https://www.experian.com/",
+      "docs": "https://developer.experian.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/nova-credit.md",
+      "id": "nova-credit",
+      "name": "Nova Credit",
+      "provider": "Nova Credit",
+      "summary": "Credit data for underwriting, including cash-flow data and credit history from other countries.",
+      "capabilities": [
+        "Cash-flow underwriting data",
+        "Cross-border credit history",
+        "Income verification"
+      ],
+      "best_for": "Lenders serving thin-file and newly arrived customers.",
+      "website": "https://www.novacredit.com/",
+      "docs": "https://www.novacredit.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/plaid-check.md",
+      "id": "plaid-check",
+      "name": "Plaid Check",
+      "provider": "Plaid Inc.",
+      "summary": "Plaid's consumer reporting agency, providing cash-flow based reports for underwriting.",
+      "capabilities": [
+        "Consumer reports from bank data",
+        "Cash-flow insights for underwriting",
+        "Income insights"
+      ],
+      "best_for": "Lenders underwriting with cash-flow data.",
+      "website": "https://plaid.com/",
+      "docs": "https://plaid.com/docs/check/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "credit-data",
+      "category_name": "Credit Data",
+      "page": "apis/transunion.md",
+      "id": "transunion",
+      "name": "TransUnion",
+      "provider": "TransUnion",
+      "summary": "Credit bureau providing credit reports, scores and identity data.",
+      "capabilities": [
+        "Consumer credit reports and scores",
+        "Identity and fraud tools"
+      ],
+      "best_for": "Lenders needing direct bureau access.",
+      "website": "https://www.transunion.com/",
+      "docs": "https://www.transunion.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/argyle.md",
+      "id": "argyle",
+      "name": "Argyle",
+      "provider": "Argyle",
+      "summary": "Connects to users' payroll and employment accounts for income and employment verification.",
+      "capabilities": [
+        "Income and employment verification",
+        "Paystubs and W-2 documents",
+        "Direct deposit switching",
+        "Gig platform coverage"
+      ],
+      "best_for": "Lenders and renters verifying income, including gig workers.",
+      "website": "https://argyle.com/",
+      "docs": "https://docs.argyle.com/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/atomic.md",
+      "id": "atomic",
+      "name": "Atomic",
+      "provider": "Atomic",
+      "summary": "Payroll connectivity for direct deposit switching, paycheck-linked payments and verification.",
+      "capabilities": [
+        "Direct deposit switching",
+        "Paycheck-linked payments",
+        "Income and employment verification"
+      ],
+      "best_for": "Banks and neobanks growing primary account relationships.",
+      "website": "https://atomic.financial/",
+      "docs": "https://docs.atomicfi.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/finch.md",
+      "id": "finch",
+      "name": "Finch",
+      "provider": "Finch",
+      "summary": "Unified employer-side API for hundreds of HR and payroll systems.",
+      "capabilities": [
+        "Employee directory and employment data",
+        "Pay statements",
+        "Deductions and benefits write-back"
+      ],
+      "best_for": "Benefits, 401(k) and HR tech that needs employer data.",
+      "website": "https://www.tryfinch.com/",
+      "docs": "https://developer.tryfinch.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/pinwheel.md",
+      "id": "pinwheel",
+      "name": "Pinwheel",
+      "provider": "Pinwheel",
+      "summary": "Payroll connectivity for direct deposit switching, income and employment data.",
+      "capabilities": [
+        "Direct deposit switching",
+        "Income and employment data",
+        "Bill switching"
+      ],
+      "best_for": "Banks that want to win direct deposits.",
+      "website": "https://www.pinwheelapi.com/",
+      "docs": "https://docs.pinwheelapi.com/",
+      "coverage": "US",
+      "notes": [
+        "Plaid named Pinwheel its preferred provider for direct deposit switching."
+      ]
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/plaid-income.md",
+      "id": "plaid-income",
+      "name": "Plaid Income",
+      "provider": "Plaid Inc.",
+      "summary": "Income verification from payroll connections, bank data or uploaded documents.",
+      "capabilities": [
+        "Payroll income verification",
+        "Bank income",
+        "Document income parsing"
+      ],
+      "best_for": "Plaid users verifying income in the same flow.",
+      "website": "https://plaid.com/",
+      "docs": "https://plaid.com/docs/income/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/the-work-number.md",
+      "id": "the-work-number",
+      "name": "The Work Number",
+      "provider": "Equifax",
+      "owner": "Equifax",
+      "summary": "Equifax's employment and income verification database, built from employer-contributed payroll records.",
+      "capabilities": [
+        "Employment verification",
+        "Income verification"
+      ],
+      "best_for": "Lenders and employers needing instant verification at scale.",
+      "website": "https://theworknumber.com/",
+      "docs": "https://theworknumber.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payroll-connectivity",
+      "category_name": "Payroll Connectivity",
+      "page": "apis/truv.md",
+      "id": "truv",
+      "name": "Truv",
+      "provider": "Truv",
+      "summary": "Consumer-permissioned income, employment and asset verification, plus deposit switching.",
+      "capabilities": [
+        "Income and employment verification",
+        "Asset verification",
+        "Direct deposit switching"
+      ],
+      "best_for": "Mortgage and consumer lenders.",
+      "website": "https://truv.com/",
+      "docs": "https://docs.truv.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "liability-data",
+      "category_name": "Liability Data",
+      "page": "apis/method.md",
+      "id": "method",
+      "name": "Method",
+      "provider": "Method Financial",
+      "summary": "Debt data and payments API that finds a user's liabilities, reads balances and pays lenders.",
+      "capabilities": [
+        "Liability discovery from identity data",
+        "Balances and payoff details",
+        "Payments to lenders"
+      ],
+      "best_for": "Debt payoff, refinancing and personal finance apps.",
+      "website": "https://methodfi.com/",
+      "docs": "https://docs.methodfi.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "liability-data",
+      "category_name": "Liability Data",
+      "page": "apis/spinwheel.md",
+      "id": "spinwheel",
+      "name": "Spinwheel",
+      "provider": "Spinwheel",
+      "summary": "Debt API for credit cards and student, auto, home and personal loans, with real-time balances and payments.",
+      "capabilities": [
+        "Connect with a phone number and date of birth",
+        "Credit bureau-backed debt profiles",
+        "Real-time balances and payoff quotes",
+        "Debt payments and balance transfers"
+      ],
+      "best_for": "Refinancing, debt management and lending apps.",
+      "website": "https://spinwheel.io/",
+      "docs": "https://docs.spinwheel.io/",
+      "sandbox": "on-request",
+      "coverage": "US"
+    },
+    {
+      "category": "lending-infrastructure",
+      "category_name": "Lending Infrastructure",
+      "page": "apis/canopy-servicing.md",
+      "id": "canopy-servicing",
+      "name": "Canopy Servicing",
+      "provider": "Canopy",
+      "summary": "Loan management and servicing platform for credit cards, lines of credit and installment loans.",
+      "capabilities": [
+        "Loan and line servicing",
+        "Configurable products",
+        "Payments and statements"
+      ],
+      "best_for": "Lenders launching new credit products.",
+      "website": "https://www.canopyservicing.com/",
+      "docs": "https://www.canopyservicing.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "lending-infrastructure",
+      "category_name": "Lending Infrastructure",
+      "page": "apis/loanpro.md",
+      "id": "loanpro",
+      "name": "LoanPro",
+      "provider": "LoanPro",
+      "summary": "API-first loan and credit card management platform.",
+      "capabilities": [
+        "Loan servicing and management",
+        "Credit card platform",
+        "Payment processing",
+        "Configurable products"
+      ],
+      "best_for": "Lenders and card programs that want a modern core.",
+      "website": "https://www.loanpro.io/",
+      "docs": "https://www.loanpro.io/",
+      "coverage": "US"
+    },
+    {
+      "category": "lending-infrastructure",
+      "category_name": "Lending Infrastructure",
+      "page": "apis/mambu.md",
+      "id": "mambu",
+      "name": "Mambu",
+      "provider": "Mambu",
+      "summary": "Cloud banking and lending core with API access.",
+      "capabilities": [
+        "Loan and deposit products",
+        "Configurable product engine",
+        "Event streaming"
+      ],
+      "best_for": "Lenders and banks replacing a legacy core.",
+      "website": "https://mambu.com/",
+      "docs": "https://mambu.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "lending-infrastructure",
+      "category_name": "Lending Infrastructure",
+      "page": "apis/peach-finance.md",
+      "id": "peach-finance",
+      "name": "Peach Finance",
+      "provider": "SoFi",
+      "owner": "SoFi",
+      "summary": "API-first loan management and servicing platform.",
+      "capabilities": [
+        "Loan management system",
+        "Borrower portal",
+        "Payment processing",
+        "Compliance monitoring"
+      ],
+      "best_for": "Consumer lenders launching or migrating programs.",
+      "website": "https://www.peachfinance.com/",
+      "docs": "https://www.peachfinance.com/",
+      "coverage": "US",
+      "notes": [
+        "SoFi acquired Peach Finance in 2026 and added it to the technology platform that includes Galileo."
+      ]
+    },
+    {
+      "category": "embedded-payroll",
+      "category_name": "Embedded Payroll",
+      "page": "apis/check.md",
+      "id": "check",
+      "name": "Check",
+      "provider": "Check Technologies",
+      "summary": "Payroll-as-a-service API for embedding payroll in vertical SaaS, HR and time-tracking platforms.",
+      "capabilities": [
+        "Payroll runs",
+        "Tax calculation, remittance and filing",
+        "Money movement to employees",
+        "Embeddable onboarding components"
+      ],
+      "best_for": "Platforms that want to offer full-service payroll.",
+      "website": "https://www.checkhq.com/",
+      "docs": "https://docs.checkhq.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "embedded-payroll",
+      "category_name": "Embedded Payroll",
+      "page": "apis/gusto-embedded.md",
+      "id": "gusto-embedded",
+      "name": "Gusto Embedded Payroll",
+      "provider": "Gusto",
+      "summary": "Gusto's payroll engine offered as an API for platforms.",
+      "capabilities": [
+        "Payroll runs",
+        "Tax filings",
+        "Employee onboarding",
+        "Prebuilt UI flows"
+      ],
+      "best_for": "Platforms that want a well-known payroll engine behind their brand.",
+      "website": "https://gusto.com/",
+      "docs": "https://docs.gusto.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "embedded-payroll",
+      "category_name": "Embedded Payroll",
+      "page": "apis/zeal.md",
+      "id": "zeal",
+      "name": "Zeal",
+      "provider": "Zeal",
+      "summary": "Embedded payroll API for W-2 employees and 1099 contractors.",
+      "capabilities": [
+        "W-2 and 1099 payroll",
+        "Tax filing",
+        "Worker onboarding"
+      ],
+      "best_for": "Workforce platforms paying hourly and gig workers.",
+      "website": "https://www.zeal.com/",
+      "docs": "https://www.zeal.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "accounting-integrations",
+      "category_name": "Accounting Integrations",
+      "page": "apis/codat.md",
+      "id": "codat",
+      "name": "Codat",
+      "provider": "Codat",
+      "summary": "Business data connectivity for banks and lenders across accounting, banking and commerce platforms.",
+      "capabilities": [
+        "Bank feeds into accounting software",
+        "Bill pay and expense sync",
+        "Lending data and underwriting",
+        "Spend insights"
+      ],
+      "best_for": "Commercial banks and lenders working with small business data.",
+      "website": "https://www.codat.io/",
+      "docs": "https://docs.codat.io/",
+      "coverage": "US + global",
+      "notes": [
+        "Codat now leads with packaged products for commercial banks. Confirm with Codat whether its general-purpose Accounting API is open to new customers."
+      ]
+    },
+    {
+      "category": "accounting-integrations",
+      "category_name": "Accounting Integrations",
+      "page": "apis/merge.md",
+      "id": "merge",
+      "name": "Merge",
+      "provider": "Merge",
+      "summary": "Unified API covering accounting, HR, recruiting, CRM and other software categories.",
+      "capabilities": [
+        "Unified accounting data model",
+        "HRIS and payroll data",
+        "Hosted account linking"
+      ],
+      "best_for": "B2B SaaS that needs many integrations through one API.",
+      "website": "https://www.merge.dev/",
+      "docs": "https://docs.merge.dev/",
+      "pricing": "https://www.merge.dev/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "accounting-integrations",
+      "category_name": "Accounting Integrations",
+      "page": "apis/netsuite.md",
+      "id": "netsuite",
+      "name": "NetSuite",
+      "provider": "Oracle",
+      "owner": "Oracle",
+      "summary": "Oracle NetSuite ERP, with REST and SOAP web services for reading and writing financial records.",
+      "capabilities": [
+        "REST and SOAP web services",
+        "Financial records and transactions",
+        "Custom records and scripts"
+      ],
+      "best_for": "Integrations with mid-market and enterprise finance teams.",
+      "website": "https://www.netsuite.com/",
+      "docs": "https://www.netsuite.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "accounting-integrations",
+      "category_name": "Accounting Integrations",
+      "page": "apis/quickbooks-online.md",
+      "id": "quickbooks-online",
+      "name": "QuickBooks Online API",
+      "provider": "Intuit",
+      "owner": "Intuit",
+      "summary": "Read and write accounting data in QuickBooks Online, the most common small business ledger in the US.",
+      "capabilities": [
+        "Invoices, bills and payments",
+        "Customers, vendors and accounts",
+        "Reports",
+        "Webhooks"
+      ],
+      "best_for": "Products serving US small businesses.",
+      "website": "https://quickbooks.intuit.com/",
+      "docs": "https://developer.intuit.com/app/developer/qbo/docs/get-started",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "accounting-integrations",
+      "category_name": "Accounting Integrations",
+      "page": "apis/rutter.md",
+      "id": "rutter",
+      "name": "Rutter",
+      "provider": "Rutter",
+      "summary": "Unified API for commerce, accounting and payments platforms.",
+      "capabilities": [
+        "Commerce platform data",
+        "Accounting read and write",
+        "Payment processor data"
+      ],
+      "best_for": "Lenders and fintechs serving online merchants.",
+      "website": "https://www.rutter.com/",
+      "docs": "https://docs.rutter.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "accounting-integrations",
+      "category_name": "Accounting Integrations",
+      "page": "apis/xero.md",
+      "id": "xero",
+      "name": "Xero API",
+      "provider": "Xero",
+      "summary": "Read and write accounting data in Xero.",
+      "capabilities": [
+        "Invoices, bills and payments",
+        "Bank transactions",
+        "Contacts and accounts",
+        "Reports"
+      ],
+      "best_for": "Products serving small businesses that use Xero.",
+      "website": "https://www.xero.com/",
+      "docs": "https://developer.xero.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payables",
+      "category_name": "Payables",
+      "page": "apis/bill.md",
+      "id": "bill",
+      "name": "BILL",
+      "provider": "BILL",
+      "summary": "Accounts payable and receivable automation with APIs for bills, payments and vendors.",
+      "capabilities": [
+        "Bills and approvals",
+        "Vendor payments",
+        "Receivables and invoicing"
+      ],
+      "best_for": "Products embedding small business bill pay.",
+      "website": "https://www.bill.com/",
+      "docs": "https://developer.bill.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payables",
+      "category_name": "Payables",
+      "page": "apis/routable.md",
+      "id": "routable",
+      "name": "Routable",
+      "provider": "Routable",
+      "summary": "Accounts payable and mass payout platform with an API.",
+      "capabilities": [
+        "Vendor onboarding",
+        "Mass payouts",
+        "Tax form collection"
+      ],
+      "best_for": "Companies paying many vendors or contractors.",
+      "website": "https://routable.com/",
+      "docs": "https://routable.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payables",
+      "category_name": "Payables",
+      "page": "apis/tipalti.md",
+      "id": "tipalti",
+      "name": "Tipalti",
+      "provider": "Tipalti",
+      "summary": "Payables automation covering supplier onboarding, tax forms and global payments.",
+      "capabilities": [
+        "Supplier onboarding portal",
+        "Tax form collection",
+        "Global payments",
+        "Invoice processing"
+      ],
+      "best_for": "Finance teams paying suppliers worldwide.",
+      "website": "https://tipalti.com/",
+      "docs": "https://tipalti.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payouts",
+      "category_name": "Payouts",
+      "page": "apis/mastercard-move.md",
+      "id": "mastercard-move",
+      "name": "Mastercard Move",
+      "provider": "Mastercard",
+      "summary": "Mastercard's money movement services for sending funds to cards, accounts and wallets.",
+      "capabilities": [
+        "Push payments to cards",
+        "Cross-border transfers",
+        "Account and wallet payouts"
+      ],
+      "best_for": "Payout programs that need network reach.",
+      "website": "https://developer.mastercard.com/",
+      "docs": "https://developer.mastercard.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payouts",
+      "category_name": "Payouts",
+      "page": "apis/payoneer.md",
+      "id": "payoneer",
+      "name": "Payoneer",
+      "provider": "Payoneer",
+      "summary": "Cross-border payouts and receiving accounts for marketplaces and freelancers.",
+      "capabilities": [
+        "Mass payouts",
+        "Receiving accounts in several currencies",
+        "Payee onboarding"
+      ],
+      "best_for": "Marketplaces paying sellers and freelancers abroad.",
+      "website": "https://www.payoneer.com/",
+      "docs": "https://www.payoneer.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payouts",
+      "category_name": "Payouts",
+      "page": "apis/tabapay.md",
+      "id": "tabapay",
+      "name": "TabaPay",
+      "provider": "TabaPay",
+      "summary": "Unified payments API with instant push-to-card and account-to-account payouts.",
+      "capabilities": [
+        "Push-to-card payouts",
+        "Pull from card",
+        "Account-to-account payments"
+      ],
+      "best_for": "Apps offering instant payouts or withdrawals.",
+      "website": "https://tabapay.com/",
+      "docs": "https://tabapay.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payouts",
+      "category_name": "Payouts",
+      "page": "apis/trolley.md",
+      "id": "trolley",
+      "name": "Trolley",
+      "provider": "Trolley",
+      "summary": "Payout platform for paying creators, sellers and contractors, with tax form collection.",
+      "capabilities": [
+        "Global payouts",
+        "Recipient onboarding",
+        "Tax form collection"
+      ],
+      "best_for": "Platforms paying creators and contractors.",
+      "website": "https://trolley.com/",
+      "docs": "https://developers.trolley.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payouts",
+      "category_name": "Payouts",
+      "page": "apis/visa-direct.md",
+      "id": "visa-direct",
+      "name": "Visa Direct",
+      "provider": "Visa",
+      "summary": "Visa's real-time push payments to cards and accounts.",
+      "capabilities": [
+        "Push-to-card payouts",
+        "Cross-border payouts",
+        "Account and wallet payouts"
+      ],
+      "best_for": "Payout programs that need instant delivery to cards.",
+      "website": "https://developer.visa.com/capabilities/visa_direct",
+      "docs": "https://developer.visa.com/capabilities/visa_direct",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payouts",
+      "category_name": "Payouts",
+      "page": "apis/wise-platform.md",
+      "id": "wise-platform",
+      "name": "Wise Platform",
+      "provider": "Wise",
+      "summary": "Cross-border payments infrastructure from Wise for banks and businesses.",
+      "capabilities": [
+        "International transfers",
+        "Multi-currency accounts",
+        "Exchange rates"
+      ],
+      "best_for": "Banks and fintechs adding international payments.",
+      "website": "https://wise.com/",
+      "docs": "https://docs.wise.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/chargebee.md",
+      "id": "chargebee",
+      "name": "Chargebee",
+      "provider": "Chargebee",
+      "summary": "Subscription billing and revenue management for SaaS and subscription businesses.",
+      "capabilities": [
+        "Subscriptions and plans",
+        "Invoicing and dunning",
+        "Revenue recognition"
+      ],
+      "best_for": "Subscription businesses that want billing operations in one place.",
+      "website": "https://www.chargebee.com/",
+      "docs": "https://apidocs.chargebee.com/docs/api",
+      "pricing": "https://www.chargebee.com/pricing/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/lago.md",
+      "id": "lago",
+      "name": "Lago",
+      "provider": "Lago",
+      "summary": "Open-source metering and usage-based billing, self-hosted or in the cloud.",
+      "capabilities": [
+        "Usage metering",
+        "Usage-based and hybrid pricing",
+        "Invoicing",
+        "Self-hosting"
+      ],
+      "best_for": "Teams that want to own their billing stack.",
+      "website": "https://www.getlago.com/",
+      "docs": "https://docs.getlago.com/",
+      "pricing": "https://www.getlago.com/pricing",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/maxio.md",
+      "id": "maxio",
+      "name": "Maxio",
+      "provider": "Maxio",
+      "summary": "Billing and financial operations for B2B SaaS, formed from Chargify and SaaSOptics.",
+      "capabilities": [
+        "Subscription billing",
+        "Revenue recognition",
+        "SaaS metrics"
+      ],
+      "best_for": "B2B SaaS finance teams.",
+      "website": "https://www.maxio.com/",
+      "docs": "https://www.maxio.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/metronome.md",
+      "id": "metronome",
+      "name": "Metronome",
+      "provider": "Stripe",
+      "owner": "Stripe",
+      "summary": "Usage-based billing that turns raw product events into billable metrics and invoices.",
+      "capabilities": [
+        "High-volume usage metering",
+        "Contracts, credits and commits",
+        "Invoicing"
+      ],
+      "best_for": "AI and infrastructure companies with complex usage pricing.",
+      "website": "https://metronome.com/",
+      "docs": "https://docs.metronome.com/",
+      "coverage": "US + global",
+      "notes": [
+        "Stripe completed its acquisition of Metronome and is combining it with Stripe Billing."
+      ]
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/orb.md",
+      "id": "orb",
+      "name": "Orb",
+      "provider": "Orb",
+      "summary": "Usage-based billing with real-time metering and invoicing.",
+      "capabilities": [
+        "Event ingestion and metering",
+        "Flexible pricing models",
+        "Invoicing"
+      ],
+      "best_for": "Software companies moving to usage-based pricing.",
+      "website": "https://www.withorb.com/",
+      "docs": "https://docs.withorb.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/recurly.md",
+      "id": "recurly",
+      "name": "Recurly",
+      "provider": "Recurly",
+      "summary": "Subscription billing and recurring payments management.",
+      "capabilities": [
+        "Subscriptions and plans",
+        "Dunning and churn recovery",
+        "Revenue recognition"
+      ],
+      "best_for": "Consumer and B2B subscription businesses.",
+      "website": "https://recurly.com/",
+      "docs": "https://recurly.com/developers/",
+      "pricing": "https://recurly.com/pricing/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/stripe-billing.md",
+      "id": "stripe-billing",
+      "name": "Stripe Billing",
+      "provider": "Stripe",
+      "summary": "Subscriptions, invoicing and usage-based billing on Stripe.",
+      "capabilities": [
+        "Subscriptions and invoicing",
+        "Usage-based billing",
+        "Customer portal",
+        "Revenue recovery"
+      ],
+      "best_for": "Companies already processing payments on Stripe.",
+      "website": "https://stripe.com/billing",
+      "docs": "https://docs.stripe.com/billing",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "billing",
+      "category_name": "Subscription Billing",
+      "page": "apis/zuora.md",
+      "id": "zuora",
+      "name": "Zuora",
+      "provider": "Zuora",
+      "summary": "Enterprise subscription management and billing.",
+      "capabilities": [
+        "Subscription management",
+        "Billing and invoicing",
+        "Revenue recognition"
+      ],
+      "best_for": "Large enterprises with complex subscription models.",
+      "website": "https://www.zuora.com/",
+      "docs": "https://developer.zuora.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "sales-tax",
+      "category_name": "Sales Tax",
+      "page": "apis/anrok.md",
+      "id": "anrok",
+      "name": "Anrok",
+      "provider": "Anrok",
+      "summary": "Sales tax and VAT for software companies.",
+      "capabilities": [
+        "Tax calculation for SaaS",
+        "Nexus monitoring",
+        "Filing"
+      ],
+      "best_for": "SaaS companies selling across states and countries.",
+      "website": "https://www.anrok.com/",
+      "docs": "https://www.anrok.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "sales-tax",
+      "category_name": "Sales Tax",
+      "page": "apis/avalara.md",
+      "id": "avalara",
+      "name": "Avalara",
+      "provider": "Avalara",
+      "summary": "Sales tax calculation, filing and exemption certificate management.",
+      "capabilities": [
+        "Real-time tax calculation",
+        "Returns filing",
+        "Exemption certificate management"
+      ],
+      "best_for": "Businesses with complex sales tax obligations.",
+      "website": "https://www.avalara.com/",
+      "docs": "https://developer.avalara.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "sales-tax",
+      "category_name": "Sales Tax",
+      "page": "apis/stripe-tax.md",
+      "id": "stripe-tax",
+      "name": "Stripe Tax",
+      "provider": "Stripe",
+      "summary": "Sales tax, VAT and GST calculation and collection on Stripe.",
+      "capabilities": [
+        "Tax calculation at checkout",
+        "Registration monitoring",
+        "Reporting for filing"
+      ],
+      "best_for": "Businesses already on Stripe.",
+      "website": "https://stripe.com/tax",
+      "docs": "https://docs.stripe.com/tax",
+      "pricing": "https://stripe.com/pricing",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "sales-tax",
+      "category_name": "Sales Tax",
+      "page": "apis/taxjar.md",
+      "id": "taxjar",
+      "name": "TaxJar",
+      "provider": "Stripe",
+      "owner": "Stripe",
+      "summary": "Sales tax calculation, reporting and filing for US ecommerce.",
+      "capabilities": [
+        "Sales tax calculation",
+        "Nexus insights",
+        "Automated filing"
+      ],
+      "best_for": "US online sellers.",
+      "website": "https://www.taxjar.com/",
+      "docs": "https://developers.taxjar.com/api/reference/",
+      "pricing": "https://www.taxjar.com/pricing",
+      "coverage": "US"
+    },
+    {
+      "category": "sales-tax",
+      "category_name": "Sales Tax",
+      "page": "apis/vertex.md",
+      "id": "vertex",
+      "name": "Vertex",
+      "provider": "Vertex",
+      "summary": "Enterprise indirect tax calculation and compliance.",
+      "capabilities": [
+        "Indirect tax calculation",
+        "Returns and compliance",
+        "ERP connectors"
+      ],
+      "best_for": "Large enterprises.",
+      "website": "https://www.vertexinc.com/",
+      "docs": "https://www.vertexinc.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "brokerage",
+      "category_name": "Brokerage Infrastructure",
+      "page": "apis/alpaca.md",
+      "id": "alpaca",
+      "name": "Alpaca",
+      "provider": "Alpaca",
+      "summary": "Trading API for US stocks, ETFs, options and crypto, plus a Broker API for building investing apps.",
+      "capabilities": [
+        "Trading API for algorithmic trading",
+        "Broker API for opening customer accounts",
+        "Paper trading",
+        "Market data"
+      ],
+      "best_for": "Investing apps and algorithmic traders.",
+      "website": "https://alpaca.markets/",
+      "docs": "https://docs.alpaca.markets/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "brokerage",
+      "category_name": "Brokerage Infrastructure",
+      "page": "apis/apex-fintech.md",
+      "id": "apex-fintech",
+      "name": "Apex Fintech Solutions",
+      "provider": "Apex Fintech Solutions",
+      "summary": "Clearing, custody and investing infrastructure; Apex Ascend is its cloud-native API platform.",
+      "capabilities": [
+        "Account opening",
+        "Trading, clearing and custody",
+        "Retirement and alternative investments"
+      ],
+      "best_for": "Brokerages and wealth platforms at scale.",
+      "website": "https://apexfintechsolutions.com/",
+      "docs": "https://apexfintechsolutions.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "brokerage",
+      "category_name": "Brokerage Infrastructure",
+      "page": "apis/drivewealth.md",
+      "id": "drivewealth",
+      "name": "DriveWealth",
+      "provider": "DriveWealth",
+      "summary": "Brokerage-as-a-Service API for fractional US equities, options and other assets, used by apps worldwide.",
+      "capabilities": [
+        "Account opening",
+        "Fractional equities trading",
+        "Options trading",
+        "Fixed income access"
+      ],
+      "best_for": "Apps outside the US offering US stock investing.",
+      "website": "https://www.drivewealth.com/",
+      "docs": "https://developer.drivewealth.com/",
+      "coverage": "US + global",
+      "notes": [
+        "Added options trading to its API in February 2026."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/schwab-trader-api.md",
+      "id": "schwab-trader-api",
+      "name": "Charles Schwab Trader API",
+      "provider": "Charles Schwab",
+      "summary": "Schwab's APIs for trading and market data on Schwab accounts, which replaced the TD Ameritrade API.",
+      "capabilities": [
+        "Order placement",
+        "Accounts, balances and positions",
+        "Quotes, price history and option chains",
+        "Individual and commercial (third-party app) access"
+      ],
+      "best_for": "Tools built for Schwab account holders.",
+      "website": "https://developer.schwab.com/",
+      "docs": "https://developer.schwab.com/",
+      "coverage": "US",
+      "notes": [
+        "Third-party apps apply for commercial Trader API access on the Schwab developer portal."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/etrade.md",
+      "id": "etrade",
+      "name": "E*TRADE API",
+      "provider": "E*TRADE from Morgan Stanley",
+      "owner": "Morgan Stanley",
+      "summary": "REST API for E*TRADE customers and the apps they authorize to read accounts, get market data and place orders.",
+      "capabilities": [
+        "Account balances, positions and transactions",
+        "Quotes and option chains",
+        "Order preview, placement and cancellation",
+        "Sandbox environment"
+      ],
+      "best_for": "Tools built for E*TRADE account holders.",
+      "website": "https://us.etrade.com/",
+      "docs": "https://developer.etrade.com/getting-started",
+      "coverage": "US",
+      "notes": [
+        "Authorization uses OAuth 1.0a, not OAuth 2.0."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/interactive-brokers.md",
+      "id": "interactive-brokers",
+      "name": "Interactive Brokers API",
+      "provider": "Interactive Brokers",
+      "summary": "Web API (REST and WebSocket), TWS socket API and FIX for trading and managing IBKR accounts across 175 markets in 40 countries.",
+      "capabilities": [
+        "Web API: REST with OAuth 2.0, plus WebSocket streaming",
+        "Account Management API for advisors and introducing brokers",
+        "TWS API libraries for Python, Java, C++ and C#",
+        "FIX connectivity for institutional order flow",
+        "Flex Web Service for automated statements and reports",
+        "Stocks, options, futures, currencies, bonds and funds"
+      ],
+      "best_for": "Algorithmic traders, advisors and fintechs that need global, multi-asset access.",
+      "website": "https://www.interactivebrokers.com/en/trading/ib-api.php",
+      "docs": "https://www.interactivebrokers.com/campus/ibkr-api-page/getting-started/",
+      "coverage": "US + global",
+      "notes": [
+        "The TWS API connects through a running Trader Workstation or IB Gateway session.",
+        "The Web API also covers account opening, funding and reporting for advisors and brokers, not just trading.",
+        "Through SnapTrade, IBKR connections are read-only.",
+        "A free paper trading account lets you test orders against simulated fills before going live."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/public-api.md",
+      "id": "public-api",
+      "name": "Public API",
+      "provider": "Public.com",
+      "summary": "Trading API for Public.com accounts covering stocks, ETFs, options with multi-leg orders, and crypto.",
+      "capabilities": [
+        "Stock, ETF and options orders, including multi-leg",
+        "Crypto trading",
+        "Real-time quotes, balances and portfolio data",
+        "Python SDK, command-line tool and MCP server"
+      ],
+      "best_for": "Traders automating strategies, and partners embedding Public.",
+      "website": "https://public.com/api",
+      "docs": "https://public.com/api/docs",
+      "coverage": "US",
+      "notes": [
+        "Public says the API is free to use, with no per-call fees.",
+        "The Individual API is for personal, non-commercial use; businesses integrate through Public's partner program."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/robinhood-crypto.md",
+      "id": "robinhood-crypto",
+      "name": "Robinhood Crypto Trading API",
+      "provider": "Robinhood",
+      "summary": "Official API for US Robinhood Crypto customers to read market data and account details and place crypto orders.",
+      "capabilities": [
+        "Best bid, ask and estimated execution prices",
+        "Holdings and buying power",
+        "Place and cancel crypto orders",
+        "Fee-tier order placement on v2"
+      ],
+      "best_for": "Automating crypto trading on a Robinhood account.",
+      "website": "https://robinhood.com/us/en/support/articles/crypto-api/",
+      "docs": "https://docs.robinhood.com/crypto/trading/",
+      "coverage": "US",
+      "notes": [
+        "Covers crypto only; stock and options trading are not part of this API.",
+        "Requests are signed with an Ed25519 key that you register in your Robinhood account."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/snaptrade.md",
+      "id": "snaptrade",
+      "name": "SnapTrade",
+      "provider": "SnapTrade",
+      "summary": "Unified brokerage API that lets users connect accounts at many retail brokers for holdings data and, where supported, trading.",
+      "capabilities": [
+        "Holdings, balances and transactions across brokers",
+        "Trading at brokers that allow it",
+        "Hosted connection portal that handles broker sign-in",
+        "Normalized data model across brokers"
+      ],
+      "best_for": "Portfolio and investing apps that need many brokers through one integration.",
+      "website": "https://snaptrade.com/",
+      "docs": "https://docs.snaptrade.com/",
+      "coverage": "US + global",
+      "notes": [
+        "Trading support varies by broker; for example, Schwab and E*TRADE allow trading while Interactive Brokers is read-only.",
+        "For Schwab, you apply for your own Schwab API credentials and share them with SnapTrade."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/tastytrade.md",
+      "id": "tastytrade",
+      "name": "tastytrade Open API",
+      "provider": "tastytrade",
+      "summary": "REST API for trading stocks, options and futures on tastytrade accounts, with streaming market and account data.",
+      "capabilities": [
+        "Orders, including multi-leg options",
+        "Accounts, balances and positions",
+        "Streaming market data through DXLink",
+        "Streaming account updates",
+        "Sandbox environment"
+      ],
+      "best_for": "Options-focused trading tools.",
+      "website": "https://tastytrade.com/api/",
+      "docs": "https://developer.tastytrade.com/docs/",
+      "sandbox": "self-serve",
+      "coverage": "US",
+      "notes": [
+        "Apps authenticate with an OAuth client registered with tastytrade.",
+        "The sandbox resets every 24 hours and serves 15-minute delayed quotes."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/tradestation.md",
+      "id": "tradestation",
+      "name": "TradeStation API",
+      "provider": "TradeStation",
+      "summary": "REST API for trading equities, options and futures on TradeStation, with HTTP streaming for quotes, orders and positions.",
+      "capabilities": [
+        "Equities, options and futures with one API key",
+        "Streaming quotes, orders and positions",
+        "Simulated trading environment",
+        "FIX connectivity for institutions"
+      ],
+      "best_for": "Trading platforms and algorithmic traders.",
+      "website": "https://developer.tradestation.com/",
+      "docs": "https://api.tradestation.com/docs/",
+      "coverage": "US",
+      "notes": [
+        "Fintechs request access through TradeStation's developer business team; individual clients can use the API for their own trading.",
+        "API v3 is current; v2 endpoints are still available."
+      ]
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/tradier.md",
+      "id": "tradier",
+      "name": "Tradier",
+      "provider": "Tradier",
+      "summary": "Brokerage API for equities and options trading.",
+      "capabilities": [
+        "Equities and options trading",
+        "Market data",
+        "Account management"
+      ],
+      "best_for": "Trading platforms and options tools.",
+      "website": "https://tradier.com/",
+      "docs": "https://docs.tradier.com/",
+      "sandbox": "self-serve",
+      "coverage": "US"
+    },
+    {
+      "category": "broker-trading",
+      "category_name": "Broker Trading APIs",
+      "page": "apis/webull-openapi.md",
+      "id": "webull-openapi",
+      "name": "Webull OpenAPI",
+      "provider": "Webull",
+      "summary": "Trading, market data and broker APIs from Webull covering stocks, options, futures, crypto and event contracts.",
+      "capabilities": [
+        "Trading API across stocks, options, futures, crypto and event contracts",
+        "Market Data API over HTTP, with MQTT streaming",
+        "Broker API for onboarding, accounts and funding",
+        "Official Python and Java SDKs"
+      ],
+      "best_for": "Quant traders and platforms building on Webull.",
+      "website": "https://www.webull.com/open-api",
+      "docs": "https://developer.webull.com/apis/docs",
+      "coverage": "US + global",
+      "notes": [
+        "Individuals apply for API access from the OpenAPI Management section after opening a Webull US account."
+      ]
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/alpha-vantage.md",
+      "id": "alpha-vantage",
+      "name": "Alpha Vantage",
+      "provider": "Alpha Vantage",
+      "summary": "Stock, forex, crypto and economic data APIs with a free tier.",
+      "capabilities": [
+        "Historical and intraday prices",
+        "Fundamentals",
+        "Technical indicators"
+      ],
+      "best_for": "Prototypes and small projects.",
+      "website": "https://www.alphavantage.co/",
+      "docs": "https://www.alphavantage.co/documentation/",
+      "pricing": "https://www.alphavantage.co/premium/",
+      "sandbox": "free-tier",
+      "coverage": "US + global"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/databento.md",
+      "id": "databento",
+      "name": "Databento",
+      "provider": "Databento",
+      "summary": "Market data for equities, options and futures, sourced directly from exchanges.",
+      "capabilities": [
+        "Real-time and historical tick data",
+        "Order book data",
+        "Usage-based pricing"
+      ],
+      "best_for": "Quant teams that need exchange-grade data.",
+      "website": "https://databento.com/",
+      "docs": "https://databento.com/docs",
+      "pricing": "https://databento.com/pricing",
+      "coverage": "US"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/financial-modeling-prep.md",
+      "id": "financial-modeling-prep",
+      "name": "Financial Modeling Prep",
+      "provider": "Financial Modeling Prep",
+      "summary": "Fundamentals, financial statements and price data APIs.",
+      "capabilities": [
+        "Financial statements",
+        "Prices and quotes",
+        "Company profiles"
+      ],
+      "best_for": "Research and analytics apps.",
+      "website": "https://site.financialmodelingprep.com/",
+      "docs": "https://site.financialmodelingprep.com/developer/docs",
+      "sandbox": "free-tier",
+      "coverage": "US + global"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/finnhub.md",
+      "id": "finnhub",
+      "name": "Finnhub",
+      "provider": "Finnhub",
+      "summary": "Real-time and fundamental market data with a free tier.",
+      "capabilities": [
+        "Real-time quotes",
+        "Fundamentals",
+        "News and alternative data"
+      ],
+      "best_for": "Apps that need broad data coverage on a budget.",
+      "website": "https://finnhub.io/",
+      "docs": "https://finnhub.io/docs/api",
+      "pricing": "https://finnhub.io/pricing",
+      "sandbox": "free-tier",
+      "coverage": "US + global"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/intrinio.md",
+      "id": "intrinio",
+      "name": "Intrinio",
+      "provider": "Intrinio",
+      "summary": "Financial data feeds for stocks, options, ETFs and fundamentals.",
+      "capabilities": [
+        "Real-time and delayed prices",
+        "Options data",
+        "Fundamentals"
+      ],
+      "best_for": "Fintech apps that need licensed data feeds.",
+      "website": "https://intrinio.com/",
+      "docs": "https://docs.intrinio.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/massive.md",
+      "id": "massive",
+      "name": "Massive",
+      "provider": "Massive.com",
+      "formerly": "Polygon.io",
+      "summary": "Real-time and historical market data for stocks, options, indices, forex and crypto.",
+      "capabilities": [
+        "REST and WebSocket APIs",
+        "Trades, quotes and aggregates",
+        "Options data",
+        "Reference data"
+      ],
+      "best_for": "Developers building trading and analytics apps.",
+      "website": "https://massive.com/",
+      "docs": "https://massive.com/docs",
+      "pricing": "https://massive.com/pricing",
+      "sandbox": "free-tier",
+      "coverage": "US + global",
+      "notes": [
+        "Renamed from Polygon.io on October 30, 2025. api.polygon.io keeps working alongside api.massive.com."
+      ]
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/nasdaq-data-link.md",
+      "id": "nasdaq-data-link",
+      "name": "Nasdaq Data Link",
+      "provider": "Nasdaq",
+      "summary": "Financial, economic and alternative datasets from Nasdaq and partners.",
+      "capabilities": [
+        "Time series datasets",
+        "Table datasets",
+        "Free and premium data"
+      ],
+      "best_for": "Research and quant teams.",
+      "website": "https://data.nasdaq.com/",
+      "docs": "https://docs.data.nasdaq.com/",
+      "sandbox": "free-tier",
+      "coverage": "US + global"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/tiingo.md",
+      "id": "tiingo",
+      "name": "Tiingo",
+      "provider": "Tiingo",
+      "summary": "End-of-day, intraday and fundamental data with a free tier.",
+      "capabilities": [
+        "End-of-day and intraday prices",
+        "Fundamentals",
+        "News feed"
+      ],
+      "best_for": "Individual developers and small teams.",
+      "website": "https://www.tiingo.com/",
+      "docs": "https://www.tiingo.com/documentation/general/overview",
+      "sandbox": "free-tier",
+      "coverage": "US + global"
+    },
+    {
+      "category": "market-data",
+      "category_name": "Market Data",
+      "page": "apis/twelve-data.md",
+      "id": "twelve-data",
+      "name": "Twelve Data",
+      "provider": "Twelve Data",
+      "summary": "Stock, forex and crypto data over REST and WebSocket, with a free tier.",
+      "capabilities": [
+        "Real-time and historical prices",
+        "Technical indicators",
+        "WebSocket streaming"
+      ],
+      "best_for": "Apps that need multi-asset data quickly.",
+      "website": "https://twelvedata.com/",
+      "docs": "https://twelvedata.com/docs",
+      "pricing": "https://twelvedata.com/pricing",
+      "sandbox": "free-tier",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/anchorage-digital.md",
+      "id": "anchorage-digital",
+      "name": "Anchorage Digital",
+      "provider": "Anchorage Digital",
+      "summary": "Federally chartered crypto bank offering custody, trading and stablecoin infrastructure.",
+      "capabilities": [
+        "Institutional custody",
+        "Trading",
+        "Stablecoin services"
+      ],
+      "best_for": "Institutions that need a regulated custodian.",
+      "website": "https://www.anchorage.com/",
+      "docs": "https://www.anchorage.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/bitgo.md",
+      "id": "bitgo",
+      "name": "BitGo",
+      "provider": "BitGo",
+      "summary": "Custody and wallet infrastructure for digital assets.",
+      "capabilities": [
+        "Multi-signature wallets",
+        "Qualified custody",
+        "Trading and settlement"
+      ],
+      "best_for": "Exchanges and platforms holding customer crypto.",
+      "website": "https://www.bitgo.com/",
+      "docs": "https://developers.bitgo.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/bridge.md",
+      "id": "bridge",
+      "name": "Bridge",
+      "provider": "Stripe",
+      "owner": "Stripe",
+      "summary": "Stablecoin orchestration and issuance APIs, owned by Stripe.",
+      "capabilities": [
+        "Stablecoin to fiat conversion",
+        "Stablecoin issuance",
+        "Wallets and virtual accounts"
+      ],
+      "best_for": "Companies moving money with stablecoins.",
+      "website": "https://www.bridge.xyz/",
+      "docs": "https://apidocs.bridge.xyz/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/circle.md",
+      "id": "circle",
+      "name": "Circle",
+      "provider": "Circle",
+      "summary": "USDC issuer with APIs for stablecoin payments, wallets and cross-chain transfers.",
+      "capabilities": [
+        "USDC minting and redemption",
+        "Programmable wallets",
+        "Cross-chain transfers"
+      ],
+      "best_for": "Apps building on USDC.",
+      "website": "https://www.circle.com/",
+      "docs": "https://developers.circle.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/coinbase-developer-platform.md",
+      "id": "coinbase-developer-platform",
+      "name": "Coinbase Developer Platform",
+      "provider": "Coinbase",
+      "summary": "Wallet, onchain payments, trading and onramp APIs from Coinbase.",
+      "capabilities": [
+        "Embedded wallets",
+        "Onramp and offramp",
+        "Onchain payments",
+        "Trading"
+      ],
+      "best_for": "Apps adding crypto features quickly.",
+      "website": "https://www.coinbase.com/developer-platform",
+      "docs": "https://docs.cdp.coinbase.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/fireblocks.md",
+      "id": "fireblocks",
+      "name": "Fireblocks",
+      "provider": "Fireblocks",
+      "summary": "Platform for digital asset custody, transfers and tokenization.",
+      "capabilities": [
+        "MPC wallets",
+        "Asset transfers",
+        "Tokenization"
+      ],
+      "best_for": "Financial institutions handling digital assets.",
+      "website": "https://www.fireblocks.com/",
+      "docs": "https://developers.fireblocks.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/paxos.md",
+      "id": "paxos",
+      "name": "Paxos",
+      "provider": "Paxos",
+      "summary": "Regulated blockchain infrastructure for stablecoins, crypto brokerage and tokenization.",
+      "capabilities": [
+        "Crypto brokerage",
+        "Stablecoin issuance",
+        "Tokenization"
+      ],
+      "best_for": "Fintechs and banks offering crypto to customers.",
+      "website": "https://www.paxos.com/",
+      "docs": "https://docs.paxos.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "digital-assets",
+      "category_name": "Digital Assets",
+      "page": "apis/zero-hash.md",
+      "id": "zero-hash",
+      "name": "Zero Hash",
+      "provider": "Zero Hash",
+      "summary": "Embedded crypto, stablecoin and tokenization infrastructure for fintechs and banks.",
+      "capabilities": [
+        "Crypto buying and selling",
+        "Stablecoin payments",
+        "Custody and settlement"
+      ],
+      "best_for": "Fintechs adding crypto under someone else's licenses.",
+      "website": "https://zerohash.com/",
+      "docs": "https://docs.zerohash.com/",
+      "coverage": "US + global",
+      "notes": [
+        "Stayed independent after acquisition talks with Mastercard ended in January 2026."
+      ]
+    },
+    {
+      "category": "business-finance",
+      "category_name": "Business Finance Platforms",
+      "page": "apis/brex.md",
+      "id": "brex",
+      "name": "Brex API",
+      "provider": "Brex",
+      "summary": "APIs for Brex customers covering cards, expenses, payments and accounting data.",
+      "capabilities": [
+        "Cards and spend limits",
+        "Expenses and receipts",
+        "Payments"
+      ],
+      "best_for": "Companies on Brex automating finance workflows.",
+      "website": "https://www.brex.com/",
+      "docs": "https://developer.brex.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "business-finance",
+      "category_name": "Business Finance Platforms",
+      "page": "apis/mercury.md",
+      "id": "mercury",
+      "name": "Mercury API",
+      "provider": "Mercury",
+      "summary": "API access to Mercury business bank accounts for payments, transactions and statements.",
+      "capabilities": [
+        "Send payments",
+        "Read transactions and balances",
+        "Manage recipients"
+      ],
+      "best_for": "Startups on Mercury automating banking tasks.",
+      "website": "https://mercury.com/",
+      "docs": "https://docs.mercury.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "business-finance",
+      "category_name": "Business Finance Platforms",
+      "page": "apis/ramp.md",
+      "id": "ramp",
+      "name": "Ramp API",
+      "provider": "Ramp",
+      "summary": "APIs for Ramp corporate cards, expenses, bills and accounting sync.",
+      "capabilities": [
+        "Cards and spend limits",
+        "Transactions and receipts",
+        "Bills",
+        "Accounting sync"
+      ],
+      "best_for": "Companies on Ramp building custom finance automation.",
+      "website": "https://ramp.com/",
+      "docs": "https://docs.ramp.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "transaction-enrichment",
+      "category_name": "Transaction Enrichment",
+      "page": "apis/heron-data.md",
+      "id": "heron-data",
+      "name": "Heron Data",
+      "provider": "Heron Data",
+      "summary": "Transaction and document data processing for small business lenders.",
+      "capabilities": [
+        "Bank statement parsing",
+        "Transaction categorization",
+        "Underwriting metrics"
+      ],
+      "best_for": "Small business lenders and brokers.",
+      "website": "https://www.herondata.io/",
+      "docs": "https://www.herondata.io/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "transaction-enrichment",
+      "category_name": "Transaction Enrichment",
+      "page": "apis/ntropy.md",
+      "id": "ntropy",
+      "name": "Ntropy",
+      "provider": "Ntropy",
+      "summary": "LLM-powered transaction categorization and enrichment, plus bank statement parsing.",
+      "capabilities": [
+        "Merchant identification",
+        "Categorization",
+        "Recurring payment detection",
+        "Bank statement extraction"
+      ],
+      "best_for": "Fintechs cleaning consumer or business transactions.",
+      "website": "https://www.ntropy.com/",
+      "docs": "https://docs.ntropy.com/",
+      "sandbox": "self-serve",
+      "coverage": "US + global"
+    },
+    {
+      "category": "transaction-enrichment",
+      "category_name": "Transaction Enrichment",
+      "page": "apis/spade.md",
+      "id": "spade",
+      "name": "Spade",
+      "provider": "Spade",
+      "summary": "Merchant and transaction enrichment for card issuers and fintechs.",
+      "capabilities": [
+        "Merchant identification",
+        "Categorization",
+        "Location data"
+      ],
+      "best_for": "Card issuers enriching authorizations in real time.",
+      "website": "https://spade.com/",
+      "docs": "https://spade.com/",
+      "coverage": "US"
+    },
+    {
+      "category": "payment-orchestration",
+      "category_name": "Payment Orchestration",
+      "page": "apis/gr4vy.md",
+      "id": "gr4vy",
+      "name": "Gr4vy",
+      "provider": "Gr4vy",
+      "summary": "Cloud payment orchestration with routing, vaulting and checkout.",
+      "capabilities": [
+        "Processor routing",
+        "Card vault",
+        "Hosted checkout"
+      ],
+      "best_for": "Merchants using several processors.",
+      "website": "https://gr4vy.com/",
+      "docs": "https://docs.gr4vy.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payment-orchestration",
+      "category_name": "Payment Orchestration",
+      "page": "apis/primer.md",
+      "id": "primer",
+      "name": "Primer",
+      "provider": "Primer",
+      "summary": "Payment orchestration with workflows for routing, retries and fraud checks.",
+      "capabilities": [
+        "Processor routing and retries",
+        "Workflow builder",
+        "Universal checkout"
+      ],
+      "best_for": "Merchants optimizing authorization rates.",
+      "website": "https://primer.io/",
+      "docs": "https://primer.io/docs",
+      "coverage": "US + global"
+    },
+    {
+      "category": "payment-orchestration",
+      "category_name": "Payment Orchestration",
+      "page": "apis/spreedly.md",
+      "id": "spreedly",
+      "name": "Spreedly",
+      "provider": "Spreedly",
+      "summary": "Payments orchestration with a card vault and connections to many gateways.",
+      "capabilities": [
+        "Card vault",
+        "Connections to many gateways",
+        "Network tokenization"
+      ],
+      "best_for": "Businesses that want processor independence.",
+      "website": "https://www.spreedly.com/",
+      "docs": "https://docs.spreedly.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "tokenization",
+      "category_name": "Tokenization",
+      "page": "apis/basis-theory.md",
+      "id": "basis-theory",
+      "name": "Basis Theory",
+      "provider": "Basis Theory",
+      "summary": "Tokenization platform for storing and using card and personal data without holding it yourself.",
+      "capabilities": [
+        "Card and data vault",
+        "Secure UI elements",
+        "Proxy to third-party APIs"
+      ],
+      "best_for": "Teams reducing PCI scope.",
+      "website": "https://basistheory.com/",
+      "docs": "https://developers.basistheory.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "tokenization",
+      "category_name": "Tokenization",
+      "page": "apis/evervault.md",
+      "id": "evervault",
+      "name": "Evervault",
+      "provider": "Evervault",
+      "summary": "Encryption and tokenization for card and sensitive data.",
+      "capabilities": [
+        "Field-level encryption",
+        "Card vault",
+        "Secure compute"
+      ],
+      "best_for": "Developers handling card data in custom flows.",
+      "website": "https://evervault.com/",
+      "docs": "https://docs.evervault.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "tokenization",
+      "category_name": "Tokenization",
+      "page": "apis/skyflow.md",
+      "id": "skyflow",
+      "name": "Skyflow",
+      "provider": "Skyflow",
+      "summary": "Data privacy vault for PII, card and health data.",
+      "capabilities": [
+        "PII and card vault",
+        "Data residency",
+        "Tokenization and redaction"
+      ],
+      "best_for": "Companies with strict privacy and residency needs.",
+      "website": "https://www.skyflow.com/",
+      "docs": "https://docs.skyflow.com/",
+      "coverage": "US + global"
+    },
+    {
+      "category": "tokenization",
+      "category_name": "Tokenization",
+      "page": "apis/very-good-security.md",
+      "id": "very-good-security",
+      "name": "Very Good Security (VGS)",
+      "provider": "Very Good Security",
+      "summary": "Data vault that tokenizes card and personal data so it never touches your systems.",
+      "capabilities": [
+        "Card and data tokenization",
+        "Inbound and outbound proxies",
+        "Card management"
+      ],
+      "best_for": "Fintechs that want to stay out of PCI scope.",
+      "website": "https://www.verygoodsecurity.com/",
+      "docs": "https://www.verygoodsecurity.com/",
+      "coverage": "US + global"
+    }
+  ]
+}

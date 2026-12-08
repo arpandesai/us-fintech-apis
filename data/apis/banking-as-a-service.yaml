@@ -1,0 +1,78 @@
+# Banking as a Service
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: column
+  name: Column
+  provider: Column N.A.
+  summary: "Nationally chartered bank built for developers, offering accounts, payments and lending infrastructure by API."
+  capabilities:
+    - Accounts and sub-ledgers
+    - ACH, wire and real-time payments
+    - Loan infrastructure
+    - Book transfers
+  best_for: "Fintechs that want to work directly with a chartered bank's API."
+  website: https://column.com/
+  docs: https://docs.column.com/
+  sandbox: self-serve
+  coverage: US
+
+- id: cross-river
+  name: Cross River
+  provider: Cross River Bank
+  summary: "Technology-focused bank providing embedded payments, lending and card infrastructure to fintech partners."
+  capabilities:
+    - Embedded payments
+    - Lending programs
+    - Card programs
+  best_for: "Established fintechs that need a bank partner with API access."
+  website: https://www.crossriver.com/
+  docs: https://www.crossriver.com/
+  coverage: US
+
+- id: synctera
+  name: Synctera
+  provider: Synctera
+  summary: "Banking and payments platform that connects fintechs with sponsor banks and gives both sides compliance tooling."
+  capabilities:
+    - Accounts and ledgers
+    - Card programs
+    - Payments
+    - Compliance and program management
+  best_for: "Companies launching banking or card products with a sponsor bank."
+  website: https://www.synctera.com/
+  docs: https://docs.synctera.com/
+  coverage: US
+  notes:
+    - "Acquired compliance testing platform Cable in April 2026."
+
+- id: treasury-prime
+  name: Treasury Prime
+  provider: Treasury Prime
+  summary: "Embedded banking software that banks use to serve fintech and business clients through APIs."
+  capabilities:
+    - Account opening
+    - ACH, wire and book transfers
+    - Bank-side program oversight
+  best_for: "Banks building embedded banking programs."
+  website: https://www.treasuryprime.com/
+  docs: https://www.treasuryprime.com/
+  coverage: US
+  notes:
+    - "Moved in 2024 to a bank-direct model, in which banks hold the relationships with fintech clients."
+
+- id: unit
+  name: Unit
+  provider: Unit
+  summary: "Embedded financial infrastructure for deposit accounts, cards, payments and lending through partner banks."
+  capabilities:
+    - Deposit and wallet accounts
+    - Debit and charge cards
+    - ACH, wire and book payments
+    - Credit products
+  best_for: "Software companies launching branded financial accounts."
+  website: https://www.unit.co/
+  docs: https://www.unit.co/docs/
+  sandbox: self-serve
+  coverage: US
+  notes:
+    - "Partner banks designate Unit as a service provider that submits payments directly to Fedwire and FedACH."

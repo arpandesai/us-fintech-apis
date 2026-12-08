@@ -1,0 +1,42 @@
+# Payables
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: bill
+  name: BILL
+  provider: BILL
+  summary: "Accounts payable and receivable automation with APIs for bills, payments and vendors."
+  capabilities:
+    - Bills and approvals
+    - Vendor payments
+    - Receivables and invoicing
+  best_for: "Products embedding small business bill pay."
+  website: https://www.bill.com/
+  docs: https://developer.bill.com/
+  coverage: US
+
+- id: routable
+  name: Routable
+  provider: Routable
+  summary: "Accounts payable and mass payout platform with an API."
+  capabilities:
+    - Vendor onboarding
+    - Mass payouts
+    - Tax form collection
+  best_for: "Companies paying many vendors or contractors."
+  website: https://routable.com/
+  docs: https://routable.com/
+  coverage: US
+
+- id: tipalti
+  name: Tipalti
+  provider: Tipalti
+  summary: "Payables automation covering supplier onboarding, tax forms and global payments."
+  capabilities:
+    - Supplier onboarding portal
+    - Tax form collection
+    - Global payments
+    - Invoice processing
+  best_for: "Finance teams paying suppliers worldwide."
+  website: https://tipalti.com/
+  docs: https://tipalti.com/
+  coverage: US + global

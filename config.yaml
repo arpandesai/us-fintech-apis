@@ -1,0 +1,22 @@
+# Site-wide settings used by scripts/build.py
+
+title: US Fintech APIs
+tagline: >-
+  A vendor-neutral directory of the APIs you build US fintech products on:
+  bank data, payments, cards, identity, credit, payroll, brokerage and more.
+
+# Month the whole directory was last reviewed (YYYY-MM).
+reviewed: "2026-12"
+
+# Used for "Suggest an update" links on every API page.
+repo: https://github.com/arpandesai/us-fintech-apis
+
+maintainer:
+  name: Arpan Desai
+  url: https://github.com/arpandesai
+
+# Shown in the README so readers know about any commercial ties. Keep it factual. Delete it to hide the section.
+disclosure: >-
+  The maintainer co-founded FintegrationFS, which builds integrations with many of these
+  providers for its clients and is an official Plaid implementation partner. That does
+  not affect whether or how any provider is listed.

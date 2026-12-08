@@ -1,0 +1,118 @@
+# Subscription Billing
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: chargebee
+  name: Chargebee
+  provider: Chargebee
+  summary: "Subscription billing and revenue management for SaaS and subscription businesses."
+  capabilities:
+    - Subscriptions and plans
+    - Invoicing and dunning
+    - Revenue recognition
+  best_for: "Subscription businesses that want billing operations in one place."
+  website: https://www.chargebee.com/
+  docs: https://apidocs.chargebee.com/docs/api
+  pricing: https://www.chargebee.com/pricing/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: lago
+  name: Lago
+  provider: Lago
+  summary: "Open-source metering and usage-based billing, self-hosted or in the cloud."
+  capabilities:
+    - Usage metering
+    - Usage-based and hybrid pricing
+    - Invoicing
+    - Self-hosting
+  best_for: "Teams that want to own their billing stack."
+  website: https://www.getlago.com/
+  docs: https://docs.getlago.com/
+  pricing: https://www.getlago.com/pricing
+  coverage: US + global
+
+- id: maxio
+  name: Maxio
+  provider: Maxio
+  summary: "Billing and financial operations for B2B SaaS, formed from Chargify and SaaSOptics."
+  capabilities:
+    - Subscription billing
+    - Revenue recognition
+    - SaaS metrics
+  best_for: "B2B SaaS finance teams."
+  website: https://www.maxio.com/
+  docs: https://www.maxio.com/
+  coverage: US + global
+
+- id: metronome
+  name: Metronome
+  provider: Stripe
+  owner: Stripe
+  summary: "Usage-based billing that turns raw product events into billable metrics and invoices."
+  capabilities:
+    - High-volume usage metering
+    - Contracts, credits and commits
+    - Invoicing
+  best_for: "AI and infrastructure companies with complex usage pricing."
+  website: https://metronome.com/
+  docs: https://docs.metronome.com/
+  coverage: US + global
+  notes:
+    - "Stripe completed its acquisition of Metronome and is combining it with Stripe Billing."
+
+- id: orb
+  name: Orb
+  provider: Orb
+  summary: "Usage-based billing with real-time metering and invoicing."
+  capabilities:
+    - Event ingestion and metering
+    - Flexible pricing models
+    - Invoicing
+  best_for: "Software companies moving to usage-based pricing."
+  website: https://www.withorb.com/
+  docs: https://docs.withorb.com/
+  coverage: US + global
+
+- id: recurly
+  name: Recurly
+  provider: Recurly
+  summary: "Subscription billing and recurring payments management."
+  capabilities:
+    - Subscriptions and plans
+    - Dunning and churn recovery
+    - Revenue recognition
+  best_for: "Consumer and B2B subscription businesses."
+  website: https://recurly.com/
+  docs: https://recurly.com/developers/
+  pricing: https://recurly.com/pricing/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: stripe-billing
+  name: Stripe Billing
+  provider: Stripe
+  summary: "Subscriptions, invoicing and usage-based billing on Stripe."
+  capabilities:
+    - Subscriptions and invoicing
+    - Usage-based billing
+    - Customer portal
+    - Revenue recovery
+  best_for: "Companies already processing payments on Stripe."
+  website: https://stripe.com/billing
+  docs: https://docs.stripe.com/billing
+  pricing: https://stripe.com/pricing
+  sandbox: self-serve
+  coverage: US + global
+
+- id: zuora
+  name: Zuora
+  provider: Zuora
+  summary: "Enterprise subscription management and billing."
+  capabilities:
+    - Subscription management
+    - Billing and invoicing
+    - Revenue recognition
+  best_for: "Large enterprises with complex subscription models."
+  website: https://www.zuora.com/
+  docs: https://developer.zuora.com/
+  coverage: US + global

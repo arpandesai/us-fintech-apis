@@ -1,0 +1,54 @@
+# Tokenization
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: basis-theory
+  name: Basis Theory
+  provider: Basis Theory
+  summary: "Tokenization platform for storing and using card and personal data without holding it yourself."
+  capabilities:
+    - Card and data vault
+    - Secure UI elements
+    - Proxy to third-party APIs
+  best_for: "Teams reducing PCI scope."
+  website: https://basistheory.com/
+  docs: https://developers.basistheory.com/
+  coverage: US + global
+
+- id: evervault
+  name: Evervault
+  provider: Evervault
+  summary: "Encryption and tokenization for card and sensitive data."
+  capabilities:
+    - Field-level encryption
+    - Card vault
+    - Secure compute
+  best_for: "Developers handling card data in custom flows."
+  website: https://evervault.com/
+  docs: https://docs.evervault.com/
+  coverage: US + global
+
+- id: skyflow
+  name: Skyflow
+  provider: Skyflow
+  summary: "Data privacy vault for PII, card and health data."
+  capabilities:
+    - PII and card vault
+    - Data residency
+    - Tokenization and redaction
+  best_for: "Companies with strict privacy and residency needs."
+  website: https://www.skyflow.com/
+  docs: https://docs.skyflow.com/
+  coverage: US + global
+
+- id: very-good-security
+  name: Very Good Security (VGS)
+  provider: Very Good Security
+  summary: "Data vault that tokenizes card and personal data so it never touches your systems."
+  capabilities:
+    - Card and data tokenization
+    - Inbound and outbound proxies
+    - Card management
+  best_for: "Fintechs that want to stay out of PCI scope."
+  website: https://www.verygoodsecurity.com/
+  docs: https://www.verygoodsecurity.com/
+  coverage: US + global

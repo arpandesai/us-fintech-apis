@@ -1,0 +1,299 @@
+# US Fintech APIs
+
+> A vendor-neutral directory of the APIs you build US fintech products on: bank data, payments, cards, identity, credit, payroll, brokerage and more. 154 APIs across 27 categories, reviewed December 2026. Maintained by Arpan Desai.
+
+Each entry links to the provider's official documentation and says what the API does and who it suits. Every API also has its own page in apis/, and full machine-readable data is in dist/apis.json.
+
+## Bank Data Aggregation
+
+Link users' bank accounts to verify account details, check balances, confirm ownership and pull transactions.
+
+- [Akoya](https://docs.akoya.com/): Data access network owned by banks and Fidelity that delivers account data over direct, token-based API connections instead of credential sharing. Best for: Apps that want API-only data access to large US institutions.
+- [Mastercard Open Finance](https://developer.mastercard.com/open-finance-us/documentation/): Mastercard's US open finance APIs, built on Finicity, for account data, verification reports and payment enablement. Best for: Lenders and mortgage platforms that need consumer-permissioned verification reports. Sandbox: Self-serve. Formerly Finicity.
+- [MX](https://docs.mx.com/): Aggregates account data from US financial institutions and returns it cleaned and categorized, with insights built in. Best for: Banks, credit unions and fintechs that want categorized, ready-to-use data. Sandbox: Self-serve.
+- [Plaid](https://plaid.com/docs/): Connects apps to users' bank accounts to verify account details, check balances, confirm ownership and pull transactions. Best for: Apps that need broad US bank coverage and a polished consumer linking flow. Sandbox: Self-serve.
+- [Quiltt](https://www.quiltt.dev/): Unified layer over several data aggregators, so one integration can connect accounts through more than one provider. Best for: Apps that want aggregator redundancy without building several integrations.
+- [Stripe Financial Connections](https://docs.stripe.com/financial-connections): Lets Stripe users link customer bank accounts to verify them, check balances, confirm ownership and pull transactions. Best for: Teams already on Stripe that need bank linking for ACH payments. Sandbox: Self-serve.
+- [Teller](https://teller.io/docs): US bank account API that connects directly to banks and returns balances, transactions and account details in real time. Best for: Developers who want real-time, direct bank connections behind a simple API. Sandbox: Self-serve.
+- [Yodlee](https://developer.yodlee.com/): Long-running aggregation platform covering bank, card, loan and investment accounts, with data enrichment. Best for: Wealth platforms and enterprises that need broad account-type coverage. Sandbox: Self-serve.
+
+## Card Acceptance
+
+Gateways and processors for accepting cards, wallets and other payment methods online and in person.
+
+- [Adyen](https://docs.adyen.com/): Global payments platform that combines gateway, processing and acquiring for online and in-person payments. Best for: Enterprises selling across many countries and channels. Sandbox: Self-serve.
+- [Authorize.net](https://developer.authorize.net/): Long-established payment gateway used by US small businesses and the software they run on. Best for: Small business software that needs a widely supported gateway. Sandbox: Self-serve.
+- [Braintree](https://developer.paypal.com/braintree/docs): PayPal's developer payments platform for cards, PayPal, Venmo and digital wallets. Best for: Merchants that want PayPal and Venmo alongside cards. Sandbox: Self-serve.
+- [Checkout.com](https://www.checkout.com/docs): Enterprise payment processing with global acquiring behind a single API. Best for: High-volume merchants with international sales. Sandbox: Self-serve.
+- [Clover](https://docs.clover.com/): Fiserv's point-of-sale platform, with APIs for building apps and integrations for Clover merchants. Best for: Developers building apps for restaurants and retailers on Clover. Sandbox: Self-serve.
+- [NMI](https://www.nmi.com/): Payment gateway and embedded payments platform sold through software providers and ISOs. Best for: ISVs and ISOs that want a white-label gateway.
+- [Square](https://developer.squareup.com/docs): Payments, point-of-sale and commerce APIs for in-person and online sellers. Best for: Apps built for sellers who already use Square. Sandbox: Self-serve.
+- [Stripe Payments](https://docs.stripe.com/payments): Online and in-person payments with cards, wallets, bank debits and local methods through one API. Best for: Startups that want the fastest path to taking payments. Sandbox: Self-serve.
+
+## Embedded Payments for Platforms
+
+Let software platforms onboard merchants and process payments on their behalf, often as PayFac-as-a-Service.
+
+- [Adyen for Platforms](https://docs.adyen.com/platforms): Adyen's embedded payments product for platforms that onboard sub-merchants and pay them out. Best for: Large platforms with sub-merchants in several countries. Sandbox: Self-serve.
+- [Finix](https://docs.finix.com/): Payments infrastructure that lets software companies offer payments, from a referral setup up to becoming their own PayFac. Best for: Vertical SaaS that wants to own its payments economics.
+- [Payrix](https://www.payrix.com/): Embedded payments platform for software companies, covering merchant onboarding, risk and payouts. Best for: Vertical SaaS embedding payments for its customers.
+- [Rainforest](https://www.rainforestpay.com/): PayFac-as-a-Service for vertical software platforms, with embeddable payment components. Best for: Vertical SaaS that wants embedded payments without becoming a PayFac.
+- [Stripe Connect](https://docs.stripe.com/connect): Lets platforms and marketplaces onboard sellers, route payments and pay out to connected accounts. Best for: Marketplaces and SaaS platforms that want to monetize payments. Sandbox: Self-serve.
+- [Tilled](https://www.tilled.com/): PayFac-as-a-Service that lets B2B software companies embed payments without registering as a payment facilitator. Best for: B2B vertical SaaS companies.
+
+## Money Movement
+
+Move money between bank accounts over ACH, Same Day ACH, wires, RTP and FedNow.
+
+- [Checkbook](https://checkbook.io/): Payout API for sending digital checks, ACH and instant payments in place of paper checks. Best for: Businesses replacing paper check disbursements.
+- [Dwolla](https://developers.dwolla.com/): Account-to-account payments platform for ACH, Same Day ACH and instant transfers. Best for: Apps moving money between bank accounts at scale. Sandbox: Self-serve.
+- [Increase](https://increase.com/documentation): Banking API with direct access to accounts, ACH, wires, checks, real-time payments and cards. Best for: Engineering teams that want low-level control over bank payments. Sandbox: Self-serve.
+- [Modern Treasury](https://docs.moderntreasury.com/): Payment operations platform that connects to your own banks to send payments, reconcile and keep a ledger. Best for: Companies running payments through their own bank accounts.
+- [Moov](https://docs.moov.io/): Money movement platform to accept, store, send and spend money with one API. Best for: Platforms that want acceptance and payouts in one API. Sandbox: Self-serve.
+- [Plaid Transfer](https://plaid.com/docs/transfer/): Plaid's own payments product for ACH and instant transfers, built on top of Plaid account linking. Best for: Teams already using Plaid to link accounts. Sandbox: Self-serve.
+- [Straddle](https://straddle.com/): Pay-by-bank platform that combines identity checks, bank linking and ACH payments in one API. Best for: Businesses that want bank payments without stitching together identity, data and ACH vendors.
+
+## Banking as a Service
+
+Offer accounts, cards and payments through partner banks or developer-focused banks.
+
+- [Column](https://docs.column.com/): Nationally chartered bank built for developers, offering accounts, payments and lending infrastructure by API. Best for: Fintechs that want to work directly with a chartered bank's API. Sandbox: Self-serve.
+- [Cross River](https://www.crossriver.com/): Technology-focused bank providing embedded payments, lending and card infrastructure to fintech partners. Best for: Established fintechs that need a bank partner with API access.
+- [Synctera](https://docs.synctera.com/): Banking and payments platform that connects fintechs with sponsor banks and gives both sides compliance tooling. Best for: Companies launching banking or card products with a sponsor bank.
+- [Treasury Prime](https://www.treasuryprime.com/): Embedded banking software that banks use to serve fintech and business clients through APIs. Best for: Banks building embedded banking programs.
+- [Unit](https://www.unit.co/docs/): Embedded financial infrastructure for deposit accounts, cards, payments and lending through partner banks. Best for: Software companies launching branded financial accounts. Sandbox: Self-serve.
+
+## Card Issuing
+
+Issue and control virtual and physical debit, prepaid and credit cards.
+
+- [Galileo](https://docs.tech.sofi.com/pro/docs/introduction): Card processing and digital banking platform owned by SoFi and used by many neobanks. Best for: Large card programs that need a proven processor.
+- [Highnote](https://highnote.com/): Unified platform for card issuing, merchant acquiring, credit, ledger and money movement. Best for: Companies that want issuing and acquiring on one ledger.
+- [Lithic](https://docs.lithic.com/): Card issuing platform for virtual and physical cards, built for developers. Best for: Startups that want to launch a card program quickly. Sandbox: Self-serve.
+- [Marqeta](https://www.marqeta.com/docs): Card issuing platform for creating and controlling debit, prepaid and credit card programs. Best for: Companies launching card programs at scale. Sandbox: Self-serve.
+- [Stripe Issuing](https://docs.stripe.com/issuing): Create, manage and authorize virtual and physical cards on Stripe. Best for: Platforms on Stripe adding cards for their users. Sandbox: Self-serve.
+
+## Identity Verification
+
+Verify people (KYC) and businesses (KYB) during onboarding.
+
+- [Alloy](https://developer.alloy.com/public/docs/introduction): Identity and risk decisioning platform that orchestrates KYC, KYB and fraud data sources in one workflow. Best for: Banks and fintechs combining many identity data vendors.
+- [Entrust Identity Verification](https://documentation.identity.entrust.com/): Document, biometric and watchlist checks, formerly sold as Onfido. Best for: Teams that want orchestrated ID checks with mobile SDKs. Formerly Onfido.
+- [Jumio](https://www.jumio.com/): Identity verification and AML screening built on document and biometric checks. Best for: Enterprises verifying users across many countries.
+- [Middesk](https://docs.middesk.com/): Business identity verification (KYB) using Secretary of State, IRS and other official sources. Best for: Fintechs onboarding US businesses.
+- [Persona](https://docs.withpersona.com/): Configurable identity verification platform for government ID, selfie, database and document checks. Best for: Teams that want to design their own KYC flows. Sandbox: Self-serve.
+- [Plaid Identity Verification](https://plaid.com/docs/identity-verification/): ID document, selfie and database checks that run inside the Plaid onboarding flow. Best for: Plaid users adding KYC to the same onboarding flow. Sandbox: Self-serve.
+- [Prove](https://www.prove.com/): Phone-centric identity verification that pre-fills and checks customer details from a mobile number. Best for: Mobile onboarding flows that want less typing.
+- [Socure](https://www.socure.com/): Identity verification and fraud risk platform built on predictive models. Best for: High-volume onboarding that needs strong fraud signals.
+- [Stripe Identity](https://docs.stripe.com/identity): ID document and selfie verification that runs on Stripe. Best for: Stripe users who need lightweight ID checks. Sandbox: Self-serve.
+- [Trulioo](https://www.trulioo.com/): Identity and business verification network covering many countries. Best for: Onboarding users and businesses worldwide.
+- [Veriff](https://devdocs.veriff.com/): Identity verification with document and biometric checks for users worldwide. Best for: Global apps that need fast, automated ID checks.
+
+## Fraud Prevention
+
+Score transactions, devices and users for fraud and payment return risk.
+
+- [Forter](https://www.forter.com/): Ecommerce fraud prevention that returns real-time approve or decline decisions. Best for: Large online merchants.
+- [Kount](https://kount.com/): Payment fraud and chargeback prevention, now part of Equifax. Best for: Merchants and payment providers fighting card fraud.
+- [Plaid Signal](https://plaid.com/docs/signal/): Scores the chance that an ACH debit will be returned, before you release funds. Best for: Apps that pull ACH debits and want to release funds sooner. Sandbox: Self-serve.
+- [Sardine](https://docs.sardine.ai/): Fraud and compliance platform that uses device, behavior and payment signals. Best for: Fintechs fighting account takeover and payment fraud.
+- [SEON](https://docs.seon.io/): Fraud prevention using digital footprint, device and IP signals. Best for: Teams that want fast fraud signals with self-serve setup.
+- [Sift](https://developers.sift.com/): Machine learning fraud detection for payments, account takeover and content abuse. Best for: Digital businesses with high transaction volume.
+- [Signifyd](https://www.signifyd.com/): Ecommerce fraud protection with chargeback guarantees on approved orders. Best for: Online retailers that want fraud losses covered.
+
+## AML Compliance
+
+Screen against sanctions lists, monitor transactions and manage investigations.
+
+- [ComplyAdvantage](https://complyadvantage.com/): Sanctions, PEP and adverse media screening, plus transaction monitoring. Best for: Fintechs that need screening and monitoring from one vendor.
+- [Hummingbird](https://www.hummingbird.co/): Case management and investigations platform for AML and fraud teams, including regulatory filings. Best for: Compliance teams running investigations.
+- [Unit21](https://www.unit21.ai/): Fraud and AML monitoring with rules, case management and SAR filing. Best for: Risk teams that want to write and tune their own rules.
+
+## Credit Data
+
+Credit reports, scores and alternative credit data for underwriting and consumer apps.
+
+- [Array](https://array.com/): Embedded credit tools that show users their credit reports, scores and monitoring inside your app. Best for: Consumer finance apps adding credit features.
+- [Bloom Credit](https://bloomcredit.io/): Infrastructure for reporting data to credit bureaus and pulling credit data. Best for: Lenders and fintechs that need to report to bureaus.
+- [Equifax](https://developer.equifax.com/): Credit bureau APIs for credit reports, identity and employment data. Best for: Lenders needing direct bureau access.
+- [Experian](https://developer.experian.com/): Credit bureau APIs for consumer and business credit reports, scores and verification. Best for: Lenders needing direct bureau access.
+- [Nova Credit](https://www.novacredit.com/): Credit data for underwriting, including cash-flow data and credit history from other countries. Best for: Lenders serving thin-file and newly arrived customers.
+- [Plaid Check](https://plaid.com/docs/check/): Plaid's consumer reporting agency, providing cash-flow based reports for underwriting. Best for: Lenders underwriting with cash-flow data. Sandbox: Self-serve.
+- [TransUnion](https://www.transunion.com/): Credit bureau providing credit reports, scores and identity data. Best for: Lenders needing direct bureau access.
+
+## Payroll Connectivity
+
+Read income and employment data, or switch direct deposits, through users' payroll and HR accounts.
+
+- [Argyle](https://docs.argyle.com/): Connects to users' payroll and employment accounts for income and employment verification. Best for: Lenders and renters verifying income, including gig workers. Sandbox: Self-serve.
+- [Atomic](https://docs.atomicfi.com/): Payroll connectivity for direct deposit switching, paycheck-linked payments and verification. Best for: Banks and neobanks growing primary account relationships.
+- [Finch](https://developer.tryfinch.com/): Unified employer-side API for hundreds of HR and payroll systems. Best for: Benefits, 401(k) and HR tech that needs employer data.
+- [Pinwheel](https://docs.pinwheelapi.com/): Payroll connectivity for direct deposit switching, income and employment data. Best for: Banks that want to win direct deposits.
+- [Plaid Income](https://plaid.com/docs/income/): Income verification from payroll connections, bank data or uploaded documents. Best for: Plaid users verifying income in the same flow. Sandbox: Self-serve.
+- [The Work Number](https://theworknumber.com/): Equifax's employment and income verification database, built from employer-contributed payroll records. Best for: Lenders and employers needing instant verification at scale.
+- [Truv](https://docs.truv.com/): Consumer-permissioned income, employment and asset verification, plus deposit switching. Best for: Mortgage and consumer lenders.
+
+## Liability Data
+
+Find a user's debts, read balances and payoff details, and pay lenders directly.
+
+- [Method](https://docs.methodfi.com/): Debt data and payments API that finds a user's liabilities, reads balances and pays lenders. Best for: Debt payoff, refinancing and personal finance apps.
+- [Spinwheel](https://docs.spinwheel.io/): Debt API for credit cards and student, auto, home and personal loans, with real-time balances and payments. Best for: Refinancing, debt management and lending apps. Sandbox: On request.
+
+## Lending Infrastructure
+
+Loan management, servicing and credit card platforms for lenders.
+
+- [Canopy Servicing](https://www.canopyservicing.com/): Loan management and servicing platform for credit cards, lines of credit and installment loans. Best for: Lenders launching new credit products.
+- [LoanPro](https://www.loanpro.io/): API-first loan and credit card management platform. Best for: Lenders and card programs that want a modern core.
+- [Mambu](https://mambu.com/): Cloud banking and lending core with API access. Best for: Lenders and banks replacing a legacy core.
+- [Peach Finance](https://www.peachfinance.com/): API-first loan management and servicing platform. Best for: Consumer lenders launching or migrating programs.
+
+## Embedded Payroll
+
+Run payroll, taxes and filings inside your own product.
+
+- [Check](https://docs.checkhq.com/): Payroll-as-a-service API for embedding payroll in vertical SaaS, HR and time-tracking platforms. Best for: Platforms that want to offer full-service payroll.
+- [Gusto Embedded Payroll](https://docs.gusto.com/): Gusto's payroll engine offered as an API for platforms. Best for: Platforms that want a well-known payroll engine behind their brand.
+- [Zeal](https://www.zeal.com/): Embedded payroll API for W-2 employees and 1099 contractors. Best for: Workforce platforms paying hourly and gig workers.
+
+## Accounting Integrations
+
+Read and write data in the accounting, ERP and commerce systems your customers use.
+
+- [Codat](https://docs.codat.io/): Business data connectivity for banks and lenders across accounting, banking and commerce platforms. Best for: Commercial banks and lenders working with small business data.
+- [Merge](https://docs.merge.dev/): Unified API covering accounting, HR, recruiting, CRM and other software categories. Best for: B2B SaaS that needs many integrations through one API. Sandbox: Self-serve.
+- [NetSuite](https://www.netsuite.com/): Oracle NetSuite ERP, with REST and SOAP web services for reading and writing financial records. Best for: Integrations with mid-market and enterprise finance teams.
+- [QuickBooks Online API](https://developer.intuit.com/app/developer/qbo/docs/get-started): Read and write accounting data in QuickBooks Online, the most common small business ledger in the US. Best for: Products serving US small businesses. Sandbox: Self-serve.
+- [Rutter](https://docs.rutter.com/): Unified API for commerce, accounting and payments platforms. Best for: Lenders and fintechs serving online merchants.
+- [Xero API](https://developer.xero.com/): Read and write accounting data in Xero. Best for: Products serving small businesses that use Xero. Sandbox: Self-serve.
+
+## Payables
+
+Automate bills, vendor onboarding and business payments.
+
+- [BILL](https://developer.bill.com/): Accounts payable and receivable automation with APIs for bills, payments and vendors. Best for: Products embedding small business bill pay.
+- [Routable](https://routable.com/): Accounts payable and mass payout platform with an API. Best for: Companies paying many vendors or contractors.
+- [Tipalti](https://tipalti.com/): Payables automation covering supplier onboarding, tax forms and global payments. Best for: Finance teams paying suppliers worldwide.
+
+## Payouts
+
+Pay contractors, sellers and creators at home and across borders, including instant push-to-card.
+
+- [Mastercard Move](https://developer.mastercard.com/): Mastercard's money movement services for sending funds to cards, accounts and wallets. Best for: Payout programs that need network reach. Sandbox: Self-serve.
+- [Payoneer](https://www.payoneer.com/): Cross-border payouts and receiving accounts for marketplaces and freelancers. Best for: Marketplaces paying sellers and freelancers abroad.
+- [TabaPay](https://tabapay.com/): Unified payments API with instant push-to-card and account-to-account payouts. Best for: Apps offering instant payouts or withdrawals.
+- [Trolley](https://developers.trolley.com/): Payout platform for paying creators, sellers and contractors, with tax form collection. Best for: Platforms paying creators and contractors.
+- [Visa Direct](https://developer.visa.com/capabilities/visa_direct): Visa's real-time push payments to cards and accounts. Best for: Payout programs that need instant delivery to cards. Sandbox: Self-serve.
+- [Wise Platform](https://docs.wise.com/): Cross-border payments infrastructure from Wise for banks and businesses. Best for: Banks and fintechs adding international payments. Sandbox: Self-serve.
+
+## Subscription Billing
+
+Subscriptions, usage-based pricing, invoicing and revenue operations.
+
+- [Chargebee](https://apidocs.chargebee.com/docs/api): Subscription billing and revenue management for SaaS and subscription businesses. Best for: Subscription businesses that want billing operations in one place. Sandbox: Self-serve.
+- [Lago](https://docs.getlago.com/): Open-source metering and usage-based billing, self-hosted or in the cloud. Best for: Teams that want to own their billing stack.
+- [Maxio](https://www.maxio.com/): Billing and financial operations for B2B SaaS, formed from Chargify and SaaSOptics. Best for: B2B SaaS finance teams.
+- [Metronome](https://docs.metronome.com/): Usage-based billing that turns raw product events into billable metrics and invoices. Best for: AI and infrastructure companies with complex usage pricing.
+- [Orb](https://docs.withorb.com/): Usage-based billing with real-time metering and invoicing. Best for: Software companies moving to usage-based pricing.
+- [Recurly](https://recurly.com/developers/): Subscription billing and recurring payments management. Best for: Consumer and B2B subscription businesses. Sandbox: Self-serve.
+- [Stripe Billing](https://docs.stripe.com/billing): Subscriptions, invoicing and usage-based billing on Stripe. Best for: Companies already processing payments on Stripe. Sandbox: Self-serve.
+- [Zuora](https://developer.zuora.com/): Enterprise subscription management and billing. Best for: Large enterprises with complex subscription models.
+
+## Sales Tax
+
+Calculate, collect and file sales tax and VAT.
+
+- [Anrok](https://www.anrok.com/): Sales tax and VAT for software companies. Best for: SaaS companies selling across states and countries.
+- [Avalara](https://developer.avalara.com/): Sales tax calculation, filing and exemption certificate management. Best for: Businesses with complex sales tax obligations. Sandbox: Self-serve.
+- [Stripe Tax](https://docs.stripe.com/tax): Sales tax, VAT and GST calculation and collection on Stripe. Best for: Businesses already on Stripe. Sandbox: Self-serve.
+- [TaxJar](https://developers.taxjar.com/api/reference/): Sales tax calculation, reporting and filing for US ecommerce. Best for: US online sellers.
+- [Vertex](https://www.vertexinc.com/): Enterprise indirect tax calculation and compliance. Best for: Large enterprises.
+
+## Brokerage Infrastructure
+
+Launch your own investing product by opening brokerage accounts for your users and trading stocks, ETFs and options under your brand.
+
+- [Alpaca](https://docs.alpaca.markets/): Trading API for US stocks, ETFs, options and crypto, plus a Broker API for building investing apps. Best for: Investing apps and algorithmic traders. Sandbox: Self-serve.
+- [Apex Fintech Solutions](https://apexfintechsolutions.com/): Clearing, custody and investing infrastructure; Apex Ascend is its cloud-native API platform. Best for: Brokerages and wealth platforms at scale.
+- [DriveWealth](https://developer.drivewealth.com/): Brokerage-as-a-Service API for fractional US equities, options and other assets, used by apps worldwide. Best for: Apps outside the US offering US stock investing.
+
+## Broker Trading APIs
+
+Trade and read accounts at a specific broker, for its own customers or the apps they authorize, plus unified access across brokers.
+
+- [Charles Schwab Trader API](https://developer.schwab.com/): Schwab's APIs for trading and market data on Schwab accounts, which replaced the TD Ameritrade API. Best for: Tools built for Schwab account holders.
+- [E*TRADE API](https://developer.etrade.com/getting-started): REST API for E*TRADE customers and the apps they authorize to read accounts, get market data and place orders. Best for: Tools built for E*TRADE account holders.
+- [Interactive Brokers API](https://www.interactivebrokers.com/campus/ibkr-api-page/getting-started/): Web API (REST and WebSocket), TWS socket API and FIX for trading and managing IBKR accounts across 175 markets in 40 countries. Best for: Algorithmic traders, advisors and fintechs that need global, multi-asset access.
+- [Public API](https://public.com/api/docs): Trading API for Public.com accounts covering stocks, ETFs, options with multi-leg orders, and crypto. Best for: Traders automating strategies, and partners embedding Public.
+- [Robinhood Crypto Trading API](https://docs.robinhood.com/crypto/trading/): Official API for US Robinhood Crypto customers to read market data and account details and place crypto orders. Best for: Automating crypto trading on a Robinhood account.
+- [SnapTrade](https://docs.snaptrade.com/): Unified brokerage API that lets users connect accounts at many retail brokers for holdings data and, where supported, trading. Best for: Portfolio and investing apps that need many brokers through one integration.
+- [tastytrade Open API](https://developer.tastytrade.com/docs/): REST API for trading stocks, options and futures on tastytrade accounts, with streaming market and account data. Best for: Options-focused trading tools. Sandbox: Self-serve.
+- [TradeStation API](https://api.tradestation.com/docs/): REST API for trading equities, options and futures on TradeStation, with HTTP streaming for quotes, orders and positions. Best for: Trading platforms and algorithmic traders.
+- [Tradier](https://docs.tradier.com/): Brokerage API for equities and options trading. Best for: Trading platforms and options tools. Sandbox: Self-serve.
+- [Webull OpenAPI](https://developer.webull.com/apis/docs): Trading, market data and broker APIs from Webull covering stocks, options, futures, crypto and event contracts. Best for: Quant traders and platforms building on Webull.
+
+## Market Data
+
+Real-time and historical prices, fundamentals and reference data.
+
+- [Alpha Vantage](https://www.alphavantage.co/documentation/): Stock, forex, crypto and economic data APIs with a free tier. Best for: Prototypes and small projects. Sandbox: Free tier.
+- [Databento](https://databento.com/docs): Market data for equities, options and futures, sourced directly from exchanges. Best for: Quant teams that need exchange-grade data.
+- [Financial Modeling Prep](https://site.financialmodelingprep.com/developer/docs): Fundamentals, financial statements and price data APIs. Best for: Research and analytics apps. Sandbox: Free tier.
+- [Finnhub](https://finnhub.io/docs/api): Real-time and fundamental market data with a free tier. Best for: Apps that need broad data coverage on a budget. Sandbox: Free tier.
+- [Intrinio](https://docs.intrinio.com/): Financial data feeds for stocks, options, ETFs and fundamentals. Best for: Fintech apps that need licensed data feeds.
+- [Massive](https://massive.com/docs): Real-time and historical market data for stocks, options, indices, forex and crypto. Best for: Developers building trading and analytics apps. Sandbox: Free tier. Formerly Polygon.io.
+- [Nasdaq Data Link](https://docs.data.nasdaq.com/): Financial, economic and alternative datasets from Nasdaq and partners. Best for: Research and quant teams. Sandbox: Free tier.
+- [Tiingo](https://www.tiingo.com/documentation/general/overview): End-of-day, intraday and fundamental data with a free tier. Best for: Individual developers and small teams. Sandbox: Free tier.
+- [Twelve Data](https://twelvedata.com/docs): Stock, forex and crypto data over REST and WebSocket, with a free tier. Best for: Apps that need multi-asset data quickly. Sandbox: Free tier.
+
+## Digital Assets
+
+Crypto trading, custody, wallets and stablecoin payments.
+
+- [Anchorage Digital](https://www.anchorage.com/): Federally chartered crypto bank offering custody, trading and stablecoin infrastructure. Best for: Institutions that need a regulated custodian.
+- [BitGo](https://developers.bitgo.com/): Custody and wallet infrastructure for digital assets. Best for: Exchanges and platforms holding customer crypto. Sandbox: Self-serve.
+- [Bridge](https://apidocs.bridge.xyz/): Stablecoin orchestration and issuance APIs, owned by Stripe. Best for: Companies moving money with stablecoins.
+- [Circle](https://developers.circle.com/): USDC issuer with APIs for stablecoin payments, wallets and cross-chain transfers. Best for: Apps building on USDC. Sandbox: Self-serve.
+- [Coinbase Developer Platform](https://docs.cdp.coinbase.com/): Wallet, onchain payments, trading and onramp APIs from Coinbase. Best for: Apps adding crypto features quickly. Sandbox: Self-serve.
+- [Fireblocks](https://developers.fireblocks.com/): Platform for digital asset custody, transfers and tokenization. Best for: Financial institutions handling digital assets.
+- [Paxos](https://docs.paxos.com/): Regulated blockchain infrastructure for stablecoins, crypto brokerage and tokenization. Best for: Fintechs and banks offering crypto to customers. Sandbox: Self-serve.
+- [Zero Hash](https://docs.zerohash.com/): Embedded crypto, stablecoin and tokenization infrastructure for fintechs and banks. Best for: Fintechs adding crypto under someone else's licenses.
+
+## Business Finance Platforms
+
+APIs that business banking and spend management platforms offer their own customers.
+
+- [Brex API](https://developer.brex.com/): APIs for Brex customers covering cards, expenses, payments and accounting data. Best for: Companies on Brex automating finance workflows.
+- [Mercury API](https://docs.mercury.com/): API access to Mercury business bank accounts for payments, transactions and statements. Best for: Startups on Mercury automating banking tasks.
+- [Ramp API](https://docs.ramp.com/): APIs for Ramp corporate cards, expenses, bills and accounting sync. Best for: Companies on Ramp building custom finance automation.
+
+## Transaction Enrichment
+
+Clean, categorize and identify merchants in raw transaction data.
+
+- [Heron Data](https://www.herondata.io/): Transaction and document data processing for small business lenders. Best for: Small business lenders and brokers.
+- [Ntropy](https://docs.ntropy.com/): LLM-powered transaction categorization and enrichment, plus bank statement parsing. Best for: Fintechs cleaning consumer or business transactions. Sandbox: Self-serve.
+- [Spade](https://spade.com/): Merchant and transaction enrichment for card issuers and fintechs. Best for: Card issuers enriching authorizations in real time.
+
+## Payment Orchestration
+
+Route payments across multiple processors through one integration.
+
+- [Gr4vy](https://docs.gr4vy.com/): Cloud payment orchestration with routing, vaulting and checkout. Best for: Merchants using several processors.
+- [Primer](https://primer.io/docs): Payment orchestration with workflows for routing, retries and fraud checks. Best for: Merchants optimizing authorization rates.
+- [Spreedly](https://docs.spreedly.com/): Payments orchestration with a card vault and connections to many gateways. Best for: Businesses that want processor independence.
+
+## Tokenization
+
+Vault sensitive card and personal data so it never touches your servers.
+
+- [Basis Theory](https://developers.basistheory.com/): Tokenization platform for storing and using card and personal data without holding it yourself. Best for: Teams reducing PCI scope.
+- [Evervault](https://docs.evervault.com/): Encryption and tokenization for card and sensitive data. Best for: Developers handling card data in custom flows.
+- [Skyflow](https://docs.skyflow.com/): Data privacy vault for PII, card and health data. Best for: Companies with strict privacy and residency needs.
+- [Very Good Security (VGS)](https://www.verygoodsecurity.com/): Data vault that tokenizes card and personal data so it never touches your systems. Best for: Fintechs that want to stay out of PCI scope.
+
+## About
+
+- [Directory README](README.md): every category with links to each API's page.
+- [Machine-readable data](dist/apis.json): every listing with all of its fields.

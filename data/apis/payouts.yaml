@@ -1,0 +1,83 @@
+# Payouts
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: mastercard-move
+  name: Mastercard Move
+  provider: Mastercard
+  summary: "Mastercard's money movement services for sending funds to cards, accounts and wallets."
+  capabilities:
+    - Push payments to cards
+    - Cross-border transfers
+    - Account and wallet payouts
+  best_for: "Payout programs that need network reach."
+  website: https://developer.mastercard.com/
+  docs: https://developer.mastercard.com/
+  sandbox: self-serve
+  coverage: US + global
+
+- id: payoneer
+  name: Payoneer
+  provider: Payoneer
+  summary: "Cross-border payouts and receiving accounts for marketplaces and freelancers."
+  capabilities:
+    - Mass payouts
+    - Receiving accounts in several currencies
+    - Payee onboarding
+  best_for: "Marketplaces paying sellers and freelancers abroad."
+  website: https://www.payoneer.com/
+  docs: https://www.payoneer.com/
+  coverage: US + global
+
+- id: tabapay
+  name: TabaPay
+  provider: TabaPay
+  summary: "Unified payments API with instant push-to-card and account-to-account payouts."
+  capabilities:
+    - Push-to-card payouts
+    - Pull from card
+    - Account-to-account payments
+  best_for: "Apps offering instant payouts or withdrawals."
+  website: https://tabapay.com/
+  docs: https://tabapay.com/
+  coverage: US
+
+- id: trolley
+  name: Trolley
+  provider: Trolley
+  summary: "Payout platform for paying creators, sellers and contractors, with tax form collection."
+  capabilities:
+    - Global payouts
+    - Recipient onboarding
+    - Tax form collection
+  best_for: "Platforms paying creators and contractors."
+  website: https://trolley.com/
+  docs: https://developers.trolley.com/
+  coverage: US + global
+
+- id: visa-direct
+  name: Visa Direct
+  provider: Visa
+  summary: "Visa's real-time push payments to cards and accounts."
+  capabilities:
+    - Push-to-card payouts
+    - Cross-border payouts
+    - Account and wallet payouts
+  best_for: "Payout programs that need instant delivery to cards."
+  website: https://developer.visa.com/capabilities/visa_direct
+  docs: https://developer.visa.com/capabilities/visa_direct
+  sandbox: self-serve
+  coverage: US + global
+
+- id: wise-platform
+  name: Wise Platform
+  provider: Wise
+  summary: "Cross-border payments infrastructure from Wise for banks and businesses."
+  capabilities:
+    - International transfers
+    - Multi-currency accounts
+    - Exchange rates
+  best_for: "Banks and fintechs adding international payments."
+  website: https://wise.com/
+  docs: https://docs.wise.com/
+  sandbox: self-serve
+  coverage: US + global

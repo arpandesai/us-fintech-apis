@@ -1,0 +1,99 @@
+# Fraud Prevention
+# Fields are described in schema/api.schema.json. Keep entries in any order; the build sorts them A to Z.
+
+- id: forter
+  name: Forter
+  provider: Forter
+  summary: "Ecommerce fraud prevention that returns real-time approve or decline decisions."
+  capabilities:
+    - Real-time transaction decisions
+    - Account protection
+    - Chargeback recovery
+  best_for: "Large online merchants."
+  website: https://www.forter.com/
+  docs: https://www.forter.com/
+  coverage: US + global
+
+- id: kount
+  name: Kount
+  provider: Equifax
+  owner: Equifax
+  summary: "Payment fraud and chargeback prevention, now part of Equifax."
+  capabilities:
+    - Payment fraud scoring
+    - Account protection
+    - Chargeback management
+  best_for: "Merchants and payment providers fighting card fraud."
+  website: https://kount.com/
+  docs: https://kount.com/
+  coverage: US + global
+
+- id: plaid-signal
+  name: Plaid Signal
+  provider: Plaid Inc.
+  summary: "Scores the chance that an ACH debit will be returned, before you release funds."
+  capabilities:
+    - ACH return risk scores
+    - Balance-aware risk signals
+    - Tunable rules
+  best_for: "Apps that pull ACH debits and want to release funds sooner."
+  website: https://plaid.com/
+  docs: https://plaid.com/docs/signal/
+  sandbox: self-serve
+  coverage: US
+
+- id: sardine
+  name: Sardine
+  provider: Sardine
+  summary: "Fraud and compliance platform that uses device, behavior and payment signals."
+  capabilities:
+    - Device intelligence and behavior biometrics
+    - Payment fraud scoring
+    - AML transaction monitoring
+    - Case management
+  best_for: "Fintechs fighting account takeover and payment fraud."
+  website: https://www.sardine.ai/
+  docs: https://docs.sardine.ai/
+  coverage: US + global
+  notes:
+    - "Full technical documentation requires a Sardine login."
+
+- id: seon
+  name: SEON
+  provider: SEON
+  summary: "Fraud prevention using digital footprint, device and IP signals."
+  capabilities:
+    - Email and phone digital footprint checks
+    - Device fingerprinting
+    - Custom risk rules
+  best_for: "Teams that want fast fraud signals with self-serve setup."
+  website: https://seon.io/
+  docs: https://docs.seon.io/
+  pricing: https://seon.io/pricing/
+  coverage: US + global
+
+- id: sift
+  name: Sift
+  provider: Sift
+  summary: "Machine learning fraud detection for payments, account takeover and content abuse."
+  capabilities:
+    - Payment fraud detection
+    - Account takeover prevention
+    - Dispute management
+  best_for: "Digital businesses with high transaction volume."
+  website: https://sift.com/
+  docs: https://developers.sift.com/
+  coverage: US + global
+
+- id: signifyd
+  name: Signifyd
+  provider: Signifyd
+  summary: "Ecommerce fraud protection with chargeback guarantees on approved orders."
+  capabilities:
+    - Order decisions with guarantee
+    - Chargeback recovery
+    - Abuse prevention
+  best_for: "Online retailers that want fraud losses covered."
+  website: https://www.signifyd.com/
+  docs: https://www.signifyd.com/
+  coverage: US + global

@@ -1,0 +1,24 @@
+name: Fix an outdated listing
+description: Report a broken link, a rename, an acquisition or anything else that is out of date
+title: "Update: "
+labels: ["update"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which API?
+      placeholder: Plaid
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A public link that confirms the change
+      placeholder: https://
