@@ -201,6 +201,9 @@ def render_readme(config, categories, apis_by_category, total) -> str:
         "Links are checked automatically every week."
     )
     out.append("")
+    if config.get("site_url"):
+        out.append(f"**Browse and search it as a website: [{config['site_url'].replace('https://', '').rstrip('/')}]({config['site_url']})**")
+        out.append("")
     out.append("## Contents")
     out.append("")
     out.append("| Category | APIs | Covers |")

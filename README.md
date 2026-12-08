@@ -8,6 +8,8 @@ A vendor-neutral directory of the APIs you build US fintech products on: bank da
 
 Every API has its own page with what it does, who it suits, how to get a sandbox, where it works, integration notes and alternatives, plus links to the provider's own documentation. Links are checked automatically every week.
 
+**Browse and search it as a website: [arpandesai.github.io/us-fintech-apis](https://arpandesai.github.io/us-fintech-apis/)**
+
 ## Contents
 
 | Category | APIs | Covers |

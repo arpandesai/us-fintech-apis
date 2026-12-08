@@ -11,6 +11,9 @@ reviewed: "2026-12"
 # Used for "Suggest an update" links on every API page.
 repo: https://github.com/arpandesai/us-fintech-apis
 
+# The website built by scripts/site.py. Change it if you add a custom domain.
+site_url: https://arpandesai.github.io/us-fintech-apis/
+
 maintainer:
   name: Arpan Desai
   url: https://github.com/arpandesai
