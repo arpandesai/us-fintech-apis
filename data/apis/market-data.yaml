@@ -30,6 +30,26 @@
   pricing: https://databento.com/pricing
   coverage: US
 
+- id: equibles
+  name: Equibles
+  provider: Equibles
+  summary: "Stock prices, financial statements, SEC filings, earnings call transcripts and ownership data over REST, with a free tier."
+  capabilities:
+    - End-of-day and intraday prices
+    - Financial statements and SEC filings
+    - Earnings call transcripts
+    - Institutional, fund and insider holdings
+    - Index constituents and ETF holdings
+    - MCP server for AI assistants
+  best_for: "Research tools and AI agents that need company data next to prices."
+  website: https://equibles.com/
+  docs: https://equibles.com/docs/api
+  pricing: https://equibles.com/pricing
+  sandbox: free-tier
+  coverage: US + global
+  notes:
+    - "The free plan allows 100 requests a day with end-of-day prices. Intraday prices and option chains need a paid plan."
+
 - id: financial-modeling-prep
   name: Financial Modeling Prep
   provider: Financial Modeling Prep
